@@ -106,18 +106,53 @@ def get_datetime(img):
         return str(raw)
 
 
+# 縮圖要保留的 EXIF 欄位。只留對案例資料庫有意義的：位置、時間、器材。
+# 其餘（縮圖預覽、製造商專屬區塊等）不帶過去，檔案才不會變大。
+KEEP_IFD0 = (0x010F, 0x0110, 0x0132)          # Make, Model, DateTime
+KEEP_EXIF = (0x9003, 0x9004,                   # DateTimeOriginal, DateTimeDigitized
+             0x829A, 0x829D, 0x8827,           # ExposureTime, FNumber, ISO
+             0x920A, 0xA432, 0xA434)           # FocalLength, LensSpecification, LensModel
+
+
+def keep_exif(src_exif):
+    """由原始檔的 EXIF 組出要寫進縮圖的精簡版本。
+
+    方位標記固定寫 1：像素已由 exif_transpose 轉正，若沿用原值，
+    看圖軟體會再轉一次。
+    """
+    out = Image.Exif()
+    for tag in KEEP_IFD0:
+        if tag in src_exif:
+            out[tag] = src_exif[tag]
+    out[0x0112] = 1                            # Orientation = normal
+    gps = src_exif.get_ifd(0x8825)
+    if gps:
+        out.get_ifd(0x8825).update(gps)
+    sub = src_exif.get_ifd(0x8769)
+    if sub:
+        dst = out.get_ifd(0x8769)
+        for tag in KEEP_EXIF:
+            if tag in sub:
+                dst[tag] = sub[tag]
+    return out
+
+
 def make_thumbs(img, display_dest, small_dest):
-    """輸出兩種 JPEG 縮圖（含方向校正）：大圖給彈窗、小圖給清單／標記。"""
+    """輸出兩種 JPEG 縮圖（含方向校正、保留 GPS 與拍攝時間等 EXIF）：
+    大圖給彈窗與下載、小圖給清單／標記。"""
+    exif = keep_exif(img.getexif())
     base = ImageOps.exif_transpose(img).convert("RGB")
     display_dest.parent.mkdir(parents=True, exist_ok=True)
 
     disp = base.copy()
     disp.thumbnail((DISPLAY_MAX, DISPLAY_MAX))
-    disp.save(display_dest, "JPEG", quality=DISPLAY_Q, optimize=True, progressive=True)
+    disp.save(display_dest, "JPEG", quality=DISPLAY_Q, optimize=True,
+              progressive=True, exif=exif)
 
     small = base.copy()
     small.thumbnail((SMALL_MAX, SMALL_MAX))
-    small.save(small_dest, "JPEG", quality=SMALL_Q, optimize=True, progressive=True)
+    small.save(small_dest, "JPEG", quality=SMALL_Q, optimize=True,
+               progressive=True, exif=exif)
 
 
 def add_locations(photos):
