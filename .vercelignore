@@ -5,6 +5,9 @@
 # 原始大檔（約 1.2GB）：不對外發佈，只保留在 repo 內
 photos
 
+# 待整理的投稿照片：只是中轉區，不對外發佈
+livingstreet-intake
+
 # 建置腳本（本機／GitHub Action 使用）
 scripts
 
