@@ -1,4 +1,168 @@
 {
+ "iconDefs": [
+  {
+   "id": "01",
+   "name": "座椅花箱",
+   "group": "空間改造",
+   "src": "assets/icons/01-parklet.webp"
+  },
+  {
+   "id": "02",
+   "name": "居民露台",
+   "group": "空間改造",
+   "src": "assets/icons/02-resident-terrace.webp"
+  },
+  {
+   "id": "03",
+   "name": "試辦設施",
+   "group": "空間改造",
+   "src": "assets/icons/03-trial-seating.webp"
+  },
+  {
+   "id": "04",
+   "name": "鄰里共聚",
+   "group": "空間改造",
+   "src": "assets/icons/04-neighborhood-gathering.webp"
+  },
+  {
+   "id": "05",
+   "name": "花箱植栽",
+   "group": "空間改造",
+   "src": "assets/icons/05-staggered-planters.webp"
+  },
+  {
+   "id": "06",
+   "name": "街道遊戲",
+   "group": "空間改造",
+   "src": "assets/icons/06-street-play.webp"
+  },
+  {
+   "id": "07",
+   "name": "共享花園",
+   "group": "空間改造",
+   "src": "assets/icons/07-shared-garden.webp"
+  },
+  {
+   "id": "08",
+   "name": "停留平台",
+   "group": "空間改造",
+   "src": "assets/icons/08-courtyard-platform.webp"
+  },
+  {
+   "id": "09",
+   "name": "綠化庭院",
+   "group": "空間改造",
+   "src": "assets/icons/09-green-courtyard.webp"
+  },
+  {
+   "id": "10",
+   "name": "親水座階",
+   "group": "空間改造",
+   "src": "assets/icons/10-waterside-steps.webp"
+  },
+  {
+   "id": "11",
+   "name": "速限30",
+   "group": "交通管制",
+   "src": "assets/icons/11-speed-30.webp"
+  },
+  {
+   "id": "12",
+   "name": "寧靜區入口",
+   "group": "交通管制",
+   "src": "assets/icons/12-traffic-calmed-entry.webp"
+  },
+  {
+   "id": "13",
+   "name": "禁止進入",
+   "group": "交通管制",
+   "src": "assets/icons/13-no-entry.webp"
+  },
+  {
+   "id": "14",
+   "name": "單行道",
+   "group": "交通管制",
+   "src": "assets/icons/14-one-way.webp"
+  },
+  {
+   "id": "15",
+   "name": "禁止汽車",
+   "group": "交通管制",
+   "src": "assets/icons/15-no-cars.webp"
+  },
+  {
+   "id": "16",
+   "name": "禁止停車",
+   "group": "交通管制",
+   "src": "assets/icons/16-no-parking.webp"
+  },
+  {
+   "id": "17",
+   "name": "裝卸車位",
+   "group": "交通管制",
+   "src": "assets/icons/17-loading-bay.webp"
+  },
+  {
+   "id": "18",
+   "name": "自行車停車",
+   "group": "交通管制",
+   "src": "assets/icons/18-bicycle-parking.webp"
+  },
+  {
+   "id": "19",
+   "name": "行人穿越",
+   "group": "交通管制",
+   "src": "assets/icons/19-pedestrian-crossing.webp"
+  },
+  {
+   "id": "20",
+   "name": "行人專用",
+   "group": "交通管制",
+   "src": "assets/icons/20-pedestrian-zone.webp"
+  },
+  {
+   "id": "21",
+   "name": "自行車道",
+   "group": "交通管制",
+   "src": "assets/icons/21-cycle-path.webp"
+  },
+  {
+   "id": "22",
+   "name": "抬升路口",
+   "group": "交通管制",
+   "src": "assets/icons/22-raised-intersection.webp"
+  },
+  {
+   "id": "23",
+   "name": "減速丘",
+   "group": "交通管制",
+   "src": "assets/icons/23-speed-hump.webp"
+  },
+  {
+   "id": "24",
+   "name": "阻車柱",
+   "group": "交通管制",
+   "src": "assets/icons/24-bollard-filter.webp"
+  },
+  {
+   "id": "25",
+   "name": "車道縮減",
+   "group": "交通管制",
+   "src": "assets/icons/25-street-narrowing.webp"
+  }
+ ],
+ "secIcons": {
+  "7.1": "24",
+  "7.2": "15",
+  "7.3": "16",
+  "7.4": "12",
+  "7.5": "25",
+  "7.7": "01",
+  "8.2": "17",
+  "8.3": "18",
+  "8.4": "19",
+  "8.6": "13"
+ },
  "title": "荷德生活街區考察實景圖錄",
  "version": "2026-12-09",
  "sections": [
@@ -143,7 +307,10 @@
    "lng": null,
    "image": "atlas/img/D4-1340.jpg",
    "thumb": "atlas/thumb/D4-1340.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D4-1072",
@@ -167,7 +334,12 @@
    "lng": 13.465542,
    "image": "atlas/img/D4-1072.jpg",
    "thumb": "atlas/thumb/D4-1072.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24",
+    "14",
+    "13"
+   ]
   },
   {
    "key": "D4-5106",
@@ -191,7 +363,10 @@
    "lng": 13.388819,
    "image": "atlas/img/D4-5106.jpg",
    "thumb": "atlas/thumb/D4-5106.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D4-5112",
@@ -215,7 +390,12 @@
    "lng": 13.388367,
    "image": "atlas/img/D4-5112.jpg",
    "thumb": "atlas/thumb/D4-5112.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "05",
+    "24",
+    "08"
+   ]
   },
   {
    "key": "D4-4035",
@@ -239,7 +419,11 @@
    "lng": 13.418397,
    "image": "atlas/img/D4-4035.jpg",
    "thumb": "atlas/thumb/D4-4035.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "15",
+    "24"
+   ]
   },
   {
    "key": "D4-1330",
@@ -263,7 +447,10 @@
    "lng": null,
    "image": "atlas/img/D4-1330.jpg",
    "thumb": "atlas/thumb/D4-1330.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D4-1077",
@@ -287,7 +474,11 @@
    "lng": 13.411583,
    "image": "atlas/img/D4-1077.jpg",
    "thumb": "atlas/thumb/D4-1077.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "21",
+    "24"
+   ]
   },
   {
    "key": "D1-026",
@@ -313,7 +504,10 @@
    "lng": 5.11235,
    "image": "atlas/img/D1-026.jpg",
    "thumb": "atlas/thumb/D1-026.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "10"
+   ]
   },
   {
    "key": "D2-197",
@@ -339,7 +533,8 @@
    "lng": 4.357042,
    "image": "atlas/img/D2-197.jpg",
    "thumb": "atlas/thumb/D2-197.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-022",
@@ -365,7 +560,8 @@
    "lng": 4.352686,
    "image": "atlas/img/D2-022.jpg",
    "thumb": "atlas/thumb/D2-022.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D3-721",
@@ -393,7 +589,10 @@
    "lng": 4.899475,
    "image": "atlas/img/D3-721.jpg",
    "thumb": "atlas/thumb/D3-721.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D1-063",
@@ -420,7 +619,10 @@
    "lng": 5.118294,
    "image": "atlas/img/D1-063.jpg",
    "thumb": "atlas/thumb/D1-063.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17"
+   ]
   },
   {
    "key": "D1-095",
@@ -446,7 +648,11 @@
    "lng": 5.120664,
    "image": "atlas/img/D1-095.jpg",
    "thumb": "atlas/thumb/D1-095.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "14",
+    "21"
+   ]
   },
   {
    "key": "D2-048",
@@ -470,7 +676,12 @@
    "lng": 4.353275,
    "image": "atlas/img/D2-048.jpg",
    "thumb": "atlas/thumb/D2-048.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "12",
+    "13",
+    "09"
+   ]
   },
   {
    "key": "D4-3401",
@@ -496,7 +707,11 @@
    "lng": 13.409669,
    "image": "atlas/img/D4-3401.jpg",
    "thumb": "atlas/thumb/D4-3401.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "13",
+    "24"
+   ]
   },
   {
    "key": "D4-3277",
@@ -522,7 +737,12 @@
    "lng": 13.422372,
    "image": "atlas/img/D4-3277.jpg",
    "thumb": "atlas/thumb/D4-3277.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24",
+    "01",
+    "05"
+   ]
   },
   {
    "key": "D4-5239",
@@ -546,7 +766,11 @@
    "lng": 13.388506,
    "image": "atlas/img/D4-5239.jpg",
    "thumb": "atlas/thumb/D4-5239.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24",
+    "05"
+   ]
   },
   {
    "key": "D4-4189",
@@ -570,7 +794,11 @@
    "lng": 13.396878,
    "image": "atlas/img/D4-4189.jpg",
    "thumb": "atlas/thumb/D4-4189.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24",
+    "21"
+   ]
   },
   {
    "key": "D7-227",
@@ -597,7 +825,11 @@
    "lng": null,
    "image": "atlas/img/D7-227.jpg",
    "thumb": "atlas/thumb/D7-227.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "12",
+    "24"
+   ]
   },
   {
    "key": "D7-048",
@@ -624,7 +856,10 @@
    "lng": 13.741642,
    "image": "atlas/img/D7-048.jpg",
    "thumb": "atlas/thumb/D7-048.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D4-4071",
@@ -648,7 +883,8 @@
    "lng": 13.414814,
    "image": "atlas/img/D4-4071.jpg",
    "thumb": "atlas/thumb/D4-4071.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D4-148",
@@ -672,7 +908,8 @@
    "lng": 13.411247,
    "image": "atlas/img/D4-148.jpg",
    "thumb": "atlas/thumb/D4-148.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-377",
@@ -698,7 +935,8 @@
    "lng": 4.353447,
    "image": "atlas/img/D2-377.jpg",
    "thumb": "atlas/thumb/D2-377.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D1-308",
@@ -724,7 +962,8 @@
    "lng": 5.120981,
    "image": "atlas/img/D1-308.jpg",
    "thumb": "atlas/thumb/D1-308.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D4-3484",
@@ -750,7 +989,10 @@
    "lng": 13.421419,
    "image": "atlas/img/D4-3484.jpg",
    "thumb": "atlas/thumb/D4-3484.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "16"
+   ]
   },
   {
    "key": "D4-3464",
@@ -776,7 +1018,10 @@
    "lng": 13.421592,
    "image": "atlas/img/D4-3464.jpg",
    "thumb": "atlas/thumb/D4-3464.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "16"
+   ]
   },
   {
    "key": "D1-068",
@@ -802,7 +1047,10 @@
    "lng": 5.113822,
    "image": "atlas/img/D1-068.jpg",
    "thumb": "atlas/thumb/D1-068.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "18"
+   ]
   },
   {
    "key": "D1-104",
@@ -828,7 +1076,10 @@
    "lng": 5.106381,
    "image": "atlas/img/D1-104.jpg",
    "thumb": "atlas/thumb/D1-104.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "18"
+   ]
   },
   {
    "key": "D3-021",
@@ -854,7 +1105,10 @@
    "lng": 4.894847,
    "image": "atlas/img/D3-021.jpg",
    "thumb": "atlas/thumb/D3-021.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "18"
+   ]
   },
   {
    "key": "D3-462",
@@ -880,7 +1134,11 @@
    "lng": null,
    "image": "atlas/img/D3-462.jpg",
    "thumb": "atlas/thumb/D3-462.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "16",
+    "18"
+   ]
   },
   {
    "key": "D1-298",
@@ -904,7 +1162,12 @@
    "lng": 5.120492,
    "image": "atlas/img/D1-298.jpg",
    "thumb": "atlas/thumb/D1-298.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "05",
+    "14",
+    "21"
+   ]
   },
   {
    "key": "D2-087",
@@ -930,7 +1193,11 @@
    "lng": 4.354456,
    "image": "atlas/img/D2-087.jpg",
    "thumb": "atlas/thumb/D2-087.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "21",
+    "11"
+   ]
   },
   {
    "key": "D2-078",
@@ -954,7 +1221,10 @@
    "lng": 4.351894,
    "image": "atlas/img/D2-078.jpg",
    "thumb": "atlas/thumb/D2-078.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "11"
+   ]
   },
   {
    "key": "D4-3312",
@@ -980,7 +1250,12 @@
    "lng": 13.425208,
    "image": "atlas/img/D4-3312.jpg",
    "thumb": "atlas/thumb/D4-3312.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "20",
+    "05",
+    "11"
+   ]
   },
   {
    "key": "D4-5012",
@@ -1004,7 +1279,12 @@
    "lng": 13.438297,
    "image": "atlas/img/D4-5012.jpg",
    "thumb": "atlas/thumb/D4-5012.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "12",
+    "24",
+    "25"
+   ]
   },
   {
    "key": "D11-873",
@@ -1030,7 +1310,10 @@
    "lng": 14.395744,
    "image": "atlas/img/D11-873.jpg",
    "thumb": "atlas/thumb/D11-873.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "12"
+   ]
   },
   {
    "key": "D3-495",
@@ -1057,7 +1340,11 @@
    "lng": 4.89395,
    "image": "atlas/img/D3-495.jpg",
    "thumb": "atlas/thumb/D3-495.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "20",
+    "17"
+   ]
   },
   {
    "key": "D4-1318",
@@ -1083,7 +1370,12 @@
    "lng": null,
    "image": "atlas/img/D4-1318.jpg",
    "thumb": "atlas/thumb/D4-1318.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "06",
+    "16",
+    "13"
+   ]
   },
   {
    "key": "D1-096",
@@ -1107,7 +1399,11 @@
    "lng": 5.120886,
    "image": "atlas/img/D1-096.jpg",
    "thumb": "atlas/thumb/D1-096.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "22",
+    "25"
+   ]
   },
   {
    "key": "D3-425",
@@ -1133,7 +1429,8 @@
    "lng": 4.89005,
    "image": "atlas/img/D3-425.jpg",
    "thumb": "atlas/thumb/D3-425.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D4-4255",
@@ -1159,7 +1456,11 @@
    "lng": 13.391119,
    "image": "atlas/img/D4-4255.jpg",
    "thumb": "atlas/thumb/D4-4255.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "05",
+    "21"
+   ]
   },
   {
    "key": "D4-4232",
@@ -1183,7 +1484,12 @@
    "lng": 13.393039,
    "image": "atlas/img/D4-4232.jpg",
    "thumb": "atlas/thumb/D4-4232.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "05",
+    "21",
+    "24"
+   ]
   },
   {
    "key": "D4-3327",
@@ -1207,7 +1513,12 @@
    "lng": 13.426339,
    "image": "atlas/img/D4-3327.jpg",
    "thumb": "atlas/thumb/D4-3327.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "19",
+    "24",
+    "25"
+   ]
   },
   {
    "key": "D4-1161",
@@ -1231,7 +1542,8 @@
    "lng": 13.421083,
    "image": "atlas/img/D4-1161.jpg",
    "thumb": "atlas/thumb/D4-1161.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D7-109",
@@ -1255,7 +1567,10 @@
    "lng": 13.748222,
    "image": "atlas/img/D7-109.jpg",
    "thumb": "atlas/thumb/D7-109.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "21"
+   ]
   },
   {
    "key": "D2-846",
@@ -1281,7 +1596,10 @@
    "lng": 4.471847,
    "image": "atlas/img/D2-846.jpg",
    "thumb": "atlas/thumb/D2-846.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "21"
+   ]
   },
   {
    "key": "D2-009",
@@ -1305,7 +1623,10 @@
    "lng": 4.353133,
    "image": "atlas/img/D2-009.jpg",
    "thumb": "atlas/thumb/D2-009.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "06"
+   ]
   },
   {
    "key": "D1-090",
@@ -1329,7 +1650,8 @@
    "lng": 5.120558,
    "image": "atlas/img/D1-090.jpg",
    "thumb": "atlas/thumb/D1-090.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D3-418",
@@ -1356,7 +1678,10 @@
    "lng": 4.893828,
    "image": "atlas/img/D3-418.jpg",
    "thumb": "atlas/thumb/D3-418.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D3-208",
@@ -1382,7 +1707,12 @@
    "lng": 4.890633,
    "image": "atlas/img/D3-208.jpg",
    "thumb": "atlas/thumb/D3-208.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "19",
+    "21",
+    "24"
+   ]
   },
   {
    "key": "D1-069",
@@ -1409,7 +1739,10 @@
    "lng": 5.111119,
    "image": "atlas/img/D1-069.jpg",
    "thumb": "atlas/thumb/D1-069.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "15"
+   ]
   },
   {
    "key": "D2-111",
@@ -1435,7 +1768,8 @@
    "lng": 4.469522,
    "image": "atlas/img/D2-111.jpg",
    "thumb": "atlas/thumb/D2-111.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-245",
@@ -1461,7 +1795,8 @@
    "lng": 4.356667,
    "image": "atlas/img/D2-245.jpg",
    "thumb": "atlas/thumb/D2-245.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-041",
@@ -1485,7 +1820,11 @@
    "lng": 4.353767,
    "image": "atlas/img/D2-041.jpg",
    "thumb": "atlas/thumb/D2-041.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "21",
+    "24"
+   ]
   },
   {
    "key": "D3-523",
@@ -1512,7 +1851,10 @@
    "lng": 4.896869,
    "image": "atlas/img/D3-523.jpg",
    "thumb": "atlas/thumb/D3-523.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "19"
+   ]
   },
   {
    "key": "D3-005",
@@ -1539,7 +1881,8 @@
    "lng": 4.894669,
    "image": "atlas/img/D3-005.jpg",
    "thumb": "atlas/thumb/D3-005.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D4-5464",
@@ -1565,7 +1908,10 @@
    "lng": 13.374497,
    "image": "atlas/img/D4-5464.jpg",
    "thumb": "atlas/thumb/D4-5464.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "21"
+   ]
   },
   {
    "key": "D11-872",
@@ -1592,7 +1938,10 @@
    "lng": 14.438019,
    "image": "atlas/img/D11-872.jpg",
    "thumb": "atlas/thumb/D11-872.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "19"
+   ]
   },
   {
    "key": "D11-871",
@@ -1619,7 +1968,10 @@
    "lng": 14.437342,
    "image": "atlas/img/D11-871.jpg",
    "thumb": "atlas/thumb/D11-871.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "19"
+   ]
   },
   {
    "key": "D7-864",
@@ -1645,7 +1997,10 @@
    "lng": 13.753786,
    "image": "atlas/img/D7-864.jpg",
    "thumb": "atlas/thumb/D7-864.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D4-5142",
@@ -1671,7 +2026,11 @@
    "lng": 13.389244,
    "image": "atlas/img/D4-5142.jpg",
    "thumb": "atlas/thumb/D4-5142.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "01",
+    "05"
+   ]
   },
   {
    "key": "D4-4016",
@@ -1697,7 +2056,11 @@
    "lng": 13.418108,
    "image": "atlas/img/D4-4016.jpg",
    "thumb": "atlas/thumb/D4-4016.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "02",
+    "16"
+   ]
   },
   {
    "key": "D7-866",
@@ -1723,7 +2086,10 @@
    "lng": 13.753306,
    "image": "atlas/img/D7-866.jpg",
    "thumb": "atlas/thumb/D7-866.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "03"
+   ]
   },
   {
    "key": "D4-5191",
@@ -1749,7 +2115,10 @@
    "lng": 13.391947,
    "image": "atlas/img/D4-5191.jpg",
    "thumb": "atlas/thumb/D4-5191.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "04"
+   ]
   },
   {
    "key": "D4-1075",
@@ -1773,7 +2142,10 @@
    "lng": 13.467292,
    "image": "atlas/img/D4-1075.jpg",
    "thumb": "atlas/thumb/D4-1075.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "05"
+   ]
   },
   {
    "key": "D4-1360",
@@ -1799,7 +2171,10 @@
    "lng": null,
    "image": "atlas/img/D4-1360.jpg",
    "thumb": "atlas/thumb/D4-1360.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "06"
+   ]
   },
   {
    "key": "D2-059",
@@ -1825,7 +2200,12 @@
    "lng": 4.351772,
    "image": "atlas/img/D2-059.jpg",
    "thumb": "atlas/thumb/D2-059.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "09",
+    "07",
+    "06"
+   ]
   },
   {
    "key": "D2-840",
@@ -1851,7 +2231,10 @@
    "lng": 4.467806,
    "image": "atlas/img/D2-840.jpg",
    "thumb": "atlas/thumb/D2-840.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "09"
+   ]
   },
   {
    "key": "D7-010",
@@ -1877,7 +2260,10 @@
    "lng": 13.754036,
    "image": "atlas/img/D7-010.jpg",
    "thumb": "atlas/thumb/D7-010.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "09"
+   ]
   },
   {
    "key": "D1-049",
@@ -1903,7 +2289,10 @@
    "lng": 5.112272,
    "image": "atlas/img/D1-049.jpg",
    "thumb": "atlas/thumb/D1-049.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "10"
+   ]
   },
   {
    "key": "D4-4005",
@@ -1927,7 +2316,10 @@
    "lng": 13.418439,
    "image": "atlas/img/D4-4005.jpg",
    "thumb": "atlas/thumb/D4-4005.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D4-4003",
@@ -1951,7 +2343,10 @@
    "lng": 13.418697,
    "image": "atlas/img/D4-4003.jpg",
    "thumb": "atlas/thumb/D4-4003.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D4-4367",
@@ -1975,7 +2370,10 @@
    "lng": 13.4096,
    "image": "atlas/img/D4-4367.jpg",
    "thumb": "atlas/thumb/D4-4367.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D7-056",
@@ -2001,7 +2399,10 @@
    "lng": 13.742411,
    "image": "atlas/img/D7-056.jpg",
    "thumb": "atlas/thumb/D7-056.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "20"
+   ]
   },
   {
    "key": "D7-068",
@@ -2025,7 +2426,8 @@
    "lng": 13.745725,
    "image": "atlas/img/D7-068.jpg",
    "thumb": "atlas/thumb/D7-068.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D3-564",
@@ -2052,7 +2454,8 @@
    "lng": 4.892986,
    "image": "atlas/img/D3-564.jpg",
    "thumb": "atlas/thumb/D3-564.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D3-025",
@@ -2078,7 +2481,8 @@
    "lng": 4.894872,
    "image": "atlas/img/D3-025.jpg",
    "thumb": "atlas/thumb/D3-025.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-396",
@@ -2104,7 +2508,8 @@
    "lng": 4.472403,
    "image": "atlas/img/D2-396.jpg",
    "thumb": "atlas/thumb/D2-396.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-368",
@@ -2128,7 +2533,8 @@
    "lng": 4.351883,
    "image": "atlas/img/D2-368.jpg",
    "thumb": "atlas/thumb/D2-368.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D1-105",
@@ -2154,7 +2560,8 @@
    "lng": 5.106361,
    "image": "atlas/img/D1-105.jpg",
    "thumb": "atlas/thumb/D1-105.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-265",
@@ -2181,7 +2588,12 @@
    "lng": 4.360164,
    "image": "atlas/img/D2-265.jpg",
    "thumb": "atlas/thumb/D2-265.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17",
+    "10",
+    "13"
+   ]
   },
   {
    "key": "D3-295",
@@ -2208,7 +2620,10 @@
    "lng": 4.890386,
    "image": "atlas/img/D3-295.jpg",
    "thumb": "atlas/thumb/D3-295.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17"
+   ]
   },
   {
    "key": "D3-129",
@@ -2235,7 +2650,12 @@
    "lng": 4.893017,
    "image": "atlas/img/D3-129.jpg",
    "thumb": "atlas/thumb/D3-129.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17",
+    "16",
+    "18"
+   ]
   },
   {
    "key": "D1-259",
@@ -2261,7 +2681,10 @@
    "lng": 5.116497,
    "image": "atlas/img/D1-259.jpg",
    "thumb": "atlas/thumb/D1-259.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17"
+   ]
   },
   {
    "key": "D1-228",
@@ -2287,7 +2710,11 @@
    "lng": 5.115692,
    "image": "atlas/img/D1-228.jpg",
    "thumb": "atlas/thumb/D1-228.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17",
+    "21"
+   ]
   },
   {
    "key": "D2-828",
@@ -2313,7 +2740,10 @@
    "lng": 4.353611,
    "image": "atlas/img/D2-828.jpg",
    "thumb": "atlas/thumb/D2-828.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17"
+   ]
   },
   {
    "key": "D3-686",
@@ -2339,7 +2769,12 @@
    "lng": 4.889644,
    "image": "atlas/img/D3-686.jpg",
    "thumb": "atlas/thumb/D3-686.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17",
+    "18",
+    "20"
+   ]
   },
   {
    "key": "D4-185",
@@ -2363,7 +2798,11 @@
    "lng": 13.391,
    "image": "atlas/img/D4-185.jpg",
    "thumb": "atlas/thumb/D4-185.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17",
+    "16"
+   ]
   },
   {
    "key": "D4-3455",
@@ -2389,7 +2828,11 @@
    "lng": 13.42145,
    "image": "atlas/img/D4-3455.jpg",
    "thumb": "atlas/thumb/D4-3455.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17",
+    "16"
+   ]
   },
   {
    "key": "D4-3102",
@@ -2415,7 +2858,12 @@
    "lng": 13.467086,
    "image": "atlas/img/D4-3102.jpg",
    "thumb": "atlas/thumb/D4-3102.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "20",
+    "17",
+    "05"
+   ]
   },
   {
    "key": "D2-407",
@@ -2441,7 +2889,8 @@
    "lng": 4.471203,
    "image": "atlas/img/D2-407.jpg",
    "thumb": "atlas/thumb/D2-407.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-801",
@@ -2465,7 +2914,8 @@
    "lng": 4.353247,
    "image": "atlas/img/D2-801.jpg",
    "thumb": "atlas/thumb/D2-801.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D3-577",
@@ -2493,7 +2943,10 @@
    "lng": 4.893936,
    "image": "atlas/img/D3-577.jpg",
    "thumb": "atlas/thumb/D3-577.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17"
+   ]
   },
   {
    "key": "D3-603",
@@ -2519,7 +2972,10 @@
    "lng": 4.891725,
    "image": "atlas/img/D3-603.jpg",
    "thumb": "atlas/thumb/D3-603.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17"
+   ]
   },
   {
    "key": "D3-684",
@@ -2545,7 +3001,10 @@
    "lng": 4.890072,
    "image": "atlas/img/D3-684.jpg",
    "thumb": "atlas/thumb/D3-684.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "18"
+   ]
   },
   {
    "key": "D4-036",
@@ -2569,7 +3028,10 @@
    "lng": 13.397075,
    "image": "atlas/img/D4-036.jpg",
    "thumb": "atlas/thumb/D4-036.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D4-3317",
@@ -2595,7 +3057,12 @@
    "lng": 13.425522,
    "image": "atlas/img/D4-3317.jpg",
    "thumb": "atlas/thumb/D4-3317.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "20",
+    "05",
+    "24"
+   ]
   },
   {
    "key": "D4-3513",
@@ -2619,7 +3086,10 @@
    "lng": 13.418875,
    "image": "atlas/img/D4-3513.jpg",
    "thumb": "atlas/thumb/D4-3513.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D4-1151",
@@ -2643,7 +3113,10 @@
    "lng": 13.4215,
    "image": "atlas/img/D4-1151.jpg",
    "thumb": "atlas/thumb/D4-1151.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "16"
+   ]
   },
   {
    "key": "D7-219",
@@ -2669,7 +3142,8 @@
    "lng": null,
    "image": "atlas/img/D7-219.jpg",
    "thumb": "atlas/thumb/D7-219.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-431",
@@ -2695,7 +3169,10 @@
    "lng": 4.470233,
    "image": "atlas/img/D2-431.jpg",
    "thumb": "atlas/thumb/D2-431.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "19"
+   ]
   },
   {
    "key": "D4-4279",
@@ -2719,7 +3196,11 @@
    "lng": 13.390106,
    "image": "atlas/img/D4-4279.jpg",
    "thumb": "atlas/thumb/D4-4279.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "24",
+    "19"
+   ]
   },
   {
    "key": "D1-119",
@@ -2745,7 +3226,8 @@
    "lng": null,
    "image": "atlas/img/D1-119.jpg",
    "thumb": "atlas/thumb/D1-119.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D3-341",
@@ -2772,7 +3254,8 @@
    "lng": 4.89945,
    "image": "atlas/img/D3-341.jpg",
    "thumb": "atlas/thumb/D3-341.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D4-3355",
@@ -2798,7 +3281,10 @@
    "lng": 13.427722,
    "image": "atlas/img/D4-3355.jpg",
    "thumb": "atlas/thumb/D4-3355.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "19"
+   ]
   },
   {
    "key": "D7-067",
@@ -2822,7 +3308,10 @@
    "lng": 13.745775,
    "image": "atlas/img/D7-067.jpg",
    "thumb": "atlas/thumb/D7-067.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "19"
+   ]
   },
   {
    "key": "D1-169",
@@ -2848,7 +3337,8 @@
    "lng": 5.109272,
    "image": "atlas/img/D1-169.jpg",
    "thumb": "atlas/thumb/D1-169.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D4-5513",
@@ -2874,7 +3364,8 @@
    "lng": 13.369594,
    "image": "atlas/img/D4-5513.jpg",
    "thumb": "atlas/thumb/D4-5513.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D3-511",
@@ -2901,7 +3392,11 @@
    "lng": 4.890839,
    "image": "atlas/img/D3-511.jpg",
    "thumb": "atlas/thumb/D3-511.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "19",
+    "21"
+   ]
   },
   {
    "key": "D7-164",
@@ -2928,7 +3423,10 @@
    "lng": 13.735606,
    "image": "atlas/img/D7-164.jpg",
    "thumb": "atlas/thumb/D7-164.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "20"
+   ]
   },
   {
    "key": "D2-830",
@@ -2954,7 +3452,10 @@
    "lng": 4.353303,
    "image": "atlas/img/D2-830.jpg",
    "thumb": "atlas/thumb/D2-830.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "12"
+   ]
   },
   {
    "key": "D2-166",
@@ -2978,7 +3479,8 @@
    "lng": 4.350933,
    "image": "atlas/img/D2-166.jpg",
    "thumb": "atlas/thumb/D2-166.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-121",
@@ -3004,7 +3506,11 @@
    "lng": 4.471592,
    "image": "atlas/img/D2-121.jpg",
    "thumb": "atlas/thumb/D2-121.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "18",
+    "21"
+   ]
   },
   {
    "key": "D3-063",
@@ -3031,7 +3537,8 @@
    "lng": 4.892986,
    "image": "atlas/img/D3-063.jpg",
    "thumb": "atlas/thumb/D3-063.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-249",
@@ -3057,7 +3564,8 @@
    "lng": 4.359553,
    "image": "atlas/img/D2-249.jpg",
    "thumb": "atlas/thumb/D2-249.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D3-266",
@@ -3083,7 +3591,10 @@
    "lng": 4.889894,
    "image": "atlas/img/D3-266.jpg",
    "thumb": "atlas/thumb/D3-266.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "05"
+   ]
   },
   {
    "key": "D1-369",
@@ -3110,7 +3621,10 @@
    "lng": 5.114042,
    "image": "atlas/img/D1-369.jpg",
    "thumb": "atlas/thumb/D1-369.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "20"
+   ]
   },
   {
    "key": "D4-4445",
@@ -3134,7 +3648,10 @@
    "lng": 13.429128,
    "image": "atlas/img/D4-4445.jpg",
    "thumb": "atlas/thumb/D4-4445.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "12"
+   ]
   },
   {
    "key": "D7-079",
@@ -3158,7 +3675,8 @@
    "lng": 13.746811,
    "image": "atlas/img/D7-079.jpg",
    "thumb": "atlas/thumb/D7-079.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D4-3267",
@@ -3182,7 +3700,8 @@
    "lng": 13.421761,
    "image": "atlas/img/D4-3267.jpg",
    "thumb": "atlas/thumb/D4-3267.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D1-303",
@@ -3208,7 +3727,8 @@
    "lng": 5.120814,
    "image": "atlas/img/D1-303.jpg",
    "thumb": "atlas/thumb/D1-303.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D2-266",
@@ -3235,7 +3755,12 @@
    "lng": 4.360164,
    "image": "atlas/img/D2-266.jpg",
    "thumb": "atlas/thumb/D2-266.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "17",
+    "10",
+    "13"
+   ]
   },
   {
    "key": "D3-313",
@@ -3262,7 +3787,11 @@
    "lng": 4.890503,
    "image": "atlas/img/D3-313.jpg",
    "thumb": "atlas/thumb/D3-313.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "20",
+    "17"
+   ]
   },
   {
    "key": "D1-083",
@@ -3289,7 +3818,10 @@
    "lng": 5.105972,
    "image": "atlas/img/D1-083.jpg",
    "thumb": "atlas/thumb/D1-083.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "20"
+   ]
   },
   {
    "key": "D3-311",
@@ -3315,7 +3847,10 @@
    "lng": 4.890478,
    "image": "atlas/img/D3-311.jpg",
    "thumb": "atlas/thumb/D3-311.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "18"
+   ]
   },
   {
    "key": "D4-4090",
@@ -3339,7 +3874,10 @@
    "lng": 13.410583,
    "image": "atlas/img/D4-4090.jpg",
    "thumb": "atlas/thumb/D4-4090.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "16"
+   ]
   },
   {
    "key": "D4-3502",
@@ -3363,7 +3901,10 @@
    "lng": 13.420469,
    "image": "atlas/img/D4-3502.jpg",
    "thumb": "atlas/thumb/D4-3502.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "16"
+   ]
   },
   {
    "key": "D4-3257",
@@ -3387,7 +3928,8 @@
    "lng": 13.419556,
    "image": "atlas/img/D4-3257.jpg",
    "thumb": "atlas/thumb/D4-3257.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": []
   },
   {
    "key": "D4-4088",
@@ -3411,7 +3953,10 @@
    "lng": 13.410664,
    "image": "atlas/img/D4-4088.jpg",
    "thumb": "atlas/thumb/D4-4088.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "13"
+   ]
   },
   {
    "key": "D7-867",
@@ -3437,7 +3982,12 @@
    "lng": 13.753308,
    "image": "atlas/img/D7-867.jpg",
    "thumb": "atlas/thumb/D7-867.jpg",
-   "tier": "精選分析"
+   "tier": "精選分析",
+   "icons": [
+    "18",
+    "16",
+    "05"
+   ]
   },
   {
    "key": "D4-032",
@@ -3456,7 +4006,11 @@
    "lng": 13.408525,
    "image": "atlas/img/D4-032.jpg",
    "thumb": "atlas/thumb/D4-032.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "24",
+    "18"
+   ]
   },
   {
    "key": "D4-5156",
@@ -3475,7 +4029,10 @@
    "lng": 13.390297,
    "image": "atlas/img/D4-5156.jpg",
    "thumb": "atlas/thumb/D4-5156.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D4-1239",
@@ -3494,7 +4051,10 @@
    "lng": 13.440133,
    "image": "atlas/img/D4-1239.jpg",
    "thumb": "atlas/thumb/D4-1239.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "18"
+   ]
   },
   {
    "key": "D4-1243",
@@ -3513,7 +4073,8 @@
    "lng": 13.438403,
    "image": "atlas/img/D4-1243.jpg",
    "thumb": "atlas/thumb/D4-1243.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D3-282",
@@ -3534,7 +4095,10 @@
    "lng": 4.890569,
    "image": "atlas/img/D3-282.jpg",
    "thumb": "atlas/thumb/D3-282.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "14"
+   ]
   },
   {
    "key": "D1-060",
@@ -3555,7 +4119,10 @@
    "lng": 5.116403,
    "image": "atlas/img/D1-060.jpg",
    "thumb": "atlas/thumb/D1-060.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D4-3258",
@@ -3574,7 +4141,12 @@
    "lng": 13.419556,
    "image": "atlas/img/D4-3258.jpg",
    "thumb": "atlas/thumb/D4-3258.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "16",
+    "24",
+    "15"
+   ]
   },
   {
    "key": "D7-062",
@@ -3595,7 +4167,11 @@
    "lng": 13.744211,
    "image": "atlas/img/D7-062.jpg",
    "thumb": "atlas/thumb/D7-062.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "24",
+    "03"
+   ]
   },
   {
    "key": "D4-3481",
@@ -3616,7 +4192,8 @@
    "lng": 13.421514,
    "image": "atlas/img/D4-3481.jpg",
    "thumb": "atlas/thumb/D4-3481.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D3-452",
@@ -3638,7 +4215,8 @@
    "lng": null,
    "image": "atlas/img/D3-452.jpg",
    "thumb": "atlas/thumb/D3-452.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D1-067",
@@ -3659,7 +4237,10 @@
    "lng": 5.116031,
    "image": "atlas/img/D1-067.jpg",
    "thumb": "atlas/thumb/D1-067.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "18"
+   ]
   },
   {
    "key": "D3-023",
@@ -3681,7 +4262,10 @@
    "lng": 4.894817,
    "image": "atlas/img/D3-023.jpg",
    "thumb": "atlas/thumb/D3-023.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "18"
+   ]
   },
   {
    "key": "D11-297",
@@ -3703,7 +4287,8 @@
    "lng": 14.388311,
    "image": "atlas/img/D11-297.jpg",
    "thumb": "atlas/thumb/D11-297.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-1324",
@@ -3722,7 +4307,11 @@
    "lng": null,
    "image": "atlas/img/D4-1324.jpg",
    "thumb": "atlas/thumb/D4-1324.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "12",
+    "25"
+   ]
   },
   {
    "key": "D1-116",
@@ -3743,7 +4332,10 @@
    "lng": null,
    "image": "atlas/img/D1-116.jpg",
    "thumb": "atlas/thumb/D1-116.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "21"
+   ]
   },
   {
    "key": "D11-307",
@@ -3764,7 +4356,10 @@
    "lng": 14.396836,
    "image": "atlas/img/D11-307.jpg",
    "thumb": "atlas/thumb/D11-307.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "20"
+   ]
   },
   {
    "key": "D4-3225",
@@ -3785,7 +4380,10 @@
    "lng": 13.417389,
    "image": "atlas/img/D4-3225.jpg",
    "thumb": "atlas/thumb/D4-3225.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "21"
+   ]
   },
   {
    "key": "D7-205",
@@ -3804,7 +4402,11 @@
    "lng": null,
    "image": "atlas/img/D7-205.jpg",
    "thumb": "atlas/thumb/D7-205.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "11",
+    "25"
+   ]
   },
   {
    "key": "D2-367",
@@ -3823,7 +4425,10 @@
    "lng": 4.353014,
    "image": "atlas/img/D2-367.jpg",
    "thumb": "atlas/thumb/D2-367.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "19"
+   ]
   },
   {
    "key": "D4-154",
@@ -3842,7 +4447,12 @@
    "lng": 13.423736,
    "image": "atlas/img/D4-154.jpg",
    "thumb": "atlas/thumb/D4-154.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "05",
+    "19",
+    "18"
+   ]
   },
   {
    "key": "D4-3344",
@@ -3863,7 +4473,11 @@
    "lng": 13.427728,
    "image": "atlas/img/D4-3344.jpg",
    "thumb": "atlas/thumb/D4-3344.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "19",
+    "21"
+   ]
   },
   {
    "key": "D3-743",
@@ -3884,7 +4498,11 @@
    "lng": 4.899261,
    "image": "atlas/img/D3-743.jpg",
    "thumb": "atlas/thumb/D3-743.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "21",
+    "19"
+   ]
   },
   {
    "key": "D4-1082",
@@ -3903,7 +4521,12 @@
    "lng": 13.415381,
    "image": "atlas/img/D4-1082.jpg",
    "thumb": "atlas/thumb/D4-1082.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "21",
+    "19",
+    "24"
+   ]
   },
   {
    "key": "D1-258",
@@ -3922,7 +4545,8 @@
    "lng": 5.116494,
    "image": "atlas/img/D1-258.jpg",
    "thumb": "atlas/thumb/D1-258.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-1294",
@@ -3941,7 +4565,8 @@
    "lng": null,
    "image": "atlas/img/D4-1294.jpg",
    "thumb": "atlas/thumb/D4-1294.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D1-245",
@@ -3962,7 +4587,8 @@
    "lng": 5.116697,
    "image": "atlas/img/D1-245.jpg",
    "thumb": "atlas/thumb/D1-245.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D7-861",
@@ -3983,7 +4609,8 @@
    "lng": 13.752167,
    "image": "atlas/img/D7-861.jpg",
    "thumb": "atlas/thumb/D7-861.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D7-002",
@@ -4004,7 +4631,8 @@
    "lng": 13.740161,
    "image": "atlas/img/D7-002.jpg",
    "thumb": "atlas/thumb/D7-002.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D1-139",
@@ -4023,7 +4651,8 @@
    "lng": 4.820253,
    "image": "atlas/img/D1-139.jpg",
    "thumb": "atlas/thumb/D1-139.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-4389",
@@ -4042,7 +4671,8 @@
    "lng": 13.410356,
    "image": "atlas/img/D4-4389.jpg",
    "thumb": "atlas/thumb/D4-4389.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-5143",
@@ -4063,7 +4693,10 @@
    "lng": 13.389236,
    "image": "atlas/img/D4-5143.jpg",
    "thumb": "atlas/thumb/D4-5143.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "01"
+   ]
   },
   {
    "key": "D4-5213",
@@ -4084,7 +4717,10 @@
    "lng": 13.391697,
    "image": "atlas/img/D4-5213.jpg",
    "thumb": "atlas/thumb/D4-5213.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "04"
+   ]
   },
   {
    "key": "D4-028",
@@ -4105,7 +4741,10 @@
    "lng": 13.418025,
    "image": "atlas/img/D4-028.jpg",
    "thumb": "atlas/thumb/D4-028.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "04"
+   ]
   },
   {
    "key": "D7-076",
@@ -4124,7 +4763,11 @@
    "lng": 13.746672,
    "image": "atlas/img/D7-076.jpg",
    "thumb": "atlas/thumb/D7-076.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "09",
+    "06"
+   ]
   },
   {
    "key": "D2-839",
@@ -4145,7 +4788,12 @@
    "lng": 4.468542,
    "image": "atlas/img/D2-839.jpg",
    "thumb": "atlas/thumb/D2-839.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "09",
+    "04",
+    "05"
+   ]
   },
   {
    "key": "D3-490",
@@ -4167,7 +4815,10 @@
    "lng": 4.892808,
    "image": "atlas/img/D3-490.jpg",
    "thumb": "atlas/thumb/D3-490.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "10"
+   ]
   },
   {
    "key": "D3-357",
@@ -4188,7 +4839,10 @@
    "lng": 4.899572,
    "image": "atlas/img/D3-357.jpg",
    "thumb": "atlas/thumb/D3-357.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "09"
+   ]
   },
   {
    "key": "D1-334",
@@ -4210,7 +4864,8 @@
    "lng": 5.108053,
    "image": "atlas/img/D1-334.jpg",
    "thumb": "atlas/thumb/D1-334.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-4027",
@@ -4229,7 +4884,8 @@
    "lng": 13.417544,
    "image": "atlas/img/D4-4027.jpg",
    "thumb": "atlas/thumb/D4-4027.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-4388",
@@ -4248,7 +4904,8 @@
    "lng": 13.409825,
    "image": "atlas/img/D4-4388.jpg",
    "thumb": "atlas/thumb/D4-4388.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D2-402",
@@ -4269,7 +4926,10 @@
    "lng": 4.471803,
    "image": "atlas/img/D2-402.jpg",
    "thumb": "atlas/thumb/D2-402.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D2-220",
@@ -4288,7 +4948,10 @@
    "lng": 4.352222,
    "image": "atlas/img/D2-220.jpg",
    "thumb": "atlas/thumb/D2-220.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "09"
+   ]
   },
   {
    "key": "D3-437",
@@ -4309,7 +4972,8 @@
    "lng": null,
    "image": "atlas/img/D3-437.jpg",
    "thumb": "atlas/thumb/D3-437.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-3483",
@@ -4330,7 +4994,10 @@
    "lng": 13.421433,
    "image": "atlas/img/D4-3483.jpg",
    "thumb": "atlas/thumb/D4-3483.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "17"
+   ]
   },
   {
    "key": "D4-4156",
@@ -4349,7 +5016,10 @@
    "lng": 13.400811,
    "image": "atlas/img/D4-4156.jpg",
    "thumb": "atlas/thumb/D4-4156.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "17"
+   ]
   },
   {
    "key": "D11-302",
@@ -4371,7 +5041,8 @@
    "lng": 14.391856,
    "image": "atlas/img/D11-302.jpg",
    "thumb": "atlas/thumb/D11-302.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-4375",
@@ -4390,7 +5061,11 @@
    "lng": 13.410078,
    "image": "atlas/img/D4-4375.jpg",
    "thumb": "atlas/thumb/D4-4375.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "16",
+    "17"
+   ]
   },
   {
    "key": "D1-054",
@@ -4411,7 +5086,10 @@
    "lng": 5.115728,
    "image": "atlas/img/D1-054.jpg",
    "thumb": "atlas/thumb/D1-054.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "17"
+   ]
   },
   {
    "key": "D1-317",
@@ -4432,7 +5110,8 @@
    "lng": 5.121653,
    "image": "atlas/img/D1-317.jpg",
    "thumb": "atlas/thumb/D1-317.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D2-018",
@@ -4453,7 +5132,8 @@
    "lng": 4.352186,
    "image": "atlas/img/D2-018.jpg",
    "thumb": "atlas/thumb/D2-018.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D2-277",
@@ -4474,7 +5154,8 @@
    "lng": 4.359631,
    "image": "atlas/img/D2-277.jpg",
    "thumb": "atlas/thumb/D2-277.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-3469",
@@ -4495,7 +5176,11 @@
    "lng": 13.421889,
    "image": "atlas/img/D4-3469.jpg",
    "thumb": "atlas/thumb/D4-3469.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "12",
+    "18"
+   ]
   },
   {
    "key": "D4-3371",
@@ -4517,7 +5202,10 @@
    "lng": 13.429331,
    "image": "atlas/img/D4-3371.jpg",
    "thumb": "atlas/thumb/D4-3371.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "24"
+   ]
   },
   {
    "key": "D1-154",
@@ -4536,7 +5224,8 @@
    "lng": 5.1217,
    "image": "atlas/img/D1-154.jpg",
    "thumb": "atlas/thumb/D1-154.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D3-049",
@@ -4558,7 +5247,8 @@
    "lng": 4.893006,
    "image": "atlas/img/D3-049.jpg",
    "thumb": "atlas/thumb/D3-049.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D3-669",
@@ -4579,7 +5269,10 @@
    "lng": 4.890603,
    "image": "atlas/img/D3-669.jpg",
    "thumb": "atlas/thumb/D3-669.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "19"
+   ]
   },
   {
    "key": "D3-610",
@@ -4600,7 +5293,8 @@
    "lng": 4.893144,
    "image": "atlas/img/D3-610.jpg",
    "thumb": "atlas/thumb/D3-610.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-3232",
@@ -4621,7 +5315,10 @@
    "lng": 13.417911,
    "image": "atlas/img/D4-3232.jpg",
    "thumb": "atlas/thumb/D4-3232.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "25"
+   ]
   },
   {
    "key": "D4-3239",
@@ -4642,7 +5339,10 @@
    "lng": 13.418372,
    "image": "atlas/img/D4-3239.jpg",
    "thumb": "atlas/thumb/D4-3239.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "19"
+   ]
   },
   {
    "key": "D2-803",
@@ -4663,7 +5363,10 @@
    "lng": 4.356256,
    "image": "atlas/img/D2-803.jpg",
    "thumb": "atlas/thumb/D2-803.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "05"
+   ]
   },
   {
    "key": "D4-1247",
@@ -4682,7 +5385,8 @@
    "lng": 13.436739,
    "image": "atlas/img/D4-1247.jpg",
    "thumb": "atlas/thumb/D4-1247.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-3396",
@@ -4703,7 +5407,10 @@
    "lng": 13.409919,
    "image": "atlas/img/D4-3396.jpg",
    "thumb": "atlas/thumb/D4-3396.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "21"
+   ]
   },
   {
    "key": "D7-222",
@@ -4724,7 +5431,11 @@
    "lng": null,
    "image": "atlas/img/D7-222.jpg",
    "thumb": "atlas/thumb/D7-222.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "18",
+    "25"
+   ]
   },
   {
    "key": "D4-4095",
@@ -4743,7 +5454,8 @@
    "lng": 13.410456,
    "image": "atlas/img/D4-4095.jpg",
    "thumb": "atlas/thumb/D4-4095.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-3298",
@@ -4764,7 +5476,10 @@
    "lng": 13.424164,
    "image": "atlas/img/D4-3298.jpg",
    "thumb": "atlas/thumb/D4-3298.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "18"
+   ]
   },
   {
    "key": "D7-131",
@@ -4783,7 +5498,8 @@
    "lng": 13.751611,
    "image": "atlas/img/D7-131.jpg",
    "thumb": "atlas/thumb/D7-131.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D4-3146",
@@ -4804,7 +5520,10 @@
    "lng": 13.417322,
    "image": "atlas/img/D4-3146.jpg",
    "thumb": "atlas/thumb/D4-3146.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "19"
+   ]
   },
   {
    "key": "D1-279",
@@ -4823,7 +5542,8 @@
    "lng": 5.119553,
    "image": "atlas/img/D1-279.jpg",
    "thumb": "atlas/thumb/D1-279.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D3-174",
@@ -4845,7 +5565,10 @@
    "lng": 4.893842,
    "image": "atlas/img/D3-174.jpg",
    "thumb": "atlas/thumb/D3-174.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "13"
+   ]
   },
   {
    "key": "D2-257",
@@ -4866,7 +5589,11 @@
    "lng": 4.359589,
    "image": "atlas/img/D2-257.jpg",
    "thumb": "atlas/thumb/D2-257.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "16",
+    "10"
+   ]
   },
   {
    "key": "D4-5341",
@@ -4888,7 +5615,10 @@
    "lng": 13.375494,
    "image": "atlas/img/D4-5341.jpg",
    "thumb": "atlas/thumb/D4-5341.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "16"
+   ]
   },
   {
    "key": "D4-4041",
@@ -4907,7 +5637,8 @@
    "lng": 13.418169,
    "image": "atlas/img/D4-4041.jpg",
    "thumb": "atlas/thumb/D4-4041.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D3-186",
@@ -4928,7 +5659,11 @@
    "lng": 4.891886,
    "image": "atlas/img/D3-186.jpg",
    "thumb": "atlas/thumb/D3-186.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "16",
+    "18"
+   ]
   },
   {
    "key": "D3-319",
@@ -4950,7 +5685,10 @@
    "lng": 4.89085,
    "image": "atlas/img/D3-319.jpg",
    "thumb": "atlas/thumb/D3-319.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "20"
+   ]
   },
   {
    "key": "D4-174",
@@ -4969,7 +5707,8 @@
    "lng": 13.410797,
    "image": "atlas/img/D4-174.jpg",
    "thumb": "atlas/thumb/D4-174.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": []
   },
   {
    "key": "D2-817",
@@ -4991,7 +5730,10 @@
    "lng": 4.360272,
    "image": "atlas/img/D2-817.jpg",
    "thumb": "atlas/thumb/D2-817.jpg",
-   "tier": "補充照片"
+   "tier": "補充照片",
+   "icons": [
+    "14"
+   ]
   }
  ],
  "refs": [

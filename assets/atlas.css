@@ -109,3 +109,25 @@
 .tier-badge { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: var(--r-pill); background: var(--yellow-soft); color: #7a6a12; font-size: 11px; }
 .category-filter.empty, .category-filter:disabled { opacity: .38; cursor: not-allowed; transform: none; border-color: var(--panel-edge); color: var(--ink-muted); }
 .atlas-empty { font-size: 14px; }
+
+/* 設計手法圖示 */
+.brand-icon { background: var(--paper-lift); padding: 4px; }
+.brand-icon img { width: 100%; height: 100%; object-fit: contain; }
+.icon-filters { display: grid; grid-template-columns: repeat(auto-fill, minmax(74px, 1fr)); gap: 6px; }
+.icon-group-label { grid-column: 1 / -1; font-size: 11.5px; color: var(--ink-muted); margin-top: 4px; }
+.icon-filter { flex-direction: column; height: auto; min-height: 0; padding: 6px 4px 5px; border-radius: 14px; gap: 2px; text-align: center; line-height: 1.2; }
+.icon-filter img { width: 40px; height: 40px; object-fit: contain; }
+.icon-filter em { font-style: normal; font-size: 11px; font-weight: 700; }
+.icon-filter span { font-size: 10.5px; }
+.icon-filter.active img { background: rgba(255,255,255,.92); border-radius: 10px; }
+.chip-icon { width: 20px; height: 20px; object-fit: contain; margin-right: 2px; vertical-align: middle; }
+.category-filter.active .chip-icon { background: rgba(255,255,255,.9); border-radius: 5px; }
+.card-icons { display: flex; gap: 4px; margin: -2px 0 6px; }
+.card img.card-icon { width: 30px; height: 30px; aspect-ratio: auto; object-fit: contain; background: none; display: inline-block; }
+.d-icons { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.d-icon { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border: 1px solid var(--panel-edge); border-radius: var(--r-pill); background: var(--paper); font-size: 12.5px; }
+.d-icon img { width: 30px; height: 30px; object-fit: contain; }
+.d-icon b { font-weight: 700; color: var(--ink); }
+.atlas-pin-icon { width: 36px; height: 36px; border-radius: 50%; background: #fff; border: 2px solid var(--forest-deep); box-shadow: 0 1px 5px rgba(0,0,0,.35); display: flex; align-items: center; justify-content: center; }
+.atlas-pin-icon img { width: 28px; height: 28px; object-fit: contain; }
+@media (max-width: 768px) { .icon-filters { display: flex; overflow-x: auto; flex-wrap: nowrap; } .icon-filter { flex: 0 0 72px; } .icon-group-label { display: none; } }

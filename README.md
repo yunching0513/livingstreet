@@ -44,6 +44,7 @@
 - 「圖卡」與「地圖」兩種檢視；點照片可看畫面所見、設計手法、適用條件、尺寸、法規對照與臺灣套用
 - 篩選條件會寫進網址（例如 `atlas.html#sec=8.2`、`atlas.html#city=Dresden`），可直接分享
 - 照片在 `atlas/`，資料在 `data/atlas.json`，說明見 `atlas/README.md`
+- 「設計手法」以25個圖示篩選（如阻車柱、裝卸車位、座椅花箱），圖示在 `assets/icons/`
 
 ---
 

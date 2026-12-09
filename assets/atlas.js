@@ -5,27 +5,43 @@
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   let DATA = null, items = [], shown = [], map = null, layer = null, view = 'grid', current = -1;
-  const state = { tier: null, sec: null, city: null, road: null, zone: null, q: '' };
+  const state = { icon: null, tier: null, sec: null, city: null, road: null, zone: null, q: '' };
 
   fetch('data/atlas.json').then((r) => r.json()).then((d) => {
     DATA = d; items = d.items;
     buildFilters(); readHash(); render();
   }).catch(() => { $('grid').innerHTML = '<p class="atlas-empty">資料載入失敗，請透過網站或本機伺服器開啟。</p>'; });
 
-  function chip(container, key, value, label, count) {
+  function chip(container, key, value, label, count, icon) {
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'category-filter'; b.dataset.key = key; b.dataset.value = value;
-    b.innerHTML = `${esc(label)} <span>${count}</span>`;
+    const ic = icon && ICON[icon] ? `<img class="chip-icon" src="${esc(ICON[icon].src)}" alt="" />` : '';
+    b.innerHTML = `${ic}${esc(label)} <span>${count}</span>`;
     b.addEventListener('click', () => { state[key] = state[key] === value ? null : value; writeHash(); render(); });
     container.appendChild(b);
   }
   function countBy(fn) { const m = new Map(); items.forEach((it) => [].concat(fn(it) || []).forEach((v) => m.set(v, (m.get(v) || 0) + 1))); return m; }
 
+  function iconImg(id, cls) { const d = ICON[id]; return d ? `<img class="${cls}" src="${esc(d.src)}" alt="${esc(d.name)}" title="${esc(d.name)}" loading="lazy" />` : ''; }
+  let ICON = {};
   function buildFilters() {
+    DATA.iconDefs.forEach((d) => { ICON[d.id] = d; });
+    const icCount = countBy((it) => it.icons);
+    ['交通管制', '空間改造'].forEach((g) => {
+      const box = $('f-icon');
+      const lab = document.createElement('div'); lab.className = 'icon-group-label'; lab.textContent = g; box.appendChild(lab);
+      DATA.iconDefs.filter((d) => d.group === g && icCount.has(d.id)).forEach((d) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'category-filter icon-filter'; b.dataset.key = 'icon'; b.dataset.value = d.id; b.title = d.name;
+        b.innerHTML = `<img src="${esc(d.src)}" alt="" /><em>${esc(d.name)}</em><span>${icCount.get(d.id)}</span>`;
+        b.addEventListener('click', () => { state.icon = state.icon === d.id ? null : d.id; writeHash(); render(); });
+        box.appendChild(b);
+      });
+    });
     const tiers = countBy((it) => it.tier);
     ['精選分析', '補充照片'].filter((t) => tiers.has(t)).forEach((t) => chip($('f-tier'), 'tier', t, t, tiers.get(t)));
     const secCount = countBy((it) => it.sec);
-    DATA.sections.forEach((s) => chip($(s.num.startsWith('7') ? 'f-sec7' : 'f-sec8'), 'sec', s.num, `${s.num} ${s.name}`, secCount.get(s.num) || 0));
+    DATA.sections.forEach((s) => chip($(s.num.startsWith('7') ? 'f-sec7' : 'f-sec8'), 'sec', s.num, `${s.num} ${s.name}`, secCount.get(s.num) || 0, DATA.secIcons[s.num]));
     const cities = countBy((it) => it.city);
     DATA.cityOrder.filter((c) => cities.has(c)).forEach((c) => chip($('f-city'), 'city', c, c, cities.get(c)));
     const roads = countBy((it) => it.road);
@@ -33,7 +49,7 @@
     const zones = countBy((it) => it.zones);
     DATA.zoneOrder.filter((c) => zones.has(c)).forEach((c) => chip($('f-zone'), 'zone', c, c, zones.get(c)));
     let t; $('f-q').addEventListener('input', (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 180); });
-    $('f-reset').addEventListener('click', () => { Object.assign(state, { tier: null, sec: null, city: null, road: null, zone: null, q: '' }); $('f-q').value = ''; writeHash(); render(); });
+    $('f-reset').addEventListener('click', () => { Object.assign(state, { icon: null, tier: null, sec: null, city: null, road: null, zone: null, q: '' }); $('f-q').value = ''; writeHash(); render(); });
     document.querySelectorAll('.view-tab').forEach((b) => b.addEventListener('click', () => setView(b.dataset.view)));
     $('refs-btn').addEventListener('click', openRefs);
     $('refs-list').innerHTML = DATA.refs.map((r) => `<li>${esc(r)}</li>`).join('');
@@ -49,6 +65,7 @@
   }
 
   function matches(it, skip) {
+    if (skip !== 'icon' && state.icon && !(it.icons || []).includes(state.icon)) return false;
     if (skip !== 'tier' && state.tier && it.tier !== state.tier) return false;
     if (skip !== 'sec' && state.sec && it.sec !== state.sec) return false;
     if (skip !== 'city' && state.city && it.city !== state.city) return false;
@@ -66,7 +83,7 @@
     // 動態計數：每個選項顯示「在其他條件下」可得的張數，0張者淡化，避免篩到空結果
     document.querySelectorAll('.category-filter').forEach((b) => {
       const k = b.dataset.key, v = b.dataset.value;
-      const n = items.filter((it) => matches(it, k) && (k === 'zone' ? (it.zones || []).includes(v) : it[k] === v)).length;
+      const n = items.filter((it) => matches(it, k) && (k === 'zone' ? (it.zones || []).includes(v) : k === 'icon' ? (it.icons || []).includes(v) : it[k] === v)).length;
       const on = state[k] === v;
       b.classList.toggle('active', on);
       b.classList.toggle('empty', n === 0 && !on);
@@ -84,6 +101,7 @@
         <div class="card-body">
           <div class="card-fid">${esc(it.fid)}｜${esc(it.secName)}${it.tier === '補充照片' ? '<span class="tier-badge">補充</span>' : ''}</div>
           <h3 class="card-title">${esc(it.title)}</h3>
+          ${(it.icons || []).length ? `<div class="card-icons">${it.icons.map((id) => iconImg(id, 'card-icon')).join('')}</div>` : ''}
           <div class="card-meta">${esc(it.city)}${it.location ? '・' + esc(it.location) : ''}</div>
         </div>
       </button>`).join('');
@@ -114,7 +132,8 @@
     const pts = [];
     shown.forEach((it, i) => {
       if (it.lat == null) return;
-      const m = L.marker([it.lat, it.lng], { icon: L.divIcon({ className: '', html: '<div class="atlas-pin"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }), title: it.title });
+      const ic = it.icons && it.icons[0] && ICON[it.icons[0]];
+      const m = L.marker([it.lat, it.lng], { icon: ic ? L.divIcon({ className: '', html: `<div class="atlas-pin-icon"><img src="${esc(ic.src)}" alt=""></div>`, iconSize: [36, 36], iconAnchor: [18, 18] }) : L.divIcon({ className: '', html: '<div class="atlas-pin"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }), title: it.title });
       m.bindPopup(`<div class="atlas-pop"><img src="${esc(it.thumb)}" alt="${esc(it.caption)}"><b>${esc(it.fid)}　${esc(it.title)}</b><button class="btn btn-ghost" type="button" data-open="${i}">看說明</button></div>`);
       m.on('popupopen', (e) => { const b = e.popup.getElement().querySelector('[data-open]'); if (b) b.onclick = () => openDetail(+b.dataset.open); });
       m.addTo(layer); pts.push([it.lat, it.lng]);
@@ -127,6 +146,7 @@
     $('d-img').src = it.image; $('d-img').alt = it.caption;
     $('d-eyebrow').textContent = `${it.fid}｜${it.sec} ${it.secName}`;
     $('d-title').textContent = it.title;
+    $('d-icons').innerHTML = (it.icons || []).map((id) => `<span class="d-icon">${iconImg(id, '')}<b>${esc(ICON[id].name)}</b></span>`).join('');
     $('d-caption').textContent = it.caption;
     const rows = [['設計重點', it.point], ['畫面所見', it.observe], ['設計手法', it.method], ['適用條件', it.condition], ['尺寸資訊', it.dimension], ['法規對照', it.regulation], ['臺灣套用', it.taiwan]];
     $('d-fields').innerHTML = rows.filter((r) => r[1]).map((r) => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('');
@@ -142,11 +162,11 @@
 
   function writeHash() {
     const p = new URLSearchParams();
-    ['tier', 'sec', 'city', 'road', 'zone'].forEach((k) => state[k] && p.set(k, state[k]));
+    ['icon', 'tier', 'sec', 'city', 'road', 'zone'].forEach((k) => state[k] && p.set(k, state[k]));
     const h = p.toString(); history.replaceState(null, '', h ? '#' + h : location.pathname);
   }
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
-    ['tier', 'sec', 'city', 'road', 'zone'].forEach((k) => { state[k] = p.get(k) || null; });
+    ['icon', 'tier', 'sec', 'city', 'road', 'zone'].forEach((k) => { state[k] = p.get(k) || null; });
   }
 })();

@@ -13,13 +13,14 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <link rel="icon" type="image/webp" href="assets/icons/01-parklet.webp" />
   <link rel="stylesheet" href="assets/styles.css" />
   <link rel="stylesheet" href="assets/atlas.css" />
 </head>
 <body class="atlas-page">
   <header class="app-header">
     <div class="brand">
-      <span class="brand-mark">📖</span>
+      <span class="brand-mark brand-icon"><img src="assets/icons/01-parklet.webp" alt="" /></span>
       <div>
         <h1>荷德生活街區考察實景圖錄</h1>
         <p class="subtitle">2026/11/16–25 · 精選與補充照片 · 7大設計元素群組＋6項複合特性標籤</p>
@@ -39,6 +40,10 @@
           <span id="atlas-count" class="count">130 張</span>
         </div>
 
+        <div class="filter-block">
+          <div class="toolbar-label">設計手法（點圖示篩選）</div>
+          <div class="icon-filters" id="f-icon" role="group" aria-label="設計手法圖示"></div>
+        </div>
         <div class="filter-block">
           <div class="toolbar-label">收錄層級</div>
           <div class="category-filters" id="f-tier" role="group" aria-label="收錄層級"></div>
@@ -98,6 +103,7 @@
       <div class="detail-body">
         <p class="d-eyebrow" id="d-eyebrow"></p>
         <h2 id="d-title"></h2>
+        <div class="d-icons" id="d-icons"></div>
         <p class="d-caption" id="d-caption"></p>
         <dl class="d-fields" id="d-fields"></dl>
         <p class="d-source" id="d-source"></p>
