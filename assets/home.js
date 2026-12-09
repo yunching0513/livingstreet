@@ -7,7 +7,7 @@
     const items = d.items || [];
     const tiers = items.reduce((m, it) => (m[it.tier] = (m[it.tier] || 0) + 1, m), {});
     document.getElementById('st-items').textContent = items.length;
-    document.getElementById('st-tiers').textContent = `精選分析${tiers['精選分析'] || 0}張、補充照片${tiers['補充照片'] || 0}張`;
+    document.getElementById('st-tiers').textContent = `精選${tiers['精選分析'] || 0}、補充${tiers['補充照片'] || 0}` + (tiers['延伸照片'] ? `、延伸${tiers['延伸照片']}張` : '張');
     const count = {};
     items.forEach((it) => (it.icons || []).forEach((id) => { count[id] = (count[id] || 0) + 1; }));
     const defs = (d.iconDefs || []).filter((x) => count[x.id]);

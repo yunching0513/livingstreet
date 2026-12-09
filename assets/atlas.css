@@ -192,3 +192,7 @@
   .page-head h1 { font-size: 24px; }
   .page-head .lede { font-size: 13.5px; }
 }
+.tier-badge.ext { background: var(--panel); color: var(--ink-body); }
+.grid-more { display: flex; margin: 22px auto 0; min-width: 240px; }
+.grid-more[hidden] { display: none; }
+.d-caption[hidden] { display: none; }

@@ -39,7 +39,7 @@
       });
     });
     const tiers = countBy((it) => it.tier);
-    ['精選分析', '補充照片'].filter((t) => tiers.has(t)).forEach((t) => chip($('f-tier'), 'tier', t, t, tiers.get(t)));
+    ['精選分析', '補充照片', '延伸照片'].filter((t) => tiers.has(t)).forEach((t) => chip($('f-tier'), 'tier', t, t, tiers.get(t)));
     const secCount = countBy((it) => it.sec);
     DATA.sections.forEach((s) => chip($(s.num.startsWith('7') ? 'f-sec7' : 'f-sec8'), 'sec', s.num, `${s.num} ${s.name}`, secCount.get(s.num) || 0, DATA.secIcons[s.num]));
     const cities = countBy((it) => it.city);
@@ -57,7 +57,7 @@
     $('filter-apply').addEventListener('click', closeDrawer);
     $('drawer-backdrop').addEventListener('click', closeDrawer);
     const lede = $('atlas-lede'), tc = countBy((it) => it.tier);
-    if (lede) lede.textContent = `依考察報告第七、八章的分類整理，收錄精選分析${tc.get('精選分析') || 0}張、補充照片${tc.get('補充照片') || 0}張。每張精選照片附畫面所見、設計手法、適用條件、尺寸、法規對照與臺灣套用。`;
+    if (lede) lede.textContent = `依考察報告第七、八章的分類整理，收錄精選分析${tc.get('精選分析') || 0}張、補充照片${tc.get('補充照片') || 0}張` + (tc.get('延伸照片') ? `、延伸照片${tc.get('延伸照片')}張` : '') + '。精選照片附畫面所見、設計手法、適用條件、尺寸、法規對照與臺灣套用；補充與延伸照片附一段設計重點。';
     document.querySelectorAll('.view-tab').forEach((b) => b.addEventListener('click', () => setView(b.dataset.view)));
     $('refs-btn').addEventListener('click', openRefs);
     $('refs-list').innerHTML = DATA.refs.map((r) => `<li>${esc(r)}</li>`).join('');
@@ -106,17 +106,7 @@
     const intro = $('sec-intro');
     if (s) { intro.hidden = false; intro.innerHTML = `<h2>${esc(s.num)}　${esc(s.name)}</h2>` + s.intro.map((p) => `<p>${esc(p)}</p>`).join(''); }
     else intro.hidden = true;
-    $('grid').innerHTML = shown.map((it, i) => `
-      <button class="card" type="button" data-i="${i}">
-        <img loading="lazy" src="${esc(it.thumb)}" alt="${esc(it.caption)}" />
-        <div class="card-body">
-          <div class="card-fid">${esc(it.fid)}｜${esc(it.secName)}${it.tier === '補充照片' ? '<span class="tier-badge">補充</span>' : ''}</div>
-          <h3 class="card-title">${esc(it.title)}</h3>
-          ${(it.icons || []).length ? `<div class="card-icons">${it.icons.map((id) => iconImg(id, 'card-icon')).join('')}</div>` : ''}
-          <div class="card-meta">${esc(it.city)}${it.location ? '・' + esc(it.location) : ''}</div>
-        </div>
-      </button>`).join('');
-    $('grid').querySelectorAll('.card').forEach((c) => c.addEventListener('click', () => openDetail(+c.dataset.i)));
+    limit = PAGE; drawCards();
     $('atlas-empty').hidden = shown.length > 0;
     if (!shown.length) $('atlas-empty').textContent = '沒有符合所有條件的照片。各分類為「且」的關係，請取消其中一個條件，或按「清除篩選」。';
     const geo = shown.filter((it) => it.lat != null).length;
@@ -159,10 +149,49 @@
     if (lastFocus) lastFocus.focus();
   }
 
+  // 圖卡分段載入：每次60張，捲到底自動載入下一段
+  const PAGE = 60; let limit = PAGE;
+  const TIERTAG = { '補充照片': '補充', '延伸照片': '延伸' };
+  function cardHTML(it, i) {
+    const tag = TIERTAG[it.tier] ? `<span class="tier-badge${it.tier === '延伸照片' ? ' ext' : ''}">${TIERTAG[it.tier]}</span>` : '';
+    return `
+      <button class="card" type="button" data-i="${i}">
+        <img loading="lazy" src="${esc(it.thumb)}" alt="${esc(it.caption || it.title)}" />
+        <div class="card-body">
+          <div class="card-fid">${esc(it.fid)}${it.secName ? '｜' + esc(it.secName) : ''}${tag}</div>
+          <h3 class="card-title">${esc(it.title)}</h3>
+          ${(it.icons || []).length ? `<div class="card-icons">${it.icons.map((id) => iconImg(id, 'card-icon')).join('')}</div>` : ''}
+          <div class="card-meta">${esc(it.city)}${it.location ? '・' + esc(it.location) : ''}</div>
+        </div>
+      </button>`;
+  }
+  function drawCards() {
+    const grid = $('grid');
+    grid.innerHTML = shown.slice(0, limit).map(cardHTML).join('');
+    grid.querySelectorAll('.card').forEach((c) => c.addEventListener('click', () => openDetail(+c.dataset.i)));
+    const more = $('grid-more'), rest = shown.length - limit;
+    more.hidden = rest <= 0 || view !== 'grid';
+    more.textContent = `顯示更多（還有 ${rest} 張）`;
+  }
+  function loadMore() {
+    if (limit >= shown.length) return;
+    const start = limit; limit += PAGE;
+    const grid = $('grid');
+    grid.insertAdjacentHTML('beforeend', shown.slice(start, limit).map((it, j) => cardHTML(it, start + j)).join(''));
+    [...grid.querySelectorAll('.card')].slice(start).forEach((c) => c.addEventListener('click', () => openDetail(+c.dataset.i)));
+    const more = $('grid-more'), rest = shown.length - limit;
+    more.hidden = rest <= 0; more.textContent = `顯示更多（還有 ${rest} 張）`;
+  }
+  $('grid-more').addEventListener('click', loadMore);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting) && view === 'grid') loadMore(); }, { rootMargin: '600px' }).observe($('grid-more'));
+  }
+
   function setView(v) {
     view = v;
     document.querySelectorAll('.view-tab').forEach((b) => { const on = b.dataset.view === v; b.classList.toggle('active', on); b.setAttribute('aria-selected', on); });
     $('grid').hidden = v !== 'grid';
+    $('grid-more').hidden = v !== 'grid' || limit >= shown.length;
     $('atlas-map-wrap').hidden = v !== 'map';
     render();
   }
@@ -190,10 +219,10 @@
   function openDetail(i) {
     current = i; const it = shown[i]; if (!it) return;
     $('d-img').src = it.image; $('d-img').alt = it.caption;
-    $('d-eyebrow').textContent = `${it.fid}｜${it.sec} ${it.secName}`;
+    $('d-eyebrow').textContent = it.sec ? `${it.fid}｜${it.sec} ${it.secName}` : `${it.fid}｜${it.tier}`;
     $('d-title').textContent = it.title;
     $('d-icons').innerHTML = (it.icons || []).map((id) => `<span class="d-icon">${iconImg(id, '')}<b>${esc(ICON[id].name)}</b></span>`).join('');
-    $('d-caption').textContent = it.caption;
+    $('d-caption').textContent = it.caption || ''; $('d-caption').hidden = !it.caption;
     const rows = [['設計重點', it.point], ['畫面所見', it.observe], ['設計手法', it.method], ['適用條件', it.condition], ['尺寸資訊', it.dimension], ['法規對照', it.regulation], ['臺灣套用', it.taiwan]];
     $('d-fields').innerHTML = rows.filter((r) => r[1]).map((r) => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('');
     const meta = [it.city, it.location, it.date, `照片編號${it.key}`, it.road, (it.zones || []).join('、')].filter(Boolean).join('｜');
