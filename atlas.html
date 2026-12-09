@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>荷德生活街區考察實景圖錄</title>
+  <meta name="description" content="115A-036 生活街區道路設計策略：2026年11月荷蘭、德國考察精選130張照片，依7大設計元素群組與6項複合特性標籤分類，逐張設計分析。" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Huninn&family=Varela+Round&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="stylesheet" href="assets/atlas.css" />
+</head>
+<body class="atlas-page">
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-mark">📖</span>
+      <div>
+        <h1>荷德生活街區考察實景圖錄</h1>
+        <p class="subtitle">2026/11/16–25 · 130張精選照片 · 7大設計元素群組＋6項複合特性標籤</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <a class="btn btn-ghost" href="routes.html"><span class="upload-label-text">考察路線</span><span class="upload-label-short" aria-hidden="true">🚶</span></a>
+      <a class="btn btn-ghost" href="index.html"><span class="upload-label-text">照片案例地圖</span><span class="upload-label-short" aria-hidden="true">📷</span></a>
+    </div>
+  </header>
+
+  <div class="layout atlas-layout">
+    <aside class="sidebar atlas-side" id="atlas-side">
+      <div class="atlas-filters">
+        <div class="sidebar-summary">
+          <span class="section-label">篩選 · Filters</span>
+          <span id="atlas-count" class="count">130 張</span>
+        </div>
+
+        <div class="filter-block">
+          <div class="toolbar-label">設計元素群組（第七章）</div>
+          <div class="category-filters" id="f-sec7" role="group" aria-label="設計元素群組"></div>
+        </div>
+        <div class="filter-block">
+          <div class="toolbar-label">複合特性標籤（第八章）</div>
+          <div class="category-filters" id="f-sec8" role="group" aria-label="複合特性標籤"></div>
+        </div>
+        <div class="filter-block">
+          <div class="toolbar-label">城市</div>
+          <div class="category-filters" id="f-city" role="group" aria-label="城市"></div>
+        </div>
+        <div class="filter-block">
+          <div class="toolbar-label">道路功能</div>
+          <div class="category-filters" id="f-road" role="group" aria-label="道路功能"></div>
+        </div>
+        <div class="filter-block">
+          <div class="toolbar-label">場域類型</div>
+          <div class="category-filters" id="f-zone" role="group" aria-label="場域類型"></div>
+        </div>
+        <div class="filter-block">
+          <label class="search-box"><span class="sr-only">搜尋</span>
+            <input id="f-q" type="search" placeholder="搜尋標題、地點或說明，例如：阻車柱、裝卸、Louisenstraße" />
+          </label>
+          <button class="btn btn-ghost reset-btn" id="f-reset" type="button">清除篩選</button>
+        </div>
+      </div>
+      <div class="atlas-about">
+        <p><b>關於本圖錄</b>　考察團隊共拍攝4,003件照片與影片（扣除重複上傳），全數依道路功能、設計元素群組、場域類型與複合特性標籤分類；本頁收錄其中精選130張，每類10張，逐張說明畫面所見、設計手法、適用條件、尺寸、法規對照與臺灣套用。圖號與《荷蘭及德國生活街區國外考察報告》第七、八章一致。</p>
+        <p>可辨識的車牌已模糊處理。照片由115A-036考察團隊成員拍攝，著作權屬各拍攝者；引用請註明「115A-036考察團隊拍攝」。</p>
+        <p id="atlas-refs-toggle"><button class="linklike" type="button" id="refs-btn">參考文獻</button></p>
+      </div>
+    </aside>
+
+    <main class="atlas-main">
+      <div class="view-tabs" role="tablist" aria-label="檢視方式">
+        <button class="view-tab active" role="tab" aria-selected="true" data-view="grid">圖卡</button>
+        <button class="view-tab" role="tab" aria-selected="false" data-view="map">地圖</button>
+        <span class="view-note" id="view-note"></span>
+      </div>
+      <section id="sec-intro" class="sec-intro" hidden></section>
+      <div id="grid" class="atlas-grid" aria-live="polite"></div>
+      <div id="atlas-map-wrap" class="atlas-map-wrap" hidden><div id="atlas-map"></div></div>
+      <p id="atlas-empty" class="atlas-empty" hidden>沒有符合條件的照片，試試清除篩選。</p>
+    </main>
+  </div>
+
+  <div id="detail" class="detail" hidden role="dialog" aria-modal="true" aria-labelledby="d-title">
+    <div class="detail-backdrop" data-close></div>
+    <article class="detail-card">
+      <button class="detail-close" type="button" data-close aria-label="關閉">×</button>
+      <div class="detail-media"><img id="d-img" alt="" /></div>
+      <div class="detail-body">
+        <p class="d-eyebrow" id="d-eyebrow"></p>
+        <h2 id="d-title"></h2>
+        <p class="d-caption" id="d-caption"></p>
+        <dl class="d-fields" id="d-fields"></dl>
+        <p class="d-source" id="d-source"></p>
+        <div class="d-nav">
+          <button class="btn btn-ghost" type="button" id="d-prev">← 上一張</button>
+          <a class="btn btn-ghost" id="d-dl" download>⬇ 下載</a>
+          <button class="btn btn-ghost" type="button" id="d-next">下一張 →</button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div id="refs" class="detail" hidden role="dialog" aria-modal="true" aria-labelledby="refs-title">
+    <div class="detail-backdrop" data-close></div>
+    <article class="detail-card refs-card">
+      <button class="detail-close" type="button" data-close aria-label="關閉">×</button>
+      <div class="detail-body">
+        <h2 id="refs-title">參考文獻</h2>
+        <ol id="refs-list" class="refs-list"></ol>
+      </div>
+    </article>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="assets/atlas.js"></script>
+</body>
+</html>
