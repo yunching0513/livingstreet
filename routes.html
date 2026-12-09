@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>荷蘭、德國生活街區考察路線</title>
+  <title>考察路線｜生活街區道路設計策略</title>
   <meta name="description" content="115A-036 生活街區道路設計策略：烏特勒支、台夫特、阿姆斯特丹、柏林、德勒斯登考察路線互動地圖" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Huninn&family=Varela+Round&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="icon" type="image/webp" href="assets/icons/01-parklet.webp" />
@@ -16,18 +16,17 @@
   <link rel="stylesheet" href="assets/routes.css" />
 </head>
 <body>
-  <header class="app-header">
-    <div class="brand">
-      <span class="brand-mark">🚶</span>
-      <div>
-        <h1>荷蘭、德國生活街區考察路線</h1>
-        <p class="subtitle">烏特勒支、台夫特、阿姆斯特丹、柏林、德勒斯登 · 2026/11/16–24</p>
-      </div>
-    </div>
-    <div class="header-actions">
-      <a class="btn btn-ghost" href="atlas.html"><span class="upload-label-text">考察圖錄</span><span class="upload-label-short" aria-hidden="true">📖</span></a>
-      <a class="btn btn-ghost" href="index.html"><span class="upload-label-text">照片案例地圖</span><span class="upload-label-short" aria-hidden="true">📷</span></a>
-    </div>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-icon"><img src="assets/icons/01-parklet.webp" alt="" /></span>
+      <span class="brand-text"><b>生活街區道路設計策略</b><small>荷蘭、德國考察成果 · 115A-036</small></span>
+    </a>
+    <nav class="site-nav" aria-label="網站導覽">
+      <a href="index.html">首頁</a>
+      <a href="routes.html" aria-current="page">考察路線</a>
+      <a href="atlas.html">實景圖錄</a>
+      <a href="cases.html">案例地圖</a>
+    </nav>
   </header>
 
   <div class="layout">
@@ -36,6 +35,10 @@
         <div class="sheet-grip" id="sheet-grip" role="button" tabindex="0"
              aria-label="展開或收合清單"><span class="sheet-handle" aria-hidden="true"></span></div>
         <div class="sheet-peek" id="sheet-peek" aria-hidden="true"></div>
+        <div class="page-title">
+          <h1>考察路線</h1>
+          <p>烏特勒支、台夫特、阿姆斯特丹、柏林、德勒斯登 · 2026/11/16–24</p>
+        </div>
         <div class="country-tabs" id="country-tabs" role="tablist" aria-label="國家"></div>
         <div class="city-tabs" id="city-tabs" role="tablist" aria-label="日期與城市"></div>
         <div class="city-summary" id="city-summary"></div>

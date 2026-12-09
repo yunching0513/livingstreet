@@ -13,8 +13,8 @@
 
 適合快速查看，照片不會離開你的電腦。
 
-1. 用瀏覽器開啟 `index.html`
-2. 把照片**拖進視窗**（或按右上角「＋ 加入照片」）
+1. 用瀏覽器開啟 `cases.html`
+2. 把照片**拖進視窗**（或按清單上方「＋ 加入照片」）
 3. 有 GPS 座標的照片會立刻標在地圖上
 
 > 這個方式加入的照片是「暫時」的，關掉網頁就消失，不會存進資料庫。
@@ -27,13 +27,24 @@
 2. 安裝套件：`pip install -r scripts/requirements.txt`
 3. 執行：`python scripts/build_map.py`
 4. 腳本會抽出座標、產生縮圖、更新 `data/photos.json`
-5. 開啟 `index.html`（透過下方的本機伺服器或 GitHub Pages）就會看到所有案例
+5. 開啟 `cases.html`（透過下方的本機伺服器或 GitHub Pages）就會看到所有案例
 
 **免寫程式的做法**：本專案內建 GitHub Action（`Build map`）。
 只要把照片上傳到 GitHub 上的 `photos/` 資料夾並 commit，
 地圖資料就會**自動更新**，完全不需要在本機跑指令。
 
 ---
+
+## 網站架構（2026/12改版）
+
+| 頁面 | 內容 |
+|---|---|
+| `index.html` | 首頁：計畫介紹、考察概況、三種瀏覽方式入口、25個設計手法圖示、考察行程 |
+| `routes.html` | 考察路線：每日行程、停留點與附近實拍 |
+| `atlas.html` | 實景圖錄：依報告第七、八章分類的照片與逐張分析 |
+| `cases.html` | 街道案例地圖：依GPS座標標示案例，可拖入自己的照片（原 `index.html`） |
+
+四頁共用 `assets/styles.css` 的色票與標頭導覽列：米白紙底、炭灰文字、深森林綠主色，標題用思源宋體（Noto Serif TC）、內文用思源黑體（Noto Sans TC），文字對比皆達WCAG AA。圖錄頁在1024px以下把篩選收進抽屜，已選條件顯示在照片上方。
 
 ## 考察實景圖錄（atlas.html）
 
@@ -111,7 +122,7 @@ python -m http.server 8000
 > 若第一次自動啟用失敗（部分帳號權限限制），到 **Settings → Pages** 把 **Source**
 > 手動選成 **GitHub Actions**，再重跑一次 Action 即可。
 
-> 部署到 Pages 時只會發佈網站需要的檔案（`index.html`、`assets/`、`data/`、`thumbs/`），
+> 部署到 Pages 時只會發佈網站需要的檔案（四個頁面、`assets/`、`data/`、`thumbs/`、`atlas/`），
 > **不會**發佈 `photos/` 裡的原始大檔。
 
 > ⚠ **隱私提醒**：GitHub Pages 是公開的，放上去的照片與座標所有人都看得到。
@@ -123,7 +134,8 @@ python -m http.server 8000
 
 ```
 .
-├── index.html              # 地圖網頁
+├── index.html              # 首頁（計畫介紹與入口）
+├── cases.html              # 街道案例地圖（可拖入照片）
 ├── routes.html             # 荷蘭考察路線地圖
 ├── atlas.html              # 考察實景圖錄（130張精選照片）
 ├── atlas/                  # 圖錄照片（img/、thumb/）

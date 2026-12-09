@@ -3,83 +3,120 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>生活街道案例地圖</title>
+  <title>生活街區道路設計策略｜荷蘭、德國考察成果</title>
+  <meta name="description" content="115A-036 生活街區道路設計策略：2026年11月荷蘭、德國考察的路線、實景圖錄與街道案例地圖。" />
 
-  <!-- 圓潤字體：Huninn 粉圓 + Varela Round -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Huninn&family=Varela+Round&display=swap" rel="stylesheet" />
-
-  <!-- Leaflet 地圖 -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
 
   <link rel="icon" type="image/webp" href="assets/icons/01-parklet.webp" />
   <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="stylesheet" href="assets/home.css" />
 </head>
-<body>
-  <header class="app-header">
-    <div class="brand">
-      <span class="brand-mark">🌳</span>
-      <div>
-        <h1>生活街道案例地圖</h1>
-        <p class="subtitle">依照片 GPS 座標，把街道案例標在地圖上</p>
-      </div>
-    </div>
-    <div class="header-actions">
-      <a class="btn btn-ghost" href="atlas.html" style="text-decoration:none"><span class="upload-label-text">考察圖錄</span><span class="upload-label-short" aria-hidden="true">📖</span></a>
-      <a class="btn btn-ghost" href="routes.html" style="text-decoration:none"><span class="upload-label-text">考察路線</span><span class="upload-label-short" aria-hidden="true">🚶</span></a>
-      <label class="btn upload-label" for="file-input"><span class="upload-label-text">＋ 加入照片</span><span class="upload-label-short" aria-hidden="true">＋</span></label>
-      <input id="file-input" type="file" accept="image/*,.heic,.heif" multiple hidden />
-    </div>
+<body class="home-page">
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-icon"><img src="assets/icons/01-parklet.webp" alt="" /></span>
+      <span class="brand-text"><b>生活街區道路設計策略</b><small>荷蘭、德國考察成果 · 115A-036</small></span>
+    </a>
+    <nav class="site-nav" aria-label="網站導覽">
+      <a href="index.html" aria-current="page">首頁</a>
+      <a href="routes.html">考察路線</a>
+      <a href="atlas.html">實景圖錄</a>
+      <a href="cases.html">案例地圖</a>
+    </nav>
   </header>
 
-  <div class="layout">
-    <aside class="sidebar" id="sidebar">
-      <div class="sidebar-head" id="sidebar-head">
-        <span class="sheet-handle" aria-hidden="true"></span>
-        <div class="sidebar-summary">
-          <span class="section-label">案例清單 · Cases</span>
-          <span id="photo-count" class="count">0 個案例</span>
+  <main class="home">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">內政部國土管理署委託研究 · 115A-036</p>
+        <h1>讓街道回到生活</h1>
+        <p class="lede">道路除了讓車輛通行，也承載步行、騎車、上學、採買與鄰里交流。2026年11月，考察團走訪荷蘭與德國6座城市，記錄當地如何以路網過濾、停車管理與街道試辦，把住宅街道還給日常生活。本網站整理這次考察的路線、照片與分析。</p>
+        <div class="hero-actions">
+          <a class="btn" href="atlas.html">瀏覽實景圖錄</a>
+          <a class="btn btn-ghost" href="routes.html">查看考察路線</a>
         </div>
-        <div class="category-toolbar" aria-label="照片分類篩選">
-          <div class="toolbar-row">
-            <span class="toolbar-label">依分類瀏覽</span>
-            <button class="btn btn-ghost toolbar-download" id="download-all" hidden>⬇ 下載全部</button>
+      </div>
+      <figure class="hero-figure">
+        <img src="atlas/img/D4-1340.jpg" alt="柏林Friedrichshain十字路口，以對角排列的阻車柱阻斷汽車穿越，行人與自行車仍可通行" width="1400" height="1050" />
+        <figcaption>柏林Friedrichshain的對角分流路口：汽車進得來、穿不過，步行與自行車照常通行。</figcaption>
+      </figure>
+    </section>
+
+    <section class="stats" aria-label="考察概況">
+      <div class="stat"><b>6</b><span>座考察城市</span><small>烏特勒支、台夫特、鹿特丹、阿姆斯特丹、柏林、德勒斯登</small></div>
+      <div class="stat"><b>4,003</b><span>件照片與影片</span><small>扣除重複上傳後全數分類</small></div>
+      <div class="stat"><b id="st-items">206</b><span>張分類照片</span><small id="st-tiers">精選分析130張、補充照片76張</small></div>
+      <div class="stat"><b id="st-icons">25</b><span>種設計手法</span><small>交通管制與空間改造兩大類</small></div>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <h2>三種瀏覽方式</h2>
+        <p>依你想找的資料，從路線、分類或地點切入。</p>
+      </div>
+      <div class="entries">
+        <a class="entry" href="routes.html">
+          <img src="atlas/thumb/D1-026.jpg" alt="" loading="lazy" />
+          <div class="entry-body">
+            <h3>考察路線</h3>
+            <p>荷蘭3天、德國6天的每日行程，依時間列出停留點、步行路線與附近實拍照片。</p>
+            <span class="entry-link">打開路線地圖 →</span>
           </div>
-          <div id="category-filters" class="category-filters" role="group" aria-label="照片分類"></div>
-        </div>
+        </a>
+        <a class="entry" href="atlas.html">
+          <img src="atlas/thumb/D2-846.jpg" alt="" loading="lazy" />
+          <div class="entry-body">
+            <h3>實景圖錄</h3>
+            <p>依考察報告第七、八章的設計元素群組與複合特性標籤分類，逐張說明設計手法與臺灣套用。</p>
+            <span class="entry-link">打開圖錄 →</span>
+          </div>
+        </a>
+        <a class="entry" href="cases.html">
+          <img src="atlas/thumb/D7-866.jpg" alt="" loading="lazy" />
+          <div class="entry-body">
+            <h3>街道案例地圖</h3>
+            <p>依照片GPS座標標示的街道案例；也可把自己的照片拖進地圖，只在你的瀏覽器裡顯示。</p>
+            <span class="entry-link">打開案例地圖 →</span>
+          </div>
+        </a>
       </div>
-      <ul id="photo-list" class="photo-list"></ul>
-      <div id="empty-state" class="empty-state">
-        <p>目前地圖上還沒有照片。</p>
-        <p>把 iPhone 照片<strong>拖曳到這個視窗</strong>，或按右上角「＋ 加入照片」，
-           就會依照片內的 GPS 座標顯示在地圖上。</p>
-        <p class="hint">找不到座標？請確認拍照時 iPhone 有開啟「相機」的定位權限。</p>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <h2>依設計手法找照片</h2>
+        <p>點選圖示，直接看圖錄中使用這個手法的照片；數字為照片張數。</p>
       </div>
-    </aside>
-
-    <main class="map-wrap">
-      <div id="map"></div>
-      <button class="locate-btn" id="locate-btn" type="button" aria-pressed="false"
-              title="顯示我的位置"><span class="locate-icon" aria-hidden="true"></span><span class="sr-only">顯示我的位置</span></button>
-      <div id="drop-overlay" class="drop-overlay">
-        <div class="drop-inner">放開以加入照片</div>
+      <div class="methods" id="methods">
+        <p class="methods-loading">載入中…</p>
       </div>
-    </main>
-  </div>
+    </section>
 
-  <div id="toast" class="toast" hidden></div>
+    <section class="block">
+      <div class="block-head">
+        <h2>考察行程</h2>
+        <p>2026年11月16日至25日，正式交流3場，其餘為街區走訪與自主考察。</p>
+      </div>
+      <ol class="trip">
+        <li><time>11/16</time><div><b>烏特勒支</b><span>市府交流（荷蘭自行車大使館專家），車站區與運河走訪</span></div></li>
+        <li><time>11/17</time><div><b>台夫特、鹿特丹</b><span>舊城導覽；鹿特丹中央車站與博物館公園</span></div></li>
+        <li><time>11/18</time><div><b>阿姆斯特丹</b><span>Damrak、Rokin主軸與De Pijp街區</span></div></li>
+        <li><time>11/19</time><div><b>柏林</b><span>EUREF-Campus交流（TU Berlin、市府交通部門、倡議團體），Friedrichshain Kiezblock導覽</span></div></li>
+        <li><time>11/20–21</time><div><b>柏林</b><span>自主考察：學校封街、自行車街與商業街</span></div></li>
+        <li><time>11/22</time><div><b>德勒斯登</b><span>新城主街與外新城Louisenstraße試驗段</span></div></li>
+        <li><time>11/23</time><div><b>德勒斯登</b><span>萊布尼茲生態城市與區域發展研究所（IOER）交流</span></div></li>
+      </ol>
+    </section>
+  </main>
 
-  <!-- 函式庫（需要網路連線載入）-->
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/exifr@7.1.3/dist/full.umd.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <footer class="site-footer">
+    <p>本網站整理內政部國土管理署委託「生活街區道路設計策略」（115A-036）的國外考察資料，由計畫團隊整理。</p>
+    <p>照片由115A-036考察團隊成員拍攝，著作權屬各拍攝者；引用請註明「115A-036考察團隊拍攝」。可辨識的車牌已模糊處理。</p>
+  </footer>
 
-  <script src="assets/locate.js"></script>
-  <script src="assets/app.js"></script>
+  <script src="assets/home.js"></script>
 </body>
 </html>

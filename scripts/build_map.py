@@ -5,7 +5,7 @@
 用途：
   掃描 photos/ 資料夾內的照片，從 EXIF 讀出 GPS 經緯度，
   產生縮圖（HEIC 會自動轉成 JPEG），並輸出 data/photos.json。
-  網頁 index.html 會讀取 data/photos.json，把每張照片標在地圖上。
+  網頁 cases.html 會讀取 data/photos.json，把每張照片標在地圖上。
 
 用法：
   1) 把照片（JPEG 或 iPhone HEIC）放進 photos/ 資料夾
@@ -272,7 +272,7 @@ def main():
         for s in skipped_error:
             print(f"   - {s}")
     print(f"\n資料已寫入：{DATA_FILE.relative_to(ROOT)}")
-    print("用瀏覽器開啟 index.html（建議透過 GitHub Pages 或本機伺服器）即可看到地圖。")
+    print("用瀏覽器開啟 cases.html（建議透過 GitHub Pages 或本機伺服器）即可看到地圖。")
 
 
 if __name__ == "__main__":

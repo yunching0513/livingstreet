@@ -49,13 +49,21 @@
     const zones = countBy((it) => it.zones);
     DATA.zoneOrder.filter((c) => zones.has(c)).forEach((c) => chip($('f-zone'), 'zone', c, c, zones.get(c)));
     let t; $('f-q').addEventListener('input', (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 180); });
-    $('f-reset').addEventListener('click', () => { Object.assign(state, { icon: null, tier: null, sec: null, city: null, road: null, zone: null, q: '' }); $('f-q').value = ''; writeHash(); render(); });
+    $('f-reset').addEventListener('click', resetAll);
+    $('f-reset2').addEventListener('click', resetAll);
+    // 1024px以下：篩選抽屜
+    $('filter-open').addEventListener('click', openDrawer);
+    $('filter-close').addEventListener('click', closeDrawer);
+    $('filter-apply').addEventListener('click', closeDrawer);
+    $('drawer-backdrop').addEventListener('click', closeDrawer);
+    const lede = $('atlas-lede'), tc = countBy((it) => it.tier);
+    if (lede) lede.textContent = `依考察報告第七、八章的分類整理，收錄精選分析${tc.get('精選分析') || 0}張、補充照片${tc.get('補充照片') || 0}張。每張精選照片附畫面所見、設計手法、適用條件、尺寸、法規對照與臺灣套用。`;
     document.querySelectorAll('.view-tab').forEach((b) => b.addEventListener('click', () => setView(b.dataset.view)));
     $('refs-btn').addEventListener('click', openRefs);
     $('refs-list').innerHTML = DATA.refs.map((r) => `<li>${esc(r)}</li>`).join('');
     document.querySelectorAll('[data-close]').forEach((el) => el.addEventListener('click', closeAll));
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeAll();
+      if (e.key === 'Escape') { if ($('atlas-side').classList.contains('open')) closeDrawer(); else closeAll(); }
       if (!$('detail').hidden && e.key === 'ArrowRight') step(1);
       if (!$('detail').hidden && e.key === 'ArrowLeft') step(-1);
     });
@@ -91,6 +99,9 @@
       b.querySelector('span').textContent = n;
     });
     $('atlas-count').textContent = `${shown.length} 張`;
+    $('result-count').textContent = `共 ${shown.length} 張`;
+    $('filter-apply').textContent = `顯示 ${shown.length} 張`;
+    renderActive();
     const s = state.sec && DATA.sections.find((x) => x.num === state.sec);
     const intro = $('sec-intro');
     if (s) { intro.hidden = false; intro.innerHTML = `<h2>${esc(s.num)}　${esc(s.name)}</h2>` + s.intro.map((p) => `<p>${esc(p)}</p>`).join(''); }
@@ -111,6 +122,41 @@
     const geo = shown.filter((it) => it.lat != null).length;
     $('view-note').textContent = !shown.length ? '沒有符合所有條件的照片，請取消其中一個條件。' : (view === 'map' ? `地圖顯示有定位資料的 ${geo} 張（共 ${shown.length} 張）` : '');
     if (view === 'map') drawMap();
+  }
+
+  function resetAll() {
+    Object.assign(state, { icon: null, tier: null, sec: null, city: null, road: null, zone: null, q: '' });
+    $('f-q').value = ''; writeHash(); render();
+  }
+  // 已選條件：顯示在照片上方，可逐一移除
+  const KEYNAME = { icon: '手法', tier: '層級', sec: '分類', city: '城市', road: '道路', zone: '場域', q: '搜尋' };
+  function labelOf(k, v) {
+    if (k === 'icon') return ICON[v] ? ICON[v].name : v;
+    if (k === 'sec') { const s = DATA.sections.find((x) => x.num === v); return s ? `${s.num} ${s.name}` : v; }
+    return v;
+  }
+  function renderActive() {
+    const box = $('active-filters');
+    const on = Object.keys(KEYNAME).filter((k) => state[k]);
+    $('filter-badge').hidden = !on.length; $('filter-badge').textContent = on.length;
+    box.innerHTML = on.map((k) => `<button class="af-chip" type="button" data-k="${k}" aria-label="移除條件：${esc(KEYNAME[k])} ${esc(labelOf(k, state[k]))}">${esc(KEYNAME[k])}：<b>${esc(labelOf(k, state[k]))}</b><span class="x" aria-hidden="true">×</span></button>`).join('')
+      + (on.length > 1 ? '<button class="af-clear" type="button" data-clear>清除全部</button>' : '');
+    box.querySelectorAll('.af-chip').forEach((b) => b.addEventListener('click', () => {
+      const k = b.dataset.k; state[k] = k === 'q' ? '' : null; if (k === 'q') $('f-q').value = ''; writeHash(); render();
+    }));
+    const c = box.querySelector('[data-clear]'); if (c) c.addEventListener('click', resetAll);
+  }
+  let lastFocus = null;
+  function openDrawer() {
+    lastFocus = document.activeElement;
+    $('atlas-side').classList.add('open'); $('drawer-backdrop').hidden = false;
+    $('filter-open').setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden';
+    setTimeout(() => $('filter-close').focus(), 50);
+  }
+  function closeDrawer() {
+    $('atlas-side').classList.remove('open'); $('drawer-backdrop').hidden = true;
+    $('filter-open').setAttribute('aria-expanded', 'false'); document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
   }
 
   function setView(v) {

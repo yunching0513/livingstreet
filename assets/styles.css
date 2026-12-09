@@ -1,47 +1,48 @@
-/* 生活街道案例地圖 — 視覺語言
- * 參考「こども本の森 中之島 UI 設計準則 v1.0」
- * 森林的溫度 · 留白即內容 · 圓潤而安心 · 建築的秩序
+/* 生活街區道路設計策略 — 視覺語言（2026/12改版）
+ * 沉穩研究風：米白紙底、炭灰文字、深森林綠為唯一主色；保留圓角。
+ * 文字與底色對比皆達WCAG AA 4.5:1；淺綠只用於邊框與圖形，不用於文字。
  */
 
 :root {
-  /* 中性 — 紙與墨 Neutrals */
-  --paper: #F3EFE4;        /* 頁面底色 */
-  --paper-lift: #FCFBF6;   /* 卡片、抬升面 */
-  --panel: #EAE3D2;        /* 區塊底 */
-  --panel-edge: #D8D1BF;   /* 細線、邊界 */
-  --ink: #211F18;          /* 主文字 */
-  --ink-body: #6A665A;     /* 內文 */
-  --ink-muted: #B4AF9F;    /* 輔助文字 */
+  /* 中性 — 紙與墨 */
+  --paper: #F5F3EE;        /* 頁面底色 */
+  --paper-lift: #FDFCF9;   /* 卡片、抬升面 */
+  --panel: #ECE9E1;        /* 區塊底 */
+  --panel-edge: #D9D5CA;   /* 細線、邊界 */
+  --ink: #1E2320;          /* 標題、主文字 */
+  --ink-body: #474D48;     /* 內文（對紙色約8:1） */
+  --ink-muted: #5F645E;    /* 輔助文字（對紙色、區塊底皆達4.5:1） */
 
-  /* 主色 — 森林 Forest */
-  --forest-deepest: #2E5339;
-  --forest-deep: #4C8C58;
-  --forest: #62A968;       /* accent */
-  --forest-soft: #7C9A6E;
+  /* 主色 — 深森林綠 */
+  --forest-deepest: #1D4430;
+  --forest-deep: #2C6544;  /* 按鈕、連結、強調文字（對紙色約6:1） */
+  --forest: #4C8562;       /* 邊框、圖形 */
+  --forest-soft: #DCE7DF;  /* 淡底 */
 
-  /* 點綴 — 趣味 Playful accents */
-  --pink: #E89AB0;
-  --pink-soft: #FBE3EA;
-  --yellow: #E6CF3E;
-  --yellow-soft: #FBF3CC;
-  --sky: #8FB9C9;
+  /* 點綴：僅用於地圖標記與狀態，非裝飾 */
+  --pink: #B4614F;         /* 暫時加入的照片標記 */
+  --pink-soft: #F4E4DF;
+  --yellow: #B8962E;
+  --yellow-soft: #EFEADB;  /* 數量徽章、提示底 */
+  --sky: #4F86A0;          /* 我的位置 */
 
-  /* 圓角 Radius — 處處圓潤 */
+  /* 圓角 */
   --r-pill: 9999px;
-  --r-card: 18px;
-  --r-lg: 20px;
+  --r-card: 14px;
+  --r-lg: 16px;
   --r-sm: 6px;
 
-  /* 陰影 — 溫柔的抬升 */
-  --shadow-soft: 0 1px 2px rgba(33,31,24,.04), 0 8px 24px rgba(33,31,24,.06);
-  --shadow-lift: 0 4px 14px rgba(33,31,24,.10), 0 18px 44px rgba(33,31,24,.12);
+  /* 陰影 — 克制的抬升 */
+  --shadow-soft: 0 1px 2px rgba(30,35,32,.05), 0 4px 14px rgba(30,35,32,.06);
+  --shadow-lift: 0 2px 8px rgba(30,35,32,.08), 0 14px 34px rgba(30,35,32,.12);
 
-  /* 緩動曲線 Easing */
   --ease-ui: cubic-bezier(.4, 0, .2, 1);
-  --ease-play: cubic-bezier(.34, 1.56, .64, 1);
+  --ease-play: cubic-bezier(.4, 0, .2, 1);
 
-  --font: 'Huninn', 'Varela Round', -apple-system, BlinkMacSystemFont,
-          "PingFang TC", "Noto Sans TC", "Segoe UI", Roboto, sans-serif;
+  --font: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, "PingFang TC",
+          "Microsoft JhengHei", "Segoe UI", Roboto, sans-serif;
+  --font-serif: 'Noto Serif TC', "Songti TC", "PMingLiU", serif;
+  --header-h: 64px;
 }
 
 * { box-sizing: border-box; }
@@ -57,69 +58,71 @@ html, body {
 
 body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
 
-/* ── 標頭：sticky 半透明紙色毛玻璃 ───────────────────────── */
-.app-header {
+/* ── 共用標頭與導覽列 ──────────────────────────────── */
+.site-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 16px 40px;
-  background: rgba(252, 251, 246, .82);
-  backdrop-filter: saturate(1.4) blur(12px);
-  -webkit-backdrop-filter: saturate(1.4) blur(12px);
+  gap: 24px;
+  min-height: var(--header-h);
+  padding: 0 32px;
+  background: var(--paper-lift);
   border-bottom: 1px solid var(--panel-edge);
-  z-index: 500;
-}
-.brand { display: flex; align-items: center; gap: 14px; }
-
-/* 招牌圓形標記 */
-.brand-mark {
-  width: 44px;
-  height: 44px;
+  position: relative;
+  z-index: 700;
   flex-shrink: 0;
-  border-radius: var(--r-pill);
-  background: var(--forest);
-  color: #fff;
-  display: grid;
-  place-items: center;
-  font-size: 22px;
-  box-shadow: 0 4px 10px rgba(46,83,57,.28);
 }
-.app-header h1 { margin: 0; font-size: 20px; font-weight: 900; letter-spacing: .3px; }
-.subtitle { margin: 3px 0 0; font-size: 13px; color: var(--ink-body); font-weight: 400; }
+.brand { display: flex; align-items: center; gap: 12px; min-width: 0; color: var(--ink); text-decoration: none; }
+.brand-icon {
+  width: 40px; height: 40px; flex-shrink: 0;
+  border-radius: 12px; background: var(--panel);
+  display: grid; place-items: center;
+}
+.brand-icon img { width: 30px; height: 30px; object-fit: contain; }
+.brand-text { min-width: 0; line-height: 1.3; }
+.brand-text b { display: block; font-family: var(--font-serif); font-size: 17px; font-weight: 700; letter-spacing: .5px; white-space: nowrap; }
+.brand-text small { display: block; font-size: 12px; color: var(--ink-muted); white-space: nowrap; }
+.site-nav { margin-left: auto; display: flex; gap: 4px; }
+.site-nav a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 40px; padding: 0 16px;
+  border-radius: var(--r-pill);
+  color: var(--ink-body); text-decoration: none;
+  font-size: 14.5px; font-weight: 500; white-space: nowrap;
+  transition: background .15s var(--ease-ui), color .15s var(--ease-ui);
+}
+.site-nav a:hover { background: var(--panel); color: var(--ink); }
+.site-nav a[aria-current="page"] { background: var(--forest-deep); color: #fff; font-weight: 700; }
 
-/* 膠囊按鈕 — 最高強調的森林綠 */
+/* 頁面標題（放在側欄或內容區頂端） */
+.page-title { text-align: left; margin-bottom: 14px; }
+.page-title h1 { margin: 0; font-family: var(--font-serif); font-size: 22px; font-weight: 700; color: var(--ink); letter-spacing: .5px; }
+.page-title p { margin: 4px 0 0; font-size: 13px; line-height: 1.6; color: var(--ink-muted); }
+.eyebrow { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 1.5px; color: var(--forest-deep); }
+
+/* 按鈕 */
 .btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  gap: 6px;
   min-height: 44px;
   padding: 0 22px;
   background: var(--forest-deep);
   color: #fff;
-  border: none;
+  border: 1.5px solid var(--forest-deep);
   border-radius: var(--r-pill);
   font-family: var(--font);
   font-size: 15px;
   font-weight: 700;
+  text-decoration: none;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(46,83,57,.24);
-  transition: transform .2s var(--ease-play), background .18s var(--ease-ui), box-shadow .2s var(--ease-ui);
+  transition: background .18s var(--ease-ui), border-color .18s var(--ease-ui), color .18s var(--ease-ui);
 }
-.btn:hover { background: var(--forest-deepest); transform: translateY(-2px); box-shadow: var(--shadow-lift); }
-.btn:active { transform: translateY(0); }
-.btn:disabled { opacity: .6; cursor: default; transform: none; box-shadow: none; }
-
-/* 次要膠囊按鈕（描邊） */
-.btn-ghost {
-  background: transparent;
-  color: var(--forest-deep);
-  border: 2px solid var(--forest);
-  box-shadow: none;
-}
-.btn-ghost:hover { background: var(--forest); color: #fff; }
-
-.header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
-.upload-label-short { display: none; }
+.btn:hover { background: var(--forest-deepest); border-color: var(--forest-deepest); }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn-ghost { background: transparent; color: var(--forest-deep); border-color: var(--panel-edge); }
+.btn-ghost:hover { background: var(--forest-soft); border-color: var(--forest); color: var(--forest-deepest); }
+.btn-sm { min-height: 36px; padding: 0 14px; font-size: 13px; }
 
 /* ── 版面 ─────────────────────────────────────────────── */
 .layout { display: flex; flex: 1; min-height: 0; }
@@ -208,6 +211,7 @@ body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100
 .gh-text { flex: 1; min-width: 0; line-height: 1.25; }
 .gh-title {
   display: block;
+  font-family: var(--font-serif);
   font-size: 15px;
   font-weight: 700;
   color: var(--ink);
@@ -296,6 +300,7 @@ body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100
 /* 日期用綠 */
 .photo-item .date { font-size: 12px; color: var(--forest-deep); font-weight: 700; margin-top: 4px; }
 .photo-item .coord { font-size: 12px; color: var(--ink-muted); margin-top: 2px; }
+.upload-btn { cursor: pointer; }
 
 /* 招牌圓形標籤 — 白字綠底 */
 .badge-temp {
@@ -377,7 +382,7 @@ body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100
   padding: 22px 34px;
   border-radius: var(--r-lg);
   font-size: 19px;
-  font-weight: 900;
+  font-weight: 700;
   color: var(--forest-deepest);
   border: 3px dashed var(--forest);
   box-shadow: var(--shadow-lift);
@@ -398,7 +403,7 @@ body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100
   display: block;
   margin-bottom: 10px;
 }
-.popup .p-title { font-weight: 900; font-size: 16px; color: var(--ink); }
+.popup .p-title { font-weight: 700; font-size: 16px; color: var(--ink); }
 .popup .p-note { font-size: 14px; color: var(--ink-body); margin: 6px 0; line-height: 1.6; }
 .popup .p-coord { font-size: 12px; color: var(--ink-muted); margin-top: 2px; }
 
@@ -446,7 +451,7 @@ body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100
 }
 
 /* 鍵盤聚焦 — 森林綠外框，不可移除 */
-:focus-visible { outline: 3px solid var(--forest); outline-offset: 2px; border-radius: var(--r-sm); }
+:focus-visible { outline: 3px solid var(--forest-deep); outline-offset: 2px; }
 
 /* 動效 */
 @keyframes fade-in-up {
@@ -511,14 +516,15 @@ body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100
 
 /* 響應式：手機 */
 @media (max-width: 768px) {
-  .app-header { padding: 10px 14px; gap: 10px; }
-  .brand { min-width: 0; gap: 9px; }
-  .brand > div { min-width: 0; }
-  .app-header h1 { font-size: 17px; }
-  .app-header h1 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .subtitle { display: none; }               /* 手機省空間 */
-  .brand-mark { width: 38px; height: 38px; font-size: 19px; }
-  .btn { padding: 0 14px; font-size: 14px; min-height: 40px; }
+  .site-header { flex-wrap: wrap; gap: 4px; padding: 8px 14px 0; min-height: 0; }
+  .brand-icon { width: 34px; height: 34px; border-radius: 10px; }
+  .brand-icon img { width: 26px; height: 26px; }
+  .brand-text b { font-size: 15.5px; }
+  .brand-text small { display: none; }
+  .site-nav { margin: 0 -14px; padding: 4px 10px 8px; width: calc(100% + 28px); overflow-x: auto; scrollbar-width: none; }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a { flex: 1 0 auto; min-height: 38px; padding: 0 12px; font-size: 14px; }
+  .page-title h1 { font-size: 19px; }
 
   .layout { flex-direction: column; }
   .locate-btn { right: 10px; width: 52px; height: 52px; }
@@ -574,8 +580,12 @@ body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100
   .leaflet-control-attribution { font-size: 9px; }
 }
 
-@media (max-width: 480px) {
-  .upload-label { width: 40px; padding: 0; justify-content: center; }
-  .upload-label-text { display: none; }
-  .upload-label-short { display: inline; font-size: 22px; line-height: 1; }
+/* 案例清單工具列 */
+.toolbar-actions { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+@media (max-width: 768px) {
+  .sidebar .page-title { text-align: left; margin-bottom: 8px; }
+  .sidebar .page-title p { display: none; }
+}
+@media (max-width: 768px) {
+  .sidebar .page-title + .sidebar-summary { justify-content: space-between; }
 }

@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>荷德生活街區考察實景圖錄</title>
+  <title>實景圖錄｜生活街區道路設計策略</title>
   <meta name="description" content="115A-036 生活街區道路設計策略：2026年11月荷蘭、德國考察精選130張照片，依7大設計元素群組與6項複合特性標籤分類，逐張設計分析。" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Huninn&family=Varela+Round&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
@@ -18,30 +18,30 @@
   <link rel="stylesheet" href="assets/atlas.css" />
 </head>
 <body class="atlas-page">
-  <header class="app-header">
-    <div class="brand">
-      <span class="brand-mark brand-icon"><img src="assets/icons/01-parklet.webp" alt="" /></span>
-      <div>
-        <h1>荷德生活街區考察實景圖錄</h1>
-        <p class="subtitle">2026/11/16–25 · 精選與補充照片 · 7大設計元素群組＋6項複合特性標籤</p>
-      </div>
-    </div>
-    <div class="header-actions">
-      <a class="btn btn-ghost" href="routes.html"><span class="upload-label-text">考察路線</span><span class="upload-label-short" aria-hidden="true">🚶</span></a>
-      <a class="btn btn-ghost" href="index.html"><span class="upload-label-text">照片案例地圖</span><span class="upload-label-short" aria-hidden="true">📷</span></a>
-    </div>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-icon"><img src="assets/icons/01-parklet.webp" alt="" /></span>
+      <span class="brand-text"><b>生活街區道路設計策略</b><small>荷蘭、德國考察成果 · 115A-036</small></span>
+    </a>
+    <nav class="site-nav" aria-label="網站導覽">
+      <a href="index.html">首頁</a>
+      <a href="routes.html">考察路線</a>
+      <a href="atlas.html" aria-current="page">實景圖錄</a>
+      <a href="cases.html">案例地圖</a>
+    </nav>
   </header>
 
   <div class="layout atlas-layout">
     <aside class="sidebar atlas-side" id="atlas-side">
       <div class="atlas-filters">
-        <div class="sidebar-summary">
-          <span class="section-label">篩選 · Filters</span>
-          <span id="atlas-count" class="count">130 張</span>
+        <div class="drawer-head">
+          <h2 class="drawer-title">篩選條件</h2>
+          <span id="atlas-count" class="count">206 張</span>
+          <button class="drawer-close" id="filter-close" type="button" aria-label="關閉篩選">×</button>
         </div>
 
         <div class="filter-block">
-          <div class="toolbar-label">設計手法（點圖示篩選）</div>
+          <div class="toolbar-label">設計手法</div>
           <div class="icon-filters" id="f-icon" role="group" aria-label="設計手法圖示"></div>
         </div>
         <div class="filter-block">
@@ -80,14 +80,29 @@
         <p>可辨識的車牌已模糊處理。照片由115A-036考察團隊成員拍攝，著作權屬各拍攝者；引用請註明「115A-036考察團隊拍攝」。</p>
         <p id="atlas-refs-toggle"><button class="linklike" type="button" id="refs-btn">參考文獻</button></p>
       </div>
+      <div class="drawer-foot">
+        <button class="btn btn-ghost" id="f-reset2" type="button">清除</button>
+        <button class="btn" id="filter-apply" type="button">顯示 206 張</button>
+      </div>
     </aside>
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
 
     <main class="atlas-main">
-      <div class="view-tabs" role="tablist" aria-label="檢視方式">
-        <button class="view-tab active" role="tab" aria-selected="true" data-view="grid">圖卡</button>
-        <button class="view-tab" role="tab" aria-selected="false" data-view="map">地圖</button>
-        <span class="view-note" id="view-note"></span>
+      <div class="page-head">
+        <p class="eyebrow">2026年11月16日至25日 · 荷蘭、德國</p>
+        <h1>考察實景圖錄</h1>
+        <p class="lede" id="atlas-lede">依考察報告第七、八章的分類整理，收錄精選分析130張、補充照片76張。每張精選照片附畫面所見、設計手法、適用條件、尺寸、法規對照與臺灣套用。</p>
       </div>
+      <div class="atlas-toolbar">
+        <button class="btn btn-ghost btn-sm filter-open" id="filter-open" type="button" aria-controls="atlas-side" aria-expanded="false">篩選<span class="filter-badge" id="filter-badge" hidden></span></button>
+        <div class="view-tabs" role="tablist" aria-label="檢視方式">
+          <button class="view-tab active" role="tab" aria-selected="true" data-view="grid">圖卡</button>
+          <button class="view-tab" role="tab" aria-selected="false" data-view="map">地圖</button>
+        </div>
+        <span class="result-count" id="result-count" aria-live="polite"></span>
+      </div>
+      <div class="active-filters" id="active-filters"></div>
+      <p class="view-note" id="view-note"></p>
       <section id="sec-intro" class="sec-intro" hidden></section>
       <div id="grid" class="atlas-grid" aria-live="polite"></div>
       <div id="atlas-map-wrap" class="atlas-map-wrap" hidden><div id="atlas-map"></div></div>

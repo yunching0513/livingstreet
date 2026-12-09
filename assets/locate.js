@@ -1,6 +1,6 @@
 /* 共用的「我的位置」控制項
  *
- * 給照片案例地圖（index.html）與考察路線（routes.html）共用。
+ * 給街道案例地圖（cases.html）與考察路線（routes.html）共用。
  * 用法：
  *   const locator = createLocateControl(map, {
  *     button: document.getElementById('locate-btn'),

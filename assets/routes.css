@@ -302,3 +302,11 @@ body.has-me .stop-dist { display: inline; }
   .locate-btn { right: 10px; width: 52px; height: 52px; }
   .stop-label { max-width: 42vw; }
 }
+
+/* 2026/12改版：隱藏屬性優先、手機面板收合時隱藏頁面標題 */
+.near-me[hidden] { display: none; }
+.sidebar .page-title { margin-bottom: 12px; }
+@media (max-width: 768px) {
+  .sidebar .page-title p { display: none; }
+  .sidebar[data-sheet="peek"] .page-title { display: none; }
+}
