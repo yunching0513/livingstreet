@@ -142,7 +142,8 @@
    "lat": null,
    "lng": null,
    "image": "atlas/img/D4-1340.jpg",
-   "thumb": "atlas/thumb/D4-1340.jpg"
+   "thumb": "atlas/thumb/D4-1340.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-1072",
@@ -165,7 +166,8 @@
    "lat": 52.512864,
    "lng": 13.465542,
    "image": "atlas/img/D4-1072.jpg",
-   "thumb": "atlas/thumb/D4-1072.jpg"
+   "thumb": "atlas/thumb/D4-1072.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-5106",
@@ -188,7 +190,8 @@
    "lat": 52.551761,
    "lng": 13.388819,
    "image": "atlas/img/D4-5106.jpg",
-   "thumb": "atlas/thumb/D4-5106.jpg"
+   "thumb": "atlas/thumb/D4-5106.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-5112",
@@ -211,7 +214,8 @@
    "lat": 52.551936,
    "lng": 13.388367,
    "image": "atlas/img/D4-5112.jpg",
-   "thumb": "atlas/thumb/D4-5112.jpg"
+   "thumb": "atlas/thumb/D4-5112.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4035",
@@ -234,7 +238,8 @@
    "lat": 52.493678,
    "lng": 13.418397,
    "image": "atlas/img/D4-4035.jpg",
-   "thumb": "atlas/thumb/D4-4035.jpg"
+   "thumb": "atlas/thumb/D4-4035.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-1330",
@@ -257,7 +262,8 @@
    "lat": null,
    "lng": null,
    "image": "atlas/img/D4-1330.jpg",
-   "thumb": "atlas/thumb/D4-1330.jpg"
+   "thumb": "atlas/thumb/D4-1330.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-1077",
@@ -280,7 +286,8 @@
    "lat": 52.512867,
    "lng": 13.411583,
    "image": "atlas/img/D4-1077.jpg",
-   "thumb": "atlas/thumb/D4-1077.jpg"
+   "thumb": "atlas/thumb/D4-1077.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-026",
@@ -305,7 +312,8 @@
    "lat": 52.092347,
    "lng": 5.11235,
    "image": "atlas/img/D1-026.jpg",
-   "thumb": "atlas/thumb/D1-026.jpg"
+   "thumb": "atlas/thumb/D1-026.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-197",
@@ -330,7 +338,8 @@
    "lat": 52.006589,
    "lng": 4.357042,
    "image": "atlas/img/D2-197.jpg",
-   "thumb": "atlas/thumb/D2-197.jpg"
+   "thumb": "atlas/thumb/D2-197.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-022",
@@ -355,7 +364,8 @@
    "lat": 52.012742,
    "lng": 4.352686,
    "image": "atlas/img/D2-022.jpg",
-   "thumb": "atlas/thumb/D2-022.jpg"
+   "thumb": "atlas/thumb/D2-022.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-721",
@@ -382,7 +392,8 @@
    "lat": 52.357158,
    "lng": 4.899475,
    "image": "atlas/img/D3-721.jpg",
-   "thumb": "atlas/thumb/D3-721.jpg"
+   "thumb": "atlas/thumb/D3-721.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-063",
@@ -408,7 +419,8 @@
    "lat": 52.09345,
    "lng": 5.118294,
    "image": "atlas/img/D1-063.jpg",
-   "thumb": "atlas/thumb/D1-063.jpg"
+   "thumb": "atlas/thumb/D1-063.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-095",
@@ -433,7 +445,8 @@
    "lat": 52.097828,
    "lng": 5.120664,
    "image": "atlas/img/D1-095.jpg",
-   "thumb": "atlas/thumb/D1-095.jpg"
+   "thumb": "atlas/thumb/D1-095.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-048",
@@ -456,7 +469,8 @@
    "lat": 52.011258,
    "lng": 4.353275,
    "image": "atlas/img/D2-048.jpg",
-   "thumb": "atlas/thumb/D2-048.jpg"
+   "thumb": "atlas/thumb/D2-048.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3401",
@@ -481,7 +495,8 @@
    "lat": 52.503942,
    "lng": 13.409669,
    "image": "atlas/img/D4-3401.jpg",
-   "thumb": "atlas/thumb/D4-3401.jpg"
+   "thumb": "atlas/thumb/D4-3401.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3277",
@@ -506,7 +521,8 @@
    "lat": 52.516997,
    "lng": 13.422372,
    "image": "atlas/img/D4-3277.jpg",
-   "thumb": "atlas/thumb/D4-3277.jpg"
+   "thumb": "atlas/thumb/D4-3277.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-5239",
@@ -529,7 +545,8 @@
    "lat": 52.552117,
    "lng": 13.388506,
    "image": "atlas/img/D4-5239.jpg",
-   "thumb": "atlas/thumb/D4-5239.jpg"
+   "thumb": "atlas/thumb/D4-5239.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4189",
@@ -552,7 +569,8 @@
    "lat": 52.488894,
    "lng": 13.396878,
    "image": "atlas/img/D4-4189.jpg",
-   "thumb": "atlas/thumb/D4-4189.jpg"
+   "thumb": "atlas/thumb/D4-4189.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-227",
@@ -578,7 +596,8 @@
    "lat": null,
    "lng": null,
    "image": "atlas/img/D7-227.jpg",
-   "thumb": "atlas/thumb/D7-227.jpg"
+   "thumb": "atlas/thumb/D7-227.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-048",
@@ -604,7 +623,8 @@
    "lat": 51.057828,
    "lng": 13.741642,
    "image": "atlas/img/D7-048.jpg",
-   "thumb": "atlas/thumb/D7-048.jpg"
+   "thumb": "atlas/thumb/D7-048.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4071",
@@ -627,7 +647,8 @@
    "lat": 52.495042,
    "lng": 13.414814,
    "image": "atlas/img/D4-4071.jpg",
-   "thumb": "atlas/thumb/D4-4071.jpg"
+   "thumb": "atlas/thumb/D4-4071.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-148",
@@ -650,7 +671,8 @@
    "lat": 52.513036,
    "lng": 13.411247,
    "image": "atlas/img/D4-148.jpg",
-   "thumb": "atlas/thumb/D4-148.jpg"
+   "thumb": "atlas/thumb/D4-148.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-377",
@@ -675,7 +697,8 @@
    "lat": 52.009169,
    "lng": 4.353447,
    "image": "atlas/img/D2-377.jpg",
-   "thumb": "atlas/thumb/D2-377.jpg"
+   "thumb": "atlas/thumb/D2-377.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-308",
@@ -700,7 +723,8 @@
    "lat": 52.097114,
    "lng": 5.120981,
    "image": "atlas/img/D1-308.jpg",
-   "thumb": "atlas/thumb/D1-308.jpg"
+   "thumb": "atlas/thumb/D1-308.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3484",
@@ -725,7 +749,8 @@
    "lat": 52.493136,
    "lng": 13.421419,
    "image": "atlas/img/D4-3484.jpg",
-   "thumb": "atlas/thumb/D4-3484.jpg"
+   "thumb": "atlas/thumb/D4-3484.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3464",
@@ -750,7 +775,8 @@
    "lat": 52.493061,
    "lng": 13.421592,
    "image": "atlas/img/D4-3464.jpg",
-   "thumb": "atlas/thumb/D4-3464.jpg"
+   "thumb": "atlas/thumb/D4-3464.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-068",
@@ -775,7 +801,8 @@
    "lat": 52.092767,
    "lng": 5.113822,
    "image": "atlas/img/D1-068.jpg",
-   "thumb": "atlas/thumb/D1-068.jpg"
+   "thumb": "atlas/thumb/D1-068.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-104",
@@ -800,7 +827,8 @@
    "lat": 52.088628,
    "lng": 5.106381,
    "image": "atlas/img/D1-104.jpg",
-   "thumb": "atlas/thumb/D1-104.jpg"
+   "thumb": "atlas/thumb/D1-104.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-021",
@@ -825,7 +853,8 @@
    "lat": 52.3742,
    "lng": 4.894847,
    "image": "atlas/img/D3-021.jpg",
-   "thumb": "atlas/thumb/D3-021.jpg"
+   "thumb": "atlas/thumb/D3-021.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-462",
@@ -850,7 +879,8 @@
    "lat": null,
    "lng": null,
    "image": "atlas/img/D3-462.jpg",
-   "thumb": "atlas/thumb/D3-462.jpg"
+   "thumb": "atlas/thumb/D3-462.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-298",
@@ -873,7 +903,8 @@
    "lat": 52.0978,
    "lng": 5.120492,
    "image": "atlas/img/D1-298.jpg",
-   "thumb": "atlas/thumb/D1-298.jpg"
+   "thumb": "atlas/thumb/D1-298.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-087",
@@ -898,7 +929,8 @@
    "lat": 52.009189,
    "lng": 4.354456,
    "image": "atlas/img/D2-087.jpg",
-   "thumb": "atlas/thumb/D2-087.jpg"
+   "thumb": "atlas/thumb/D2-087.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-078",
@@ -921,7 +953,8 @@
    "lat": 52.008969,
    "lng": 4.351894,
    "image": "atlas/img/D2-078.jpg",
-   "thumb": "atlas/thumb/D2-078.jpg"
+   "thumb": "atlas/thumb/D2-078.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3312",
@@ -946,7 +979,8 @@
    "lat": 52.516183,
    "lng": 13.425208,
    "image": "atlas/img/D4-3312.jpg",
-   "thumb": "atlas/thumb/D4-3312.jpg"
+   "thumb": "atlas/thumb/D4-3312.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-5012",
@@ -969,7 +1003,8 @@
    "lat": 52.497236,
    "lng": 13.438297,
    "image": "atlas/img/D4-5012.jpg",
-   "thumb": "atlas/thumb/D4-5012.jpg"
+   "thumb": "atlas/thumb/D4-5012.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D11-873",
@@ -994,7 +1029,8 @@
    "lat": 50.088394,
    "lng": 14.395744,
    "image": "atlas/img/D11-873.jpg",
-   "thumb": "atlas/thumb/D11-873.jpg"
+   "thumb": "atlas/thumb/D11-873.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-495",
@@ -1020,7 +1056,8 @@
    "lat": 52.367786,
    "lng": 4.89395,
    "image": "atlas/img/D3-495.jpg",
-   "thumb": "atlas/thumb/D3-495.jpg"
+   "thumb": "atlas/thumb/D3-495.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-1318",
@@ -1045,7 +1082,8 @@
    "lat": null,
    "lng": null,
    "image": "atlas/img/D4-1318.jpg",
-   "thumb": "atlas/thumb/D4-1318.jpg"
+   "thumb": "atlas/thumb/D4-1318.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-096",
@@ -1068,7 +1106,8 @@
    "lat": 52.097581,
    "lng": 5.120886,
    "image": "atlas/img/D1-096.jpg",
-   "thumb": "atlas/thumb/D1-096.jpg"
+   "thumb": "atlas/thumb/D1-096.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-425",
@@ -1093,7 +1132,8 @@
    "lat": 52.35625,
    "lng": 4.89005,
    "image": "atlas/img/D3-425.jpg",
-   "thumb": "atlas/thumb/D3-425.jpg"
+   "thumb": "atlas/thumb/D3-425.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4255",
@@ -1118,7 +1158,8 @@
    "lat": 52.489628,
    "lng": 13.391119,
    "image": "atlas/img/D4-4255.jpg",
-   "thumb": "atlas/thumb/D4-4255.jpg"
+   "thumb": "atlas/thumb/D4-4255.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4232",
@@ -1141,7 +1182,8 @@
    "lat": 52.489231,
    "lng": 13.393039,
    "image": "atlas/img/D4-4232.jpg",
-   "thumb": "atlas/thumb/D4-4232.jpg"
+   "thumb": "atlas/thumb/D4-4232.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3327",
@@ -1164,7 +1206,8 @@
    "lat": 52.516094,
    "lng": 13.426339,
    "image": "atlas/img/D4-3327.jpg",
-   "thumb": "atlas/thumb/D4-3327.jpg"
+   "thumb": "atlas/thumb/D4-3327.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-1161",
@@ -1187,7 +1230,8 @@
    "lat": 52.493181,
    "lng": 13.421083,
    "image": "atlas/img/D4-1161.jpg",
-   "thumb": "atlas/thumb/D4-1161.jpg"
+   "thumb": "atlas/thumb/D4-1161.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-109",
@@ -1210,7 +1254,8 @@
    "lat": 51.063606,
    "lng": 13.748222,
    "image": "atlas/img/D7-109.jpg",
-   "thumb": "atlas/thumb/D7-109.jpg"
+   "thumb": "atlas/thumb/D7-109.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-846",
@@ -1235,7 +1280,8 @@
    "lat": 51.920514,
    "lng": 4.471847,
    "image": "atlas/img/D2-846.jpg",
-   "thumb": "atlas/thumb/D2-846.jpg"
+   "thumb": "atlas/thumb/D2-846.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-009",
@@ -1258,7 +1304,8 @@
    "lat": 52.013686,
    "lng": 4.353133,
    "image": "atlas/img/D2-009.jpg",
-   "thumb": "atlas/thumb/D2-009.jpg"
+   "thumb": "atlas/thumb/D2-009.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-090",
@@ -1281,7 +1328,8 @@
    "lat": 52.097297,
    "lng": 5.120558,
    "image": "atlas/img/D1-090.jpg",
-   "thumb": "atlas/thumb/D1-090.jpg"
+   "thumb": "atlas/thumb/D1-090.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-418",
@@ -1307,7 +1355,8 @@
    "lat": 52.361289,
    "lng": 4.893828,
    "image": "atlas/img/D3-418.jpg",
-   "thumb": "atlas/thumb/D3-418.jpg"
+   "thumb": "atlas/thumb/D3-418.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-208",
@@ -1332,7 +1381,8 @@
    "lat": 52.359722,
    "lng": 4.890633,
    "image": "atlas/img/D3-208.jpg",
-   "thumb": "atlas/thumb/D3-208.jpg"
+   "thumb": "atlas/thumb/D3-208.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-069",
@@ -1358,7 +1408,8 @@
    "lat": 52.090594,
    "lng": 5.111119,
    "image": "atlas/img/D1-069.jpg",
-   "thumb": "atlas/thumb/D1-069.jpg"
+   "thumb": "atlas/thumb/D1-069.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-111",
@@ -1383,7 +1434,8 @@
    "lat": 51.923314,
    "lng": 4.469522,
    "image": "atlas/img/D2-111.jpg",
-   "thumb": "atlas/thumb/D2-111.jpg"
+   "thumb": "atlas/thumb/D2-111.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-245",
@@ -1408,7 +1460,8 @@
    "lat": 52.006919,
    "lng": 4.356667,
    "image": "atlas/img/D2-245.jpg",
-   "thumb": "atlas/thumb/D2-245.jpg"
+   "thumb": "atlas/thumb/D2-245.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-041",
@@ -1431,7 +1484,8 @@
    "lat": 52.011478,
    "lng": 4.353767,
    "image": "atlas/img/D2-041.jpg",
-   "thumb": "atlas/thumb/D2-041.jpg"
+   "thumb": "atlas/thumb/D2-041.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-523",
@@ -1457,7 +1511,8 @@
    "lat": 52.378125,
    "lng": 4.896869,
    "image": "atlas/img/D3-523.jpg",
-   "thumb": "atlas/thumb/D3-523.jpg"
+   "thumb": "atlas/thumb/D3-523.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-005",
@@ -1483,7 +1538,8 @@
    "lat": 52.374408,
    "lng": 4.894669,
    "image": "atlas/img/D3-005.jpg",
-   "thumb": "atlas/thumb/D3-005.jpg"
+   "thumb": "atlas/thumb/D3-005.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-5464",
@@ -1508,7 +1564,8 @@
    "lat": 52.509603,
    "lng": 13.374497,
    "image": "atlas/img/D4-5464.jpg",
-   "thumb": "atlas/thumb/D4-5464.jpg"
+   "thumb": "atlas/thumb/D4-5464.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D11-872",
@@ -1534,7 +1591,8 @@
    "lat": 50.090939,
    "lng": 14.438019,
    "image": "atlas/img/D11-872.jpg",
-   "thumb": "atlas/thumb/D11-872.jpg"
+   "thumb": "atlas/thumb/D11-872.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D11-871",
@@ -1560,7 +1618,8 @@
    "lat": 50.090661,
    "lng": 14.437342,
    "image": "atlas/img/D11-871.jpg",
-   "thumb": "atlas/thumb/D11-871.jpg"
+   "thumb": "atlas/thumb/D11-871.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-864",
@@ -1585,7 +1644,8 @@
    "lat": 51.066486,
    "lng": 13.753786,
    "image": "atlas/img/D7-864.jpg",
-   "thumb": "atlas/thumb/D7-864.jpg"
+   "thumb": "atlas/thumb/D7-864.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-5142",
@@ -1610,7 +1670,8 @@
    "lat": 52.553597,
    "lng": 13.389244,
    "image": "atlas/img/D4-5142.jpg",
-   "thumb": "atlas/thumb/D4-5142.jpg"
+   "thumb": "atlas/thumb/D4-5142.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4016",
@@ -1635,7 +1696,8 @@
    "lat": 52.494514,
    "lng": 13.418108,
    "image": "atlas/img/D4-4016.jpg",
-   "thumb": "atlas/thumb/D4-4016.jpg"
+   "thumb": "atlas/thumb/D4-4016.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-866",
@@ -1660,7 +1722,8 @@
    "lat": 51.066486,
    "lng": 13.753306,
    "image": "atlas/img/D7-866.jpg",
-   "thumb": "atlas/thumb/D7-866.jpg"
+   "thumb": "atlas/thumb/D7-866.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-5191",
@@ -1685,7 +1748,8 @@
    "lat": 52.554025,
    "lng": 13.391947,
    "image": "atlas/img/D4-5191.jpg",
-   "thumb": "atlas/thumb/D4-5191.jpg"
+   "thumb": "atlas/thumb/D4-5191.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-1075",
@@ -1708,7 +1772,8 @@
    "lat": 52.512731,
    "lng": 13.467292,
    "image": "atlas/img/D4-1075.jpg",
-   "thumb": "atlas/thumb/D4-1075.jpg"
+   "thumb": "atlas/thumb/D4-1075.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-1360",
@@ -1733,7 +1798,8 @@
    "lat": null,
    "lng": null,
    "image": "atlas/img/D4-1360.jpg",
-   "thumb": "atlas/thumb/D4-1360.jpg"
+   "thumb": "atlas/thumb/D4-1360.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-059",
@@ -1758,7 +1824,8 @@
    "lat": 52.010739,
    "lng": 4.351772,
    "image": "atlas/img/D2-059.jpg",
-   "thumb": "atlas/thumb/D2-059.jpg"
+   "thumb": "atlas/thumb/D2-059.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-840",
@@ -1783,7 +1850,8 @@
    "lat": 51.923083,
    "lng": 4.467806,
    "image": "atlas/img/D2-840.jpg",
-   "thumb": "atlas/thumb/D2-840.jpg"
+   "thumb": "atlas/thumb/D2-840.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-010",
@@ -1808,7 +1876,8 @@
    "lat": 51.067994,
    "lng": 13.754036,
    "image": "atlas/img/D7-010.jpg",
-   "thumb": "atlas/thumb/D7-010.jpg"
+   "thumb": "atlas/thumb/D7-010.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-049",
@@ -1833,7 +1902,8 @@
    "lat": 52.092614,
    "lng": 5.112272,
    "image": "atlas/img/D1-049.jpg",
-   "thumb": "atlas/thumb/D1-049.jpg"
+   "thumb": "atlas/thumb/D1-049.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4005",
@@ -1856,7 +1926,8 @@
    "lat": 52.493867,
    "lng": 13.418439,
    "image": "atlas/img/D4-4005.jpg",
-   "thumb": "atlas/thumb/D4-4005.jpg"
+   "thumb": "atlas/thumb/D4-4005.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4003",
@@ -1879,7 +1950,8 @@
    "lat": 52.493844,
    "lng": 13.418697,
    "image": "atlas/img/D4-4003.jpg",
-   "thumb": "atlas/thumb/D4-4003.jpg"
+   "thumb": "atlas/thumb/D4-4003.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4367",
@@ -1902,7 +1974,8 @@
    "lat": 52.512281,
    "lng": 13.4096,
    "image": "atlas/img/D4-4367.jpg",
-   "thumb": "atlas/thumb/D4-4367.jpg"
+   "thumb": "atlas/thumb/D4-4367.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-056",
@@ -1927,7 +2000,8 @@
    "lat": 51.059589,
    "lng": 13.742411,
    "image": "atlas/img/D7-056.jpg",
-   "thumb": "atlas/thumb/D7-056.jpg"
+   "thumb": "atlas/thumb/D7-056.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-068",
@@ -1950,7 +2024,8 @@
    "lat": 51.060139,
    "lng": 13.745725,
    "image": "atlas/img/D7-068.jpg",
-   "thumb": "atlas/thumb/D7-068.jpg"
+   "thumb": "atlas/thumb/D7-068.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-564",
@@ -1976,7 +2051,8 @@
    "lat": 52.371197,
    "lng": 4.892986,
    "image": "atlas/img/D3-564.jpg",
-   "thumb": "atlas/thumb/D3-564.jpg"
+   "thumb": "atlas/thumb/D3-564.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-025",
@@ -2001,7 +2077,8 @@
    "lat": 52.374175,
    "lng": 4.894872,
    "image": "atlas/img/D3-025.jpg",
-   "thumb": "atlas/thumb/D3-025.jpg"
+   "thumb": "atlas/thumb/D3-025.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-396",
@@ -2026,7 +2103,8 @@
    "lat": 51.920575,
    "lng": 4.472403,
    "image": "atlas/img/D2-396.jpg",
-   "thumb": "atlas/thumb/D2-396.jpg"
+   "thumb": "atlas/thumb/D2-396.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-368",
@@ -2049,7 +2127,8 @@
    "lat": 52.010628,
    "lng": 4.351883,
    "image": "atlas/img/D2-368.jpg",
-   "thumb": "atlas/thumb/D2-368.jpg"
+   "thumb": "atlas/thumb/D2-368.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-105",
@@ -2074,7 +2153,8 @@
    "lat": 52.088639,
    "lng": 5.106361,
    "image": "atlas/img/D1-105.jpg",
-   "thumb": "atlas/thumb/D1-105.jpg"
+   "thumb": "atlas/thumb/D1-105.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-265",
@@ -2100,7 +2180,8 @@
    "lat": 52.008031,
    "lng": 4.360164,
    "image": "atlas/img/D2-265.jpg",
-   "thumb": "atlas/thumb/D2-265.jpg"
+   "thumb": "atlas/thumb/D2-265.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-295",
@@ -2126,7 +2207,8 @@
    "lat": 52.355633,
    "lng": 4.890386,
    "image": "atlas/img/D3-295.jpg",
-   "thumb": "atlas/thumb/D3-295.jpg"
+   "thumb": "atlas/thumb/D3-295.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-129",
@@ -2152,7 +2234,8 @@
    "lat": 52.366078,
    "lng": 4.893017,
    "image": "atlas/img/D3-129.jpg",
-   "thumb": "atlas/thumb/D3-129.jpg"
+   "thumb": "atlas/thumb/D3-129.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-259",
@@ -2177,7 +2260,8 @@
    "lat": 52.096675,
    "lng": 5.116497,
    "image": "atlas/img/D1-259.jpg",
-   "thumb": "atlas/thumb/D1-259.jpg"
+   "thumb": "atlas/thumb/D1-259.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-228",
@@ -2202,7 +2286,8 @@
    "lat": 52.093267,
    "lng": 5.115692,
    "image": "atlas/img/D1-228.jpg",
-   "thumb": "atlas/thumb/D1-228.jpg"
+   "thumb": "atlas/thumb/D1-228.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-828",
@@ -2227,7 +2312,8 @@
    "lat": 52.011783,
    "lng": 4.353611,
    "image": "atlas/img/D2-828.jpg",
-   "thumb": "atlas/thumb/D2-828.jpg"
+   "thumb": "atlas/thumb/D2-828.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-686",
@@ -2252,7 +2338,8 @@
    "lat": 52.357503,
    "lng": 4.889644,
    "image": "atlas/img/D3-686.jpg",
-   "thumb": "atlas/thumb/D3-686.jpg"
+   "thumb": "atlas/thumb/D3-686.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-185",
@@ -2275,7 +2362,8 @@
    "lat": 52.489644,
    "lng": 13.391,
    "image": "atlas/img/D4-185.jpg",
-   "thumb": "atlas/thumb/D4-185.jpg"
+   "thumb": "atlas/thumb/D4-185.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3455",
@@ -2300,7 +2388,8 @@
    "lat": 52.494019,
    "lng": 13.42145,
    "image": "atlas/img/D4-3455.jpg",
-   "thumb": "atlas/thumb/D4-3455.jpg"
+   "thumb": "atlas/thumb/D4-3455.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3102",
@@ -2325,7 +2414,8 @@
    "lat": 52.512683,
    "lng": 13.467086,
    "image": "atlas/img/D4-3102.jpg",
-   "thumb": "atlas/thumb/D4-3102.jpg"
+   "thumb": "atlas/thumb/D4-3102.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-407",
@@ -2350,7 +2440,8 @@
    "lat": 51.916214,
    "lng": 4.471203,
    "image": "atlas/img/D2-407.jpg",
-   "thumb": "atlas/thumb/D2-407.jpg"
+   "thumb": "atlas/thumb/D2-407.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-801",
@@ -2373,7 +2464,8 @@
    "lat": 52.011261,
    "lng": 4.353247,
    "image": "atlas/img/D2-801.jpg",
-   "thumb": "atlas/thumb/D2-801.jpg"
+   "thumb": "atlas/thumb/D2-801.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-577",
@@ -2400,7 +2492,8 @@
    "lat": 52.367803,
    "lng": 4.893936,
    "image": "atlas/img/D3-577.jpg",
-   "thumb": "atlas/thumb/D3-577.jpg"
+   "thumb": "atlas/thumb/D3-577.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-603",
@@ -2425,7 +2518,8 @@
    "lat": 52.361819,
    "lng": 4.891725,
    "image": "atlas/img/D3-603.jpg",
-   "thumb": "atlas/thumb/D3-603.jpg"
+   "thumb": "atlas/thumb/D3-603.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-684",
@@ -2450,7 +2544,8 @@
    "lat": 52.357419,
    "lng": 4.890072,
    "image": "atlas/img/D3-684.jpg",
-   "thumb": "atlas/thumb/D3-684.jpg"
+   "thumb": "atlas/thumb/D3-684.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-036",
@@ -2473,7 +2568,8 @@
    "lat": 52.488892,
    "lng": 13.397075,
    "image": "atlas/img/D4-036.jpg",
-   "thumb": "atlas/thumb/D4-036.jpg"
+   "thumb": "atlas/thumb/D4-036.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3317",
@@ -2498,7 +2594,8 @@
    "lat": 52.516044,
    "lng": 13.425522,
    "image": "atlas/img/D4-3317.jpg",
-   "thumb": "atlas/thumb/D4-3317.jpg"
+   "thumb": "atlas/thumb/D4-3317.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3513",
@@ -2521,7 +2618,8 @@
    "lat": 52.493881,
    "lng": 13.418875,
    "image": "atlas/img/D4-3513.jpg",
-   "thumb": "atlas/thumb/D4-3513.jpg"
+   "thumb": "atlas/thumb/D4-3513.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-1151",
@@ -2544,7 +2642,8 @@
    "lat": 52.493033,
    "lng": 13.4215,
    "image": "atlas/img/D4-1151.jpg",
-   "thumb": "atlas/thumb/D4-1151.jpg"
+   "thumb": "atlas/thumb/D4-1151.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-219",
@@ -2569,7 +2668,8 @@
    "lat": null,
    "lng": null,
    "image": "atlas/img/D7-219.jpg",
-   "thumb": "atlas/thumb/D7-219.jpg"
+   "thumb": "atlas/thumb/D7-219.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-431",
@@ -2594,7 +2694,8 @@
    "lat": 51.913883,
    "lng": 4.470233,
    "image": "atlas/img/D2-431.jpg",
-   "thumb": "atlas/thumb/D2-431.jpg"
+   "thumb": "atlas/thumb/D2-431.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4279",
@@ -2617,7 +2718,8 @@
    "lat": 52.489522,
    "lng": 13.390106,
    "image": "atlas/img/D4-4279.jpg",
-   "thumb": "atlas/thumb/D4-4279.jpg"
+   "thumb": "atlas/thumb/D4-4279.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-119",
@@ -2642,7 +2744,8 @@
    "lat": null,
    "lng": null,
    "image": "atlas/img/D1-119.jpg",
-   "thumb": "atlas/thumb/D1-119.jpg"
+   "thumb": "atlas/thumb/D1-119.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-341",
@@ -2668,7 +2771,8 @@
    "lat": 52.357161,
    "lng": 4.89945,
    "image": "atlas/img/D3-341.jpg",
-   "thumb": "atlas/thumb/D3-341.jpg"
+   "thumb": "atlas/thumb/D3-341.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3355",
@@ -2693,7 +2797,8 @@
    "lat": 52.518128,
    "lng": 13.427722,
    "image": "atlas/img/D4-3355.jpg",
-   "thumb": "atlas/thumb/D4-3355.jpg"
+   "thumb": "atlas/thumb/D4-3355.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-067",
@@ -2716,7 +2821,8 @@
    "lat": 51.059997,
    "lng": 13.745775,
    "image": "atlas/img/D7-067.jpg",
-   "thumb": "atlas/thumb/D7-067.jpg"
+   "thumb": "atlas/thumb/D7-067.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-169",
@@ -2741,7 +2847,8 @@
    "lat": 52.088261,
    "lng": 5.109272,
    "image": "atlas/img/D1-169.jpg",
-   "thumb": "atlas/thumb/D1-169.jpg"
+   "thumb": "atlas/thumb/D1-169.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-5513",
@@ -2766,7 +2873,8 @@
    "lat": 52.524733,
    "lng": 13.369594,
    "image": "atlas/img/D4-5513.jpg",
-   "thumb": "atlas/thumb/D4-5513.jpg"
+   "thumb": "atlas/thumb/D4-5513.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-511",
@@ -2792,7 +2900,8 @@
    "lat": 52.359628,
    "lng": 4.890839,
    "image": "atlas/img/D3-511.jpg",
-   "thumb": "atlas/thumb/D3-511.jpg"
+   "thumb": "atlas/thumb/D3-511.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-164",
@@ -2818,7 +2927,8 @@
    "lat": 51.044722,
    "lng": 13.735606,
    "image": "atlas/img/D7-164.jpg",
-   "thumb": "atlas/thumb/D7-164.jpg"
+   "thumb": "atlas/thumb/D7-164.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-830",
@@ -2843,7 +2953,8 @@
    "lat": 52.011292,
    "lng": 4.353303,
    "image": "atlas/img/D2-830.jpg",
-   "thumb": "atlas/thumb/D2-830.jpg"
+   "thumb": "atlas/thumb/D2-830.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-166",
@@ -2866,7 +2977,8 @@
    "lat": 52.010333,
    "lng": 4.350933,
    "image": "atlas/img/D2-166.jpg",
-   "thumb": "atlas/thumb/D2-166.jpg"
+   "thumb": "atlas/thumb/D2-166.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-121",
@@ -2891,7 +3003,8 @@
    "lat": 51.919961,
    "lng": 4.471592,
    "image": "atlas/img/D2-121.jpg",
-   "thumb": "atlas/thumb/D2-121.jpg"
+   "thumb": "atlas/thumb/D2-121.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-063",
@@ -2917,7 +3030,8 @@
    "lat": 52.371272,
    "lng": 4.892986,
    "image": "atlas/img/D3-063.jpg",
-   "thumb": "atlas/thumb/D3-063.jpg"
+   "thumb": "atlas/thumb/D3-063.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-249",
@@ -2942,7 +3056,8 @@
    "lat": 52.006836,
    "lng": 4.359553,
    "image": "atlas/img/D2-249.jpg",
-   "thumb": "atlas/thumb/D2-249.jpg"
+   "thumb": "atlas/thumb/D2-249.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-266",
@@ -2967,7 +3082,8 @@
    "lat": 52.357461,
    "lng": 4.889894,
    "image": "atlas/img/D3-266.jpg",
-   "thumb": "atlas/thumb/D3-266.jpg"
+   "thumb": "atlas/thumb/D3-266.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-369",
@@ -2993,7 +3109,8 @@
    "lat": 52.092256,
    "lng": 5.114042,
    "image": "atlas/img/D1-369.jpg",
-   "thumb": "atlas/thumb/D1-369.jpg"
+   "thumb": "atlas/thumb/D1-369.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4445",
@@ -3016,7 +3133,8 @@
    "lat": 52.503864,
    "lng": 13.429128,
    "image": "atlas/img/D4-4445.jpg",
-   "thumb": "atlas/thumb/D4-4445.jpg"
+   "thumb": "atlas/thumb/D4-4445.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-079",
@@ -3039,7 +3157,8 @@
    "lat": 51.0616,
    "lng": 13.746811,
    "image": "atlas/img/D7-079.jpg",
-   "thumb": "atlas/thumb/D7-079.jpg"
+   "thumb": "atlas/thumb/D7-079.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3267",
@@ -3062,7 +3181,8 @@
    "lat": 52.516278,
    "lng": 13.421761,
    "image": "atlas/img/D4-3267.jpg",
-   "thumb": "atlas/thumb/D4-3267.jpg"
+   "thumb": "atlas/thumb/D4-3267.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-303",
@@ -3087,7 +3207,8 @@
    "lat": 52.097389,
    "lng": 5.120814,
    "image": "atlas/img/D1-303.jpg",
-   "thumb": "atlas/thumb/D1-303.jpg"
+   "thumb": "atlas/thumb/D1-303.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D2-266",
@@ -3113,7 +3234,8 @@
    "lat": 52.008031,
    "lng": 4.360164,
    "image": "atlas/img/D2-266.jpg",
-   "thumb": "atlas/thumb/D2-266.jpg"
+   "thumb": "atlas/thumb/D2-266.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-313",
@@ -3139,7 +3261,8 @@
    "lat": 52.354953,
    "lng": 4.890503,
    "image": "atlas/img/D3-313.jpg",
-   "thumb": "atlas/thumb/D3-313.jpg"
+   "thumb": "atlas/thumb/D3-313.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D1-083",
@@ -3165,7 +3288,8 @@
    "lat": 52.088753,
    "lng": 5.105972,
    "image": "atlas/img/D1-083.jpg",
-   "thumb": "atlas/thumb/D1-083.jpg"
+   "thumb": "atlas/thumb/D1-083.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D3-311",
@@ -3190,7 +3314,8 @@
    "lat": 52.354892,
    "lng": 4.890478,
    "image": "atlas/img/D3-311.jpg",
-   "thumb": "atlas/thumb/D3-311.jpg"
+   "thumb": "atlas/thumb/D3-311.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4090",
@@ -3213,7 +3338,8 @@
    "lat": 52.494206,
    "lng": 13.410583,
    "image": "atlas/img/D4-4090.jpg",
-   "thumb": "atlas/thumb/D4-4090.jpg"
+   "thumb": "atlas/thumb/D4-4090.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3502",
@@ -3236,7 +3362,8 @@
    "lat": 52.493386,
    "lng": 13.420469,
    "image": "atlas/img/D4-3502.jpg",
-   "thumb": "atlas/thumb/D4-3502.jpg"
+   "thumb": "atlas/thumb/D4-3502.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-3257",
@@ -3259,7 +3386,8 @@
    "lat": 52.5153,
    "lng": 13.419556,
    "image": "atlas/img/D4-3257.jpg",
-   "thumb": "atlas/thumb/D4-3257.jpg"
+   "thumb": "atlas/thumb/D4-3257.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D4-4088",
@@ -3282,7 +3410,8 @@
    "lat": 52.494403,
    "lng": 13.410664,
    "image": "atlas/img/D4-4088.jpg",
-   "thumb": "atlas/thumb/D4-4088.jpg"
+   "thumb": "atlas/thumb/D4-4088.jpg",
+   "tier": "精選分析"
   },
   {
    "key": "D7-867",
@@ -3307,7 +3436,833 @@
    "lat": 51.066494,
    "lng": 13.753308,
    "image": "atlas/img/D7-867.jpg",
-   "thumb": "atlas/thumb/D7-867.jpg"
+   "thumb": "atlas/thumb/D7-867.jpg",
+   "tier": "精選分析"
+  },
+  {
+   "key": "D4-032",
+   "sec": "7.1",
+   "secName": "道路路網結構調整",
+   "fid": "補7.1-1",
+   "title": "路口對角柱列與原車道改停自行車",
+   "caption": "鋪石十字路口以紅白阻車柱斜向截斷，殘留的舊標線旁已排滿自行車架。",
+   "point": "阻車柱立在舊車道標線上，汽車無法直行穿越，路口轉角多出的鋪石面則設置自行車架與貨運自行車停放。對角分流除了切斷穿越車流，也釋出路口空間。臺灣巷弄路口若試辦分流，可同步把釋出空間規劃為機車或自行車停放，降低違停回流。",
+   "city": "Berlin",
+   "location": "Kreuzberg（依GPS推測）",
+   "date": "2026年11月20日",
+   "road": "內部生活道路",
+   "zones": [],
+   "lat": 52.491986,
+   "lng": 13.408525,
+   "image": "atlas/img/D4-032.jpg",
+   "thumb": "atlas/thumb/D4-032.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-5156",
+   "sec": "7.1",
+   "secName": "道路路網結構調整",
+   "fid": "補7.1-2",
+   "title": "對角分流柱列旁的弧形引導標線",
+   "caption": "紅白阻車柱沿斜線排列，兩側白色弧線與斜紋標線引導自行車順向轉彎。",
+   "point": "柱列下方畫有斜紋禁行區，柱列兩側再以弧形白線標出自行車轉向的行跡，讓騎士在分流點前就知道該往哪個方向轉。臺灣若以臨時設施試辦路口分流，標線與阻車柱應一起配置，並預留機車與自行車可通過的淨寬，避免騎士臨場閃避。",
+   "city": "Berlin",
+   "location": "Gesundbrunnen，Klever Straße／Eulerstraße路口（推測）",
+   "date": "2026年11月21日",
+   "road": "內部生活道路",
+   "zones": [],
+   "lat": 52.553203,
+   "lng": 13.390297,
+   "image": "atlas/img/D4-5156.jpg",
+   "thumb": "atlas/thumb/D4-5156.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-1239",
+   "sec": "7.1",
+   "secName": "道路路網結構調整",
+   "fid": "補7.1-3",
+   "title": "封閉路段改作單車停放與戶外座位",
+   "caption": "扇形鋪石街道以圓形植栽台收口，路面改放自行車架、餐廳桌椅與盆栽。",
+   "point": "過濾點以石砌圓形植栽台與自行車架構成，汽車止於此處，後方路面交給餐廳桌椅、花盆與行人。封閉後的路面沒有閒置，而是轉為停留空間。臺灣商圈巷道若封閉汽車通行，可搭配戶外座位許可與植栽認養，讓路面有人維護。",
+   "city": "Berlin",
+   "location": "Kreuzberg（依GPS推測）",
+   "date": "2026年11月21日",
+   "road": "內部生活道路",
+   "zones": [],
+   "lat": 52.499194,
+   "lng": 13.440133,
+   "image": "atlas/img/D4-1239.jpg",
+   "thumb": "atlas/thumb/D4-1239.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-1243",
+   "sec": "7.1",
+   "secName": "道路路網結構調整",
+   "fid": "補7.1-4",
+   "title": "路口前以路線示意牌預告通行方式",
+   "caption": "鋪石街道入口立有藍底路線示意牌，以箭頭與汽車圖示說明前方通行方式。",
+   "point": "牌面以箭頭與汽車圖示表示前方的轉向方式，但已被貼紙與塗鴉覆蓋，細節難以完整辨識。路網過濾後，駕駛須在進入前得知繞行方式，示意圖比單一禁制標誌易懂。臺灣導入街區分流時，可在入口設置路網示意圖，並定期清潔維護。",
+   "city": "Berlin",
+   "location": "Kreuzberg（依GPS推測）",
+   "date": "2026年11月21日",
+   "road": "內部生活道路",
+   "zones": [],
+   "lat": 52.497364,
+   "lng": 13.438403,
+   "image": "atlas/img/D4-1243.jpg",
+   "thumb": "atlas/thumb/D4-1243.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D3-282",
+   "sec": "7.2",
+   "secName": "通過型交通處理",
+   "fid": "補7.2-1",
+   "title": "商店街單行道加自行車雙向通行",
+   "caption": "人字紅磚商店街口立有藍底20km/h標示與單行道標誌，附牌寫自行車除外。",
+   "point": "附牌「uitgezonderd」配自行車圖示，表示汽車單向通行、自行車可雙向；路面為無高差紅磚，右側以白色虛線標出路緣帶。單行化讓街道失去汽車捷徑功能，又不切斷自行車路網。臺灣巷道單行化時，可評估開放自行車雙向並以標線劃設空間。",
+   "city": "Amsterdam",
+   "location": "De Pijp（依GPS推測）",
+   "date": "2026年11月18日",
+   "road": "地區服務道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.356803,
+   "lng": 4.890569,
+   "image": "atlas/img/D3-282.jpg",
+   "thumb": "atlas/thumb/D3-282.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D1-060",
+   "sec": "7.2",
+   "secName": "通過型交通處理",
+   "fid": "補7.2-2",
+   "title": "窄巷活動式阻車柱只放行慢速車種",
+   "caption": "人字磚窄巷中央立一支紅白活動式阻車柱，旁邊是自行車與輕型機車共用標誌。",
+   "point": "圓形藍底標誌畫有自行車與輕型機車，附牌雙向箭頭表示兩方向皆可通行；巷道中央的紅白阻車柱擋下汽車，兩側仍可讓自行車通過。臺灣窄巷若要禁止汽車穿越，可參考活動式阻車柱兼顧緊急車輛進出，但須另行管理機車速度。",
+   "city": "Utrecht",
+   "location": "Utrecht市中心（依GPS推測）",
+   "date": "2026年11月16日",
+   "road": "內部生活道路",
+   "zones": [
+    "觀光區域"
+   ],
+   "lat": 52.094883,
+   "lng": 5.116403,
+   "image": "atlas/img/D1-060.jpg",
+   "thumb": "atlas/thumb/D1-060.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-3258",
+   "sec": "7.2",
+   "secName": "通過型交通處理",
+   "fid": "補7.2-3",
+   "title": "無車化社區通道保留消防車通行",
+   "caption": "集合住宅間的灰色石磚通道以黑色阻車柱收邊，旁立消防通道與禁止停車標誌。",
+   "point": "標誌寫「Feuerwehrzufahrt」並附拖吊圖示，旁有「Fläche für die Feuerwehr」小牌；鋪面平整，阻車柱只設在邊緣，保留消防車淨空。排除穿越車流仍須確保救災動線，臺灣社區巷道封閉汽車通行前，應先與消防單位確認救災空間。",
+   "city": "Berlin",
+   "location": "集合住宅區通道（街名未入鏡）",
+   "date": "2026年11月20日",
+   "road": "內部生活道路",
+   "zones": [],
+   "lat": 52.5153,
+   "lng": 13.419556,
+   "image": "atlas/img/D4-3258.jpg",
+   "thumb": "atlas/thumb/D4-3258.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D7-062",
+   "sec": "7.2",
+   "secName": "通過型交通處理",
+   "fid": "補7.2-4",
+   "title": "模組化柱列封街並以活動圍欄留缺口",
+   "caption": "市場館旁鋪石街道以黃底紅白柱列封閉，中央缺口放置附燈活動圍欄。",
+   "point": "柱列分成三組，中央缺口以附黃色警示燈的活動圍欄擋住，需要時可移開讓維修或緊急車輛進出。模組化柱體不需開挖即可設置，適合試辦或活動期間封街。臺灣試辦封街時，可先用此類可移動設施觀察效果，再決定是否永久化。",
+   "city": "Dresden",
+   "location": "Neustädter Markthalle旁（依建築布條）",
+   "date": "2026年11月22日",
+   "road": "地區服務道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 51.060783,
+   "lng": 13.744211,
+   "image": "atlas/img/D7-062.jpg",
+   "thumb": "atlas/thumb/D7-062.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-3481",
+   "sec": "7.3",
+   "secName": "停車系統規劃",
+   "fid": "補7.3-1",
+   "title": "車窗上的分區居民停車證與環保標章",
+   "caption": "擋風玻璃內貼著分區63居民停車證與綠色環保標章，並寫有效期限。",
+   "point": "「Bewohner-Parkausweis」標明分區63、有效期限與車牌號碼，只能在指定分區使用；旁邊綠色標章對應環保區管制。分區許可讓居民與外來車分開管理。臺灣推動住宅區路邊停車收費時，可參考以分區與車牌綁定許可，避免轉借。",
+   "city": "Berlin",
+   "location": "U Schönleinstraße站周邊（依GPS推測）",
+   "date": "2026年11月20日",
+   "road": "內部生活道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.492847,
+   "lng": 13.421514,
+   "image": "atlas/img/D4-3481.jpg",
+   "thumb": "atlas/thumb/D4-3481.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D3-452",
+   "sec": "7.3",
+   "secName": "停車系統規劃",
+   "fid": "補7.3-2",
+   "title": "許可證持有人停車牌逐一列出車牌",
+   "caption": "許可證持有人停車牌下方附白色牌面，以兩欄列出可停放的車牌。",
+   "point": "附牌以兩欄列出十餘組指定車牌，圖中已模糊處理；藍色主牌寫許可證持有人專用。車位綁定特定車牌，等於直接分配給名單上的使用者。臺灣若要保留身障或居民專用車位，可評估以車牌登錄搭配電子查核，牌面不必公開車牌。",
+   "city": "Amsterdam",
+   "location": "",
+   "date": "2026年11月18日",
+   "road": "地區服務道路",
+   "zones": [
+    "中心市區",
+    "觀光區域"
+   ],
+   "lat": null,
+   "lng": null,
+   "image": "atlas/img/D3-452.jpg",
+   "thumb": "atlas/thumb/D3-452.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D1-067",
+   "sec": "7.3",
+   "secName": "停車系統規劃",
+   "fid": "補7.3-3",
+   "title": "依車架層別與車種顯示自行車空位",
+   "caption": "停車場入口電子看板分四列顯示剩餘車位：352、296、38、44。",
+   "point": "四列以不同圖示區分：斜放與平放的自行車推測代表雙層車架的上層與下層，後兩列則是加裝前籃或兒童座的車種，各自顯示剩餘車位。騎士進場前就能判斷要去哪一區。臺灣車站大型自行車或機車停車場，可依車種或尺寸分區並分開顯示空位。",
+   "city": "Utrecht",
+   "location": "Utrecht市中心（推測近Lange Viestraat）",
+   "date": "2026年11月16日",
+   "road": "地區服務道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.093253,
+   "lng": 5.116031,
+   "image": "atlas/img/D1-067.jpg",
+   "thumb": "atlas/thumb/D1-067.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D3-023",
+   "sec": "7.3",
+   "secName": "停車系統規劃",
+   "fid": "補7.3-4",
+   "title": "街廓轉角下方的地下自行車停車場入口",
+   "caption": "街道轉角的石材階梯通往地下自行車停車場，地面寫有下車牽行字樣與圖示。",
+   "point": "入口位於人行道與車道之間，以石材矮牆圍出階梯，地面標字「Afstappen」提醒下車牽行；遠處另有汽車停車場入口。停車量體放到地下，地面仍維持步行空間。臺灣車站與商圈設置地下停車場時，可把入口整合進街角而非占用人行道。",
+   "city": "Amsterdam",
+   "location": "市中心，Q-Park de Bijenkorf入口附近（推測）",
+   "date": "2026年11月18日",
+   "road": "行人或活動優先空間",
+   "zones": [
+    "中心市區",
+    "觀光區域"
+   ],
+   "lat": 52.374183,
+   "lng": 4.894817,
+   "image": "atlas/img/D3-023.jpg",
+   "thumb": "atlas/thumb/D3-023.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D11-297",
+   "sec": "7.3",
+   "secName": "停車系統規劃",
+   "fid": "補7.3-5",
+   "title": "保留車位附牌標示許可時段與分區",
+   "caption": "石板廣場旁的P RÉSERVÉ標誌附牌標示時段與許可分區，下方另列手機付費代碼。",
+   "point": "附牌寫週一至週日8時至翌日6時須持有效停車許可，適用「OBLAST 1」分區；下方小牌以手機圖示標出代碼P1-0113。歷史城區路邊車位幾乎全天管制。臺灣老城區可參考以分區許可搭配手機付費代碼管理路邊停車，減少外來車繞行找位。",
+   "city": "Prague",
+   "location": "Hradčany，Pohořelec一帶（推測）",
+   "date": "2026年11月24日",
+   "road": "地區服務道路",
+   "zones": [
+    "中心市區",
+    "觀光區域"
+   ],
+   "lat": 50.087131,
+   "lng": 14.388311,
+   "image": "atlas/img/D11-297.jpg",
+   "thumb": "atlas/thumb/D11-297.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D2-018",
+   "sec": "8.3",
+   "secName": "微型運具",
+   "fid": "補8.3-1",
+   "title": "微型代步車與自行車共用磚鋪街道",
+   "caption": "黑色兩座微型代步車行駛在風車旁的紅磚街道上，前方有自行車同向而行。",
+   "point": "車身寬度約為一般小客車的一半，在磚鋪住宅街道中與自行車同向行進，路口以白色鯊魚齒標示讓行。臺灣若推動高齡者微型代步車，可思考以低速的鄰里街道承接其通行，而不是讓車輛駛入騎樓或人行道。",
+   "city": "Delft",
+   "location": "風車旁街道（推測近Molen de Roos）",
+   "date": "2026年11月17日",
+   "road": "地區服務道路",
+   "zones": [
+    "高齡化區域"
+   ],
+   "lat": 52.013181,
+   "lng": 4.352186,
+   "image": "atlas/img/D2-018.jpg",
+   "thumb": "atlas/thumb/D2-018.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D2-277",
+   "sec": "8.3",
+   "secName": "微型運具",
+   "fid": "補8.3-2",
+   "title": "車尾加掛藤籃的單人微型電動車",
+   "caption": "Estrima Birò微型電動車停在舊城磚鋪人行道上，車尾加掛藤編置物籃。",
+   "point": "車長與一輛自行車相近，加裝置物籃即可承擔日常購物或小件配送，適合窄巷街區。但畫面中車輛停上人行道並緊貼鐵欄，壓縮步行寬度。臺灣若引進此類車種，應同步劃設專用停車位，避免占用騎樓與人行道。",
+   "city": "Delft",
+   "location": "Delft舊城區（推測）",
+   "date": "2026年11月17日",
+   "road": "內部生活道路",
+   "zones": [
+    "觀光區域"
+   ],
+   "lat": 52.008839,
+   "lng": 4.359631,
+   "image": "atlas/img/D2-277.jpg",
+   "thumb": "atlas/thumb/D2-277.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-3469",
+   "sec": "8.3",
+   "secName": "微型運具",
+   "fid": "補8.3-3",
+   "title": "生活區轉角的共享電動滑板車停放",
+   "caption": "生活區標誌下，一輛共享電動滑板車停在轉角自行車架旁的小方石鋪面上。",
+   "point": "轉角人行空間外緣集中設置自行車架，滑板車沿車架邊停放，未擋住小方石鋪面的步行動線；同一支柱也掛有Zone 63居民停車區牌面。臺灣可借鏡在巷口轉角規劃微型運具停放帶，讓共享運具有固定落點。",
+   "city": "Berlin",
+   "location": "Böckhstraße與Schönleinstraße路口",
+   "date": "2026年11月20日",
+   "road": "內部生活道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.493019,
+   "lng": 13.421889,
+   "image": "atlas/img/D4-3469.jpg",
+   "thumb": "atlas/thumb/D4-3469.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-3371",
+   "sec": "8.3",
+   "secName": "微型運具",
+   "fid": "補8.3-4",
+   "title": "共享滑板車停入路緣柱列設施帶",
+   "caption": "紅色共享電動滑板車停在車道與步道之間的小方石柱列帶上，遠方可見電視塔。",
+   "point": "車道與步道之間留有一條小方石鋪面設施帶，阻車柱沿線排列，滑板車停在柱間即不占用步行空間。臺灣人行道常缺少這類緩衝帶，可在拓寬或改善工程中保留設施帶，兼作共享運具與自行車的停放位置。",
+   "city": "Berlin",
+   "location": "Strausberger Platz",
+   "date": "2026年11月20日",
+   "road": "街區外圍及對外聯絡道路",
+   "zones": [
+    "中心市區",
+    "觀光區域"
+   ],
+   "lat": 52.5187,
+   "lng": 13.429331,
+   "image": "atlas/img/D4-3371.jpg",
+   "thumb": "atlas/thumb/D4-3371.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D1-154",
+   "sec": "8.4",
+   "secName": "無障礙設施",
+   "fid": "補8.4-1",
+   "title": "車站通廊導盲線與售票機位置標示",
+   "caption": "車站下方通廊的灰色鋪面鋪設連續導盲線，一側設售票機與廁所指標。",
+   "point": "導盲線沿店面一側直線延伸，在售票機前留出一段平整間隔，並以黃色地磚橫向標出機台位置，讓動線與設施對應。左側停放的工程車則提醒通廊管理須避免車輛壓上引導動線。臺灣車站周邊可參考以色彩對比標示售票機等設施。",
+   "city": "Utrecht",
+   "location": "Utrecht Vaartsche Rijn車站（推測）",
+   "date": "2026年11月16日",
+   "road": "地區服務道路",
+   "zones": [],
+   "lat": 52.078169,
+   "lng": 5.1217,
+   "image": "atlas/img/D1-154.jpg",
+   "thumb": "atlas/thumb/D1-154.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D3-049",
+   "sec": "8.4",
+   "secName": "無障礙設施",
+   "fid": "補8.4-2",
+   "title": "石塊廣場中的平整石板帶與導盲線",
+   "caption": "水壩廣場的小方石鋪面中，並列一條平整石板帶與一條條紋導盲磚帶。",
+   "point": "廣場以凹凸的小方石鋪設，另以花崗岩平板鋪出連續平整帶，供輪椅、助行器與嬰兒車順暢通行，旁邊再配置條紋導盲磚帶。臺灣歷史街區若採用石材或連鎖磚，可借鏡保留一條平整通行帶，兼顧地景質感與無障礙。",
+   "city": "Amsterdam",
+   "location": "Dam（水壩廣場）",
+   "date": "2026年11月18日",
+   "road": "行人或活動優先空間",
+   "zones": [
+    "中心市區",
+    "觀光區域"
+   ],
+   "lat": 52.373211,
+   "lng": 4.893006,
+   "image": "atlas/img/D3-049.jpg",
+   "thumb": "atlas/thumb/D3-049.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D3-669",
+   "sec": "8.4",
+   "secName": "無障礙設施",
+   "fid": "補8.4-3",
+   "title": "號誌路口的請求按鈕與觸覺地磚",
+   "caption": "行人在斑馬線前等候，號誌柱上設黃色請求按鈕，腳下磚面嵌有條紋觸覺磚。",
+   "point": "過街前先跨越紅色自行車道，等候處的磚鋪面嵌入條紋觸覺磚指出過街位置，黑白相間的號誌柱上加裝黃色請求按鈕盒，對比明顯易於尋找。臺灣路口可借鏡將按鈕位置與觸覺鋪面對齊，並提高柱身與按鈕的色彩對比。",
+   "city": "Amsterdam",
+   "location": "",
+   "date": "2026年11月18日",
+   "road": "街區主要集散道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.358283,
+   "lng": 4.890603,
+   "image": "atlas/img/D3-669.jpg",
+   "thumb": "atlas/thumb/D3-669.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D3-610",
+   "sec": "8.4",
+   "secName": "無障礙設施",
+   "fid": "補8.4-4",
+   "title": "綁定車牌號碼的身障專用停車位",
+   "caption": "磚鋪住宅街的身障停車標誌下方附有車牌號碼牌，車位緊鄰住家門口。",
+   "point": "標誌下方附掛特定車牌號碼，表示此格只供該車使用，車位設在住家門前，縮短身障者上下車與進出家門的距離。臺灣身障車位多為公共共用，在住宅密集的巷弄可研議依個案申請、指定車牌的專用車位。",
+   "city": "Amsterdam",
+   "location": "",
+   "date": "2026年11月18日",
+   "road": "內部生活道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.361264,
+   "lng": 4.893144,
+   "image": "atlas/img/D3-610.jpg",
+   "thumb": "atlas/thumb/D3-610.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-3232",
+   "sec": "8.4",
+   "secName": "無障礙設施",
+   "fid": "補8.4-5",
+   "title": "垂直緣石延伸的白色條紋觸覺帶",
+   "caption": "深色多邊形石板人行道上，一條白色條紋觸覺帶由內側延伸至緣石邊。",
+   "point": "白色條紋觸覺磚與深色石板形成強烈明暗對比，弱視者也容易辨識；觸覺帶垂直通到緣石，指出路緣上的特定位置，一旁的黃色柱子設在觸覺帶外，不擋住引導路徑。臺灣導盲磚常與鋪面同色，可借鏡加強明度對比。",
+   "city": "Berlin",
+   "location": "",
+   "date": "2026年11月20日",
+   "road": "地區服務道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.514981,
+   "lng": 13.417911,
+   "image": "atlas/img/D4-3232.jpg",
+   "thumb": "atlas/thumb/D4-3232.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-3239",
+   "sec": "8.4",
+   "secName": "無障礙設施",
+   "fid": "補8.4-6",
+   "title": "過街端點整片滿鋪條紋觸覺磚",
+   "caption": "路口過街端點的人行道以白色條紋觸覺磚滿鋪，緊接降低高度的緣石。",
+   "point": "過街位置的緣石降低，緊鄰處以整片條紋觸覺磚鋪滿過街寬度，條紋方向一致，與周邊深色石板對比清楚，也與路面上的過街標線相對應。臺灣緣石斜坡常只鋪一小塊警示磚，可參考此做法讓觸覺範圍涵蓋整個過街寬度。",
+   "city": "Berlin",
+   "location": "",
+   "date": "2026年11月20日",
+   "road": "街區主要集散道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.515442,
+   "lng": 13.418372,
+   "image": "atlas/img/D4-3239.jpg",
+   "thumb": "atlas/thumb/D4-3239.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D2-803",
+   "sec": "8.5",
+   "secName": "垃圾收運",
+   "fid": "補8.5-1",
+   "title": "磚砌植栽槽旁的壓縮式垃圾桶",
+   "caption": "車站周邊磚鋪步道上，壓縮式垃圾桶緊貼磚砌植栽槽擺放。",
+   "point": "側面標示Mr. Fill，正面有投入口與菸蒂口，底部踏板寫PUSH ME DOWN。壓縮可提高單桶容量、減少清運趟次；桶身貼著植栽槽轉角，不占步行淨寬。臺灣車站與商圈可評估壓縮式桶，並與植栽、座椅整合配置。",
+   "city": "Delft",
+   "location": "Delft車站周邊（推測為Spoorzone）",
+   "date": "2026年11月17日",
+   "road": "行人或活動優先空間",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.008044,
+   "lng": 4.356256,
+   "image": "atlas/img/D2-803.jpg",
+   "thumb": "atlas/thumb/D2-803.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-1247",
+   "sec": "8.5",
+   "secName": "垃圾收運",
+   "fid": "補8.5-2",
+   "title": "線形公園長椅與垃圾桶成對配置",
+   "caption": "公園步道旁每座長椅都配一個橘色BSR垃圾桶，沿路等距排列。",
+   "point": "垃圾桶以立柱固定在長椅旁的石塊平台，平台退縮於瀝青步道外並以矮欄杆界定。停留處就近有桶，可減少隨手丟棄。臺灣河濱與公園步道可把座椅與垃圾桶視為一組設施，退縮在通行帶外，也方便清潔車沿線收運。",
+   "city": "Berlin",
+   "location": "Görlitzer Park（推測）",
+   "date": "2026年11月21日",
+   "road": "行人或活動優先空間",
+   "zones": [],
+   "lat": 52.4968,
+   "lng": 13.436739,
+   "image": "atlas/img/D4-1247.jpg",
+   "thumb": "atlas/thumb/D4-1247.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-3396",
+   "sec": "8.5",
+   "secName": "垃圾收運",
+   "fid": "補8.5-3",
+   "title": "路口候車點的立柱式街道垃圾桶",
+   "caption": "Stallschreiberstraße路口，橘色垃圾桶立在步道與自行車道間。",
+   "point": "垃圾桶以單柱架高，設在自行車道與人行道間的分隔帶，正對穿越道等候處。桶身離地，掃街時不必搬移；但底部未鋪面，堆積雜草落葉。臺灣路口設街道垃圾桶時，可放在設施帶而非步行帶，並把底部納入清掃範圍。",
+   "city": "Berlin",
+   "location": "Stallschreiberstraße路口（路名牌可見）",
+   "date": "2026年11月20日",
+   "road": "街區主要集散道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.503944,
+   "lng": 13.409919,
+   "image": "atlas/img/D4-3396.jpg",
+   "thumb": "atlas/thumb/D4-3396.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D7-222",
+   "sec": "8.5",
+   "secName": "垃圾收運",
+   "fid": "補8.5-4",
+   "title": "人行道轉角暫置的玻璃專用回收桶",
+   "caption": "Neustadt街角的緣石延伸處，紅色「Nur Glas」回收桶與自行車架並排。",
+   "point": "桶身標示Nur Glas（只收玻璃）並印有收運業者名稱，推測為附近酒吧的玻璃回收桶待收。桶子停在轉角凸出鋪面上，未擋主要步行動線。臺灣夜生活街區玻璃瓶量大，可要求店家分類並指定暫置點，避開路口與穿越位置。",
+   "city": "Dresden",
+   "location": "Dresden Neustadt（依店招推測）",
+   "date": "2026年11月22日",
+   "road": "地區服務道路",
+   "zones": [
+    "行人密集街區"
+   ],
+   "lat": null,
+   "lng": null,
+   "image": "atlas/img/D7-222.jpg",
+   "thumb": "atlas/thumb/D7-222.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-4095",
+   "sec": "8.5",
+   "secName": "垃圾收運",
+   "fid": "補8.5-5",
+   "title": "公私收運業者子車並列的集中點",
+   "caption": "磚造建築旁，ALBA與BSR兩家業者的大型子車並排在消防栓旁。",
+   "point": "三個大型子車沿外牆排列，兩個貼ALBA標示與電話，一個印BSR標誌，可見同一處由不同業者分別收運；子車緊貼消防栓擺放。臺灣大型機構的垃圾集中點也常有多家業者，規劃時應劃定子車固定位置並保留消防栓周邊淨空。",
+   "city": "Berlin",
+   "location": "Kreuzberg（推測為Vivantes Klinikum Am Urban園區）",
+   "date": "2026年11月20日",
+   "road": "內部生活道路",
+   "zones": [],
+   "lat": 52.493083,
+   "lng": 13.410456,
+   "image": "atlas/img/D4-4095.jpg",
+   "thumb": "atlas/thumb/D4-4095.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-3298",
+   "sec": "8.5",
+   "secName": "垃圾收運",
+   "fid": "補8.5-6",
+   "title": "區公所反光條紋的公園用收集斗",
+   "caption": "公園廣場鋪面上，綠色鋼製收集斗停在自行車架旁，側邊貼紅白反光條紋。",
+   "point": "收集斗貼有Mitte區公所標貼與警告說明，上蓋可上鎖並設圓形投入口，推測供公園維護使用；四周紅白反光條紋提高夜間辨識。臺灣公園落葉與修剪枝葉的暫置容器若放在步道旁，可比照加貼反光標示並註明管理單位。",
+   "city": "Berlin",
+   "location": "Berlin Mitte（依區公所標貼推測）",
+   "date": "2026年11月20日",
+   "road": "行人或活動優先空間",
+   "zones": [
+    "通學區"
+   ],
+   "lat": 52.516739,
+   "lng": 13.424164,
+   "image": "atlas/img/D4-3298.jpg",
+   "thumb": "atlas/thumb/D4-3298.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D7-131",
+   "sec": "8.5",
+   "secName": "垃圾收運",
+   "fid": "補8.5-7",
+   "title": "以彩繪標語包覆的街道垃圾桶",
+   "caption": "人行道轉角的公共垃圾桶包上彩色標語，遠處另有大型子車暫放。",
+   "point": "桶身印上「Alles Müll oder was!」與彩色條紋，在灰色石材鋪面中相當醒目，位置靠近路口號誌桿；後方另有大型子車暫放在人行道邊。臺灣可借鏡以圖像包覆提高垃圾桶辨識度，但應避開行人號誌按鈕前的等候空間。",
+   "city": "Dresden",
+   "location": "Dresden Neustadt（推測鄰近Albertplatz）",
+   "date": "2026年11月22日",
+   "road": "地區服務道路",
+   "zones": [],
+   "lat": 51.063094,
+   "lng": 13.751611,
+   "image": "atlas/img/D7-131.jpg",
+   "thumb": "atlas/thumb/D7-131.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-3146",
+   "sec": "8.5",
+   "secName": "垃圾收運",
+   "fid": "補8.5-8",
+   "title": "反例：商業垃圾子車擋在穿越道口",
+   "caption": "夜間路口，一個商業垃圾子車停在斑馬線旁的人行道轉角。",
+   "point": "子車側面標示Gewerbeabfall（商業廢棄物），停在斑馬線端點的轉角，正好位於行人等候處與駕駛視線範圍內，壓縮了轉角空間。臺灣店家在收運前暫置垃圾時，應明定放置位置，避開路口轉角與穿越道端點。",
+   "city": "Berlin",
+   "location": "",
+   "date": "2026年11月19日",
+   "road": "街區主要集散道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.512608,
+   "lng": 13.417322,
+   "image": "atlas/img/D4-3146.jpg",
+   "thumb": "atlas/thumb/D4-3146.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D1-279",
+   "sec": "8.5",
+   "secName": "垃圾收運",
+   "fid": "補8.5-9",
+   "title": "林蔭住宅街角暫置的私營業者子車",
+   "caption": "Bellamystraat街角，PreZero大型子車暫置在落葉滿地的磚鋪路面。",
+   "point": "子車印有民間收運業者PreZero標誌，暫置在街角磚鋪路面，旁邊是路邊停車與收費機。荷蘭事業廢棄物多由業者自行委託民間清運，子車因此出現在住宅街。臺灣若開放商家委託民間清運，宜同步規定待收時段與位置。",
+   "city": "Utrecht",
+   "location": "Bellamystraat街角（路名牌可見）",
+   "date": "2026年11月16日",
+   "road": "內部生活道路",
+   "zones": [],
+   "lat": 52.096742,
+   "lng": 5.119553,
+   "image": "atlas/img/D1-279.jpg",
+   "thumb": "atlas/thumb/D1-279.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D3-174",
+   "sec": "8.6",
+   "secName": "執法管制",
+   "fid": "補8.6-1",
+   "title": "學校街：上下學時段禁行汽機車",
+   "caption": "學校旁街口，禁行汽機車標誌下附上下學時段與Schoolstraat附牌。",
+   "point": "附牌寫明週一、二、四、五8:25至8:55與14:45至15:15，週三8:25至8:55與12:15至12:45禁行汽機車，學校假期除外，只在接送尖峰封街。臺灣校園周邊改善可參考，以附牌明定時段並搭配現場導護。",
+   "city": "Amsterdam",
+   "location": "Amsterdam市中心（街名未確認）",
+   "date": "2026年11月18日",
+   "road": "內部生活道路",
+   "zones": [
+    "中心市區",
+    "通學區"
+   ],
+   "lat": 52.361258,
+   "lng": 4.893842,
+   "image": "atlas/img/D3-174.jpg",
+   "thumb": "atlas/thumb/D3-174.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D2-257",
+   "sec": "8.6",
+   "secName": "執法管制",
+   "fid": "補8.6-2",
+   "title": "市府執法車與拖吊車同行巡查",
+   "caption": "運河街上，車身印HANDHAVING的執法車跟在黃色拖吊車後方。",
+   "point": "白色廂型車寫HANDHAVING（執法），配黃藍反光斜紋與車頂警示燈；前方黃色車輛車尾網址含berging（拖救）字樣，推測為拖吊車，兩車同行處理違停。臺灣違停拖吊多由警察與業者配合，可參考市府執法人員主導巡查的分工。",
+   "city": "Delft",
+   "location": "Oude Delft（推測，與門牌39同街段）",
+   "date": "2026年11月17日",
+   "road": "內部生活道路",
+   "zones": [
+    "觀光區域"
+   ],
+   "lat": 52.006764,
+   "lng": 4.359589,
+   "image": "atlas/img/D2-257.jpg",
+   "thumb": "atlas/thumb/D2-257.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-5341",
+   "sec": "8.6",
+   "secName": "執法管制",
+   "fid": "補8.6-3",
+   "title": "臨時禁停牌標明日期與時段",
+   "caption": "大道路側，常設禁停牌旁另立標明20.11.26的臨時禁停牌。",
+   "point": "左側常設牌為路側停車帶禁止停車、公車除外並附停車碟附牌；右側臨時牌寫20.11.26 7-19h並附拖吊圖示。拍攝日為11月21日，臨時牌過期仍未撤除。臺灣活動臨時禁停多用紙本公告，可改用標準附牌寫明日期並追蹤撤除。",
+   "city": "Berlin",
+   "location": "Straße des 17. Juni（推測）",
+   "date": "2026年11月21日",
+   "road": "街區外圍及對外聯絡道路",
+   "zones": [
+    "中心市區",
+    "觀光區域"
+   ],
+   "lat": 52.516328,
+   "lng": 13.375494,
+   "image": "atlas/img/D4-5341.jpg",
+   "thumb": "atlas/thumb/D4-5341.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-4041",
+   "sec": "8.6",
+   "secName": "執法管制",
+   "fid": "補8.6-4",
+   "title": "擋風玻璃居民停車證與違規通知",
+   "caption": "路邊汽車擋風玻璃貼有Zone 63居民停車證與環保貼紙，雨刷下夾著紙條。",
+   "point": "居民停車證寫明Zone 63與有效期限31.10.28，旁邊是綠色4號環保貼紙；雨刷下的白色紙條推測為違規通知。巡查員看車窗即可判斷停放資格。臺灣若推動居民停車證，可把分區編號與期限印在明顯位置，降低稽查成本。",
+   "city": "Berlin",
+   "location": "Kreuzberg（推測）",
+   "date": "2026年11月20日",
+   "road": "內部生活道路",
+   "zones": [],
+   "lat": 52.493528,
+   "lng": 13.418169,
+   "image": "atlas/img/D4-4041.jpg",
+   "thumb": "atlas/thumb/D4-4041.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D3-186",
+   "sec": "8.6",
+   "secName": "執法管制",
+   "fid": "補8.6-5",
+   "title": "自行車機車禁停區只准停在車架",
+   "caption": "Amsterdam街角，ZONE禁停自行車與機車標誌下附綠色指引牌。",
+   "point": "ZONE標誌表示整區禁停自行車與輕型機車，綠色附牌寫Alleen in stalling, rek of vak，只能停在停車場、車架或格位。臺灣處理人行道機車停放，可先劃設足量格位，再宣告整區禁停。",
+   "city": "Amsterdam",
+   "location": "Amsterdam市中心（街名未確認）",
+   "date": "2026年11月18日",
+   "road": "內部生活道路",
+   "zones": [
+    "中心市區"
+   ],
+   "lat": 52.3614,
+   "lng": 4.891886,
+   "image": "atlas/img/D3-186.jpg",
+   "thumb": "atlas/thumb/D3-186.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D3-319",
+   "sec": "8.6",
+   "secName": "執法管制",
+   "fid": "補8.6-6",
+   "title": "地面噴印行人區與禁騎時段",
+   "caption": "市場街道路面噴印ZONE行人區標誌，前方另印06-21u No biking。",
+   "point": "藍底行人與兒童圖示噴在灰色方框內，前方紅圈禁止自行車與機車，附註06-21u與英文No biking，外地遊客也能理解；但已有磨損需定期補漆。臺灣徒步區入口可在立牌外加設地面標示，並以英文輔助觀光客。",
+   "city": "Amsterdam",
+   "location": "Albert Cuypstraat一帶（推測）",
+   "date": "2026年11月18日",
+   "road": "行人或活動優先空間",
+   "zones": [
+    "中心市區",
+    "行人密集街區"
+   ],
+   "lat": 52.355069,
+   "lng": 4.89085,
+   "image": "atlas/img/D3-319.jpg",
+   "thumb": "atlas/thumb/D3-319.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D4-174",
+   "sec": "8.6",
+   "secName": "執法管制",
+   "fid": "補8.6-7",
+   "title": "私人停車場以契約罰則管理",
+   "caption": "醫院停車場入口，Park & Control告示標明未停在格位內至少罰55歐元。",
+   "point": "告示寫Privatparkplatz，圖示要求停在格位標線內，違者至少55€，下方張貼業者交易條款全文；左側警告柵欄每車通過即放下。私有停車場以契約條款收費而非交通罰鍰。臺灣私人停車場可參考將規則與條款完整公告於入口。",
+   "city": "Berlin",
+   "location": "Kreuzberg（推測為Vivantes Klinikum Am Urban）",
+   "date": "2026年11月20日",
+   "road": "內部生活道路",
+   "zones": [],
+   "lat": 52.494656,
+   "lng": 13.410797,
+   "image": "atlas/img/D4-174.jpg",
+   "thumb": "atlas/thumb/D4-174.jpg",
+   "tier": "補充照片"
+  },
+  {
+   "key": "D2-817",
+   "sec": "8.6",
+   "secName": "執法管制",
+   "fid": "補8.6-8",
+   "title": "單行道附牌豁免自行車與禁毒告示",
+   "caption": "Breestraat街角，單行道標誌附自行車與機車除外，上方另有禁止吸毒牌。",
+   "point": "單行道標誌下附uitgezonderd牌，自行車與輕型機車可雙向通行；上方告示寫Drugsgebruik verboden，同桿兼掛交通規則與地方禁令。臺灣巷弄若開放自行車逆向，須以附牌明確標示，並避免同桿掛牌過多。",
+   "city": "Delft",
+   "location": "Breestraat（路名牌可見）",
+   "date": "2026年11月17日",
+   "road": "內部生活道路",
+   "zones": [
+    "中心市區",
+    "觀光區域"
+   ],
+   "lat": 52.008003,
+   "lng": 4.360272,
+   "image": "atlas/img/D2-817.jpg",
+   "thumb": "atlas/thumb/D2-817.jpg",
+   "tier": "補充照片"
   }
  ],
  "refs": [

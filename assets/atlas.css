@@ -106,3 +106,6 @@
 }
 .atlas-grid[hidden], .atlas-map-wrap[hidden], .sec-intro[hidden], .atlas-empty[hidden] { display: none !important; }
 @media (max-width: 768px) { .atlas-page .header-actions { flex-wrap: nowrap; } }
+.tier-badge { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: var(--r-pill); background: var(--yellow-soft); color: #7a6a12; font-size: 11px; }
+.category-filter.empty, .category-filter:disabled { opacity: .38; cursor: not-allowed; transform: none; border-color: var(--panel-edge); color: var(--ink-muted); }
+.atlas-empty { font-size: 14px; }

@@ -5,7 +5,7 @@
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   let DATA = null, items = [], shown = [], map = null, layer = null, view = 'grid', current = -1;
-  const state = { sec: null, city: null, road: null, zone: null, q: '' };
+  const state = { tier: null, sec: null, city: null, road: null, zone: null, q: '' };
 
   fetch('data/atlas.json').then((r) => r.json()).then((d) => {
     DATA = d; items = d.items;
@@ -22,7 +22,10 @@
   function countBy(fn) { const m = new Map(); items.forEach((it) => [].concat(fn(it) || []).forEach((v) => m.set(v, (m.get(v) || 0) + 1))); return m; }
 
   function buildFilters() {
-    DATA.sections.forEach((s) => chip($(s.num.startsWith('7') ? 'f-sec7' : 'f-sec8'), 'sec', s.num, `${s.num} ${s.name}`, s.count));
+    const tiers = countBy((it) => it.tier);
+    ['精選分析', '補充照片'].filter((t) => tiers.has(t)).forEach((t) => chip($('f-tier'), 'tier', t, t, tiers.get(t)));
+    const secCount = countBy((it) => it.sec);
+    DATA.sections.forEach((s) => chip($(s.num.startsWith('7') ? 'f-sec7' : 'f-sec8'), 'sec', s.num, `${s.num} ${s.name}`, secCount.get(s.num) || 0));
     const cities = countBy((it) => it.city);
     DATA.cityOrder.filter((c) => cities.has(c)).forEach((c) => chip($('f-city'), 'city', c, c, cities.get(c)));
     const roads = countBy((it) => it.road);
@@ -30,7 +33,7 @@
     const zones = countBy((it) => it.zones);
     DATA.zoneOrder.filter((c) => zones.has(c)).forEach((c) => chip($('f-zone'), 'zone', c, c, zones.get(c)));
     let t; $('f-q').addEventListener('input', (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 180); });
-    $('f-reset').addEventListener('click', () => { Object.assign(state, { sec: null, city: null, road: null, zone: null, q: '' }); $('f-q').value = ''; writeHash(); render(); });
+    $('f-reset').addEventListener('click', () => { Object.assign(state, { tier: null, sec: null, city: null, road: null, zone: null, q: '' }); $('f-q').value = ''; writeHash(); render(); });
     document.querySelectorAll('.view-tab').forEach((b) => b.addEventListener('click', () => setView(b.dataset.view)));
     $('refs-btn').addEventListener('click', openRefs);
     $('refs-list').innerHTML = DATA.refs.map((r) => `<li>${esc(r)}</li>`).join('');
@@ -45,21 +48,31 @@
     window.addEventListener('hashchange', () => { readHash(); render(); });
   }
 
-  function matches(it) {
-    if (state.sec && it.sec !== state.sec) return false;
-    if (state.city && it.city !== state.city) return false;
-    if (state.road && it.road !== state.road) return false;
-    if (state.zone && !(it.zones || []).includes(state.zone)) return false;
+  function matches(it, skip) {
+    if (skip !== 'tier' && state.tier && it.tier !== state.tier) return false;
+    if (skip !== 'sec' && state.sec && it.sec !== state.sec) return false;
+    if (skip !== 'city' && state.city && it.city !== state.city) return false;
+    if (skip !== 'road' && state.road && it.road !== state.road) return false;
+    if (skip !== 'zone' && state.zone && !(it.zones || []).includes(state.zone)) return false;
     if (state.q) {
-      const hay = [it.title, it.caption, it.city, it.location, it.observe, it.method, it.taiwan, it.regulation, it.key, it.fid].join(' ').toLowerCase();
+      const hay = [it.title, it.caption, it.city, it.location, it.observe, it.method, it.taiwan, it.point, it.regulation, it.key, it.fid].join(' ').toLowerCase();
       if (!state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;
   }
 
   function render() {
-    shown = items.filter(matches);
-    document.querySelectorAll('.category-filter').forEach((b) => b.classList.toggle('active', state[b.dataset.key] === b.dataset.value));
+    shown = items.filter((it) => matches(it));
+    // 動態計數：每個選項顯示「在其他條件下」可得的張數，0張者淡化，避免篩到空結果
+    document.querySelectorAll('.category-filter').forEach((b) => {
+      const k = b.dataset.key, v = b.dataset.value;
+      const n = items.filter((it) => matches(it, k) && (k === 'zone' ? (it.zones || []).includes(v) : it[k] === v)).length;
+      const on = state[k] === v;
+      b.classList.toggle('active', on);
+      b.classList.toggle('empty', n === 0 && !on);
+      b.disabled = n === 0 && !on;
+      b.querySelector('span').textContent = n;
+    });
     $('atlas-count').textContent = `${shown.length} 張`;
     const s = state.sec && DATA.sections.find((x) => x.num === state.sec);
     const intro = $('sec-intro');
@@ -69,15 +82,16 @@
       <button class="card" type="button" data-i="${i}">
         <img loading="lazy" src="${esc(it.thumb)}" alt="${esc(it.caption)}" />
         <div class="card-body">
-          <div class="card-fid">${esc(it.fid)}｜${esc(it.secName)}</div>
+          <div class="card-fid">${esc(it.fid)}｜${esc(it.secName)}${it.tier === '補充照片' ? '<span class="tier-badge">補充</span>' : ''}</div>
           <h3 class="card-title">${esc(it.title)}</h3>
           <div class="card-meta">${esc(it.city)}${it.location ? '・' + esc(it.location) : ''}</div>
         </div>
       </button>`).join('');
     $('grid').querySelectorAll('.card').forEach((c) => c.addEventListener('click', () => openDetail(+c.dataset.i)));
     $('atlas-empty').hidden = shown.length > 0;
+    if (!shown.length) $('atlas-empty').textContent = '沒有符合所有條件的照片。各分類為「且」的關係，請取消其中一個條件，或按「清除篩選」。';
     const geo = shown.filter((it) => it.lat != null).length;
-    $('view-note').textContent = view === 'map' ? `地圖顯示有定位資料的 ${geo} 張（共 ${shown.length} 張）` : '';
+    $('view-note').textContent = !shown.length ? '沒有符合所有條件的照片，請取消其中一個條件。' : (view === 'map' ? `地圖顯示有定位資料的 ${geo} 張（共 ${shown.length} 張）` : '');
     if (view === 'map') drawMap();
   }
 
@@ -114,7 +128,7 @@
     $('d-eyebrow').textContent = `${it.fid}｜${it.sec} ${it.secName}`;
     $('d-title').textContent = it.title;
     $('d-caption').textContent = it.caption;
-    const rows = [['畫面所見', it.observe], ['設計手法', it.method], ['適用條件', it.condition], ['尺寸資訊', it.dimension], ['法規對照', it.regulation], ['臺灣套用', it.taiwan]];
+    const rows = [['設計重點', it.point], ['畫面所見', it.observe], ['設計手法', it.method], ['適用條件', it.condition], ['尺寸資訊', it.dimension], ['法規對照', it.regulation], ['臺灣套用', it.taiwan]];
     $('d-fields').innerHTML = rows.filter((r) => r[1]).map((r) => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('');
     const meta = [it.city, it.location, it.date, `照片編號${it.key}`, it.road, (it.zones || []).join('、')].filter(Boolean).join('｜');
     $('d-source').textContent = `${meta}。115A-036考察團隊拍攝。`;
@@ -128,11 +142,11 @@
 
   function writeHash() {
     const p = new URLSearchParams();
-    ['sec', 'city', 'road', 'zone'].forEach((k) => state[k] && p.set(k, state[k]));
+    ['tier', 'sec', 'city', 'road', 'zone'].forEach((k) => state[k] && p.set(k, state[k]));
     const h = p.toString(); history.replaceState(null, '', h ? '#' + h : location.pathname);
   }
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
-    ['sec', 'city', 'road', 'zone'].forEach((k) => { state[k] = p.get(k) || null; });
+    ['tier', 'sec', 'city', 'road', 'zone'].forEach((k) => { state[k] = p.get(k) || null; });
   }
 })();
