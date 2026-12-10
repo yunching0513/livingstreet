@@ -18,5 +18,13 @@
       return `<div class="method-group"><h3>${esc(g)}</h3><div class="method-grid">${list.map((x) =>
         `<a class="method" href="atlas.html#icon=${encodeURIComponent(x.id)}"><img src="${esc(x.src)}" alt="" loading="lazy" /><b>${esc(x.name)}</b><span>${count[x.id]}張</span></a>`).join('')}</div></div>`;
     }).join('');
+    const NAMES = { Utrecht: '烏特勒支', Delft: '台夫特', Rotterdam: '鹿特丹', Amsterdam: '阿姆斯特丹', Berlin: '柏林', Dresden: '德勒斯登' };
+    const ds = d.districts || [], dbox = document.getElementById('districts');
+    if (dbox) dbox.innerHTML = Object.keys(NAMES).map((c) => {
+      const list = ds.filter((x) => x.city === c);
+      if (!list.length) return '';
+      return `<div class="district-group"><h3>${NAMES[c]}<span>${c}</span></h3><ul>${list.map((x) =>
+        `<li><a href="atlas.html#district=${encodeURIComponent(x.id)}"><b>${esc(x.name)}</b><small>${esc(x.local)}</small><em>${x.count}張</em></a></li>`).join('')}</ul></div>`;
+    }).join('');
   }).catch(() => { box.innerHTML = '<p class="methods-loading">圖示資料載入失敗，請直接前往<a href="atlas.html">實景圖錄</a>。</p>'; });
 })();

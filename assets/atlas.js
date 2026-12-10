@@ -5,7 +5,8 @@
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   let DATA = null, items = [], shown = [], map = null, layer = null, view = 'grid', current = -1;
-  const state = { icon: null, tier: null, sec: null, city: null, road: null, zone: null, q: '' };
+  const state = { icon: null, tier: null, sec: null, city: null, district: null, road: null, zone: null, q: '' };
+  let DIST = {};
 
   fetch('data/atlas.json').then((r) => r.json()).then((d) => {
     DATA = d; items = d.items;
@@ -44,6 +45,15 @@
     DATA.sections.forEach((s) => chip($(s.num.startsWith('7') ? 'f-sec7' : 'f-sec8'), 'sec', s.num, `${s.num} ${s.name}`, secCount.get(s.num) || 0, DATA.secIcons[s.num]));
     const cities = countBy((it) => it.city);
     DATA.cityOrder.filter((c) => cities.has(c)).forEach((c) => chip($('f-city'), 'city', c, c, cities.get(c)));
+    (DATA.districts || []).forEach((d) => { DIST[d.id] = d; });
+    const dcount = countBy((it) => it.district);
+    const dbox = $('f-district');
+    if (dbox) DATA.cityOrder.forEach((c) => {
+      const list = (DATA.districts || []).filter((d) => d.city === c && dcount.has(d.id));
+      if (!list.length) return;
+      const lab = document.createElement('div'); lab.className = 'district-city'; lab.textContent = c; dbox.appendChild(lab);
+      list.forEach((d) => chip(dbox, 'district', d.id, d.name, dcount.get(d.id)));
+    });
     const roads = countBy((it) => it.road);
     DATA.roadOrder.filter((c) => roads.has(c)).forEach((c) => chip($('f-road'), 'road', c, c, roads.get(c)));
     const zones = countBy((it) => it.zones);
@@ -77,6 +87,7 @@
     if (skip !== 'tier' && state.tier && it.tier !== state.tier) return false;
     if (skip !== 'sec' && state.sec && it.sec !== state.sec) return false;
     if (skip !== 'city' && state.city && it.city !== state.city) return false;
+    if (skip !== 'district' && state.district && it.district !== state.district) return false;
     if (skip !== 'road' && state.road && it.road !== state.road) return false;
     if (skip !== 'zone' && state.zone && !(it.zones || []).includes(state.zone)) return false;
     if (state.q) {
@@ -104,7 +115,14 @@
     renderActive();
     const s = state.sec && DATA.sections.find((x) => x.num === state.sec);
     const intro = $('sec-intro');
+    const dd = state.district && DIST[state.district];
     if (s) { intro.hidden = false; intro.innerHTML = `<h2>${esc(s.num)}　${esc(s.name)}</h2>` + s.intro.map((p) => `<p>${esc(p)}</p>`).join(''); }
+    else if (dd) {
+      intro.hidden = false;
+      intro.innerHTML = `<h2>${esc(dd.name)}</h2><p class="district-local">${esc(dd.city)}・${esc(dd.local)}</p>`
+        + `<p>考察日期：${esc(dd.date || '未記錄')}｜本區照片${dd.count}張｜範圍約${dd.area_ha}公頃。範圍依照片GPS座標分群後人工合併劃出，代表考察團實際走訪的區域，不是行政區界。</p>`
+        + (dd.topIcons.length ? `<div class="district-icons">常見手法：${dd.topIcons.map((id) => `<span class="d-icon">${iconImg(id, '')}<b>${esc(ICON[id] ? ICON[id].name : id)}</b></span>`).join('')}</div>` : '');
+    }
     else intro.hidden = true;
     limit = PAGE; drawCards();
     $('atlas-empty').hidden = shown.length > 0;
@@ -115,13 +133,14 @@
   }
 
   function resetAll() {
-    Object.assign(state, { icon: null, tier: null, sec: null, city: null, road: null, zone: null, q: '' });
+    Object.assign(state, { icon: null, tier: null, sec: null, city: null, district: null, road: null, zone: null, q: '' });
     $('f-q').value = ''; writeHash(); render();
   }
   // 已選條件：顯示在照片上方，可逐一移除
-  const KEYNAME = { icon: '手法', tier: '層級', sec: '分類', city: '城市', road: '道路', zone: '場域', q: '搜尋' };
+  const KEYNAME = { icon: '手法', tier: '層級', sec: '分類', city: '城市', district: '街區', road: '道路', zone: '場域', q: '搜尋' };
   function labelOf(k, v) {
     if (k === 'icon') return ICON[v] ? ICON[v].name : v;
+    if (k === 'district') return DIST[v] ? DIST[v].name : v;
     if (k === 'sec') { const s = DATA.sections.find((x) => x.num === v); return s ? `${s.num} ${s.name}` : v; }
     return v;
   }
@@ -200,9 +219,14 @@
     if (!map) {
       map = L.map('atlas-map', { zoomControl: true });
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
+      distLayer = L.layerGroup().addTo(map);
+      // 縮小時隱藏街區名稱，避免標籤互相重疊；滑過範圍仍可看到名稱
+      const lab = () => map.getContainer().classList.toggle('hide-dlabels', map.getZoom() < 14);
+      map.on('zoomend', lab);
       layer = (L.markerClusterGroup ? L.markerClusterGroup({ maxClusterRadius: 40 }) : L.layerGroup()).addTo(map);
     }
-    setTimeout(() => map.invalidateSize(), 50);
+    drawDistricts();
+
     layer.clearLayers();
     const pts = [];
     shown.forEach((it, i) => {
@@ -213,7 +237,26 @@
       m.on('popupopen', (e) => { const b = e.popup.getElement().querySelector('[data-open]'); if (b) b.onclick = () => openDetail(+b.dataset.open); });
       m.addTo(layer); pts.push([it.lat, it.lng]);
     });
-    if (pts.length) map.fitBounds(pts, { padding: [40, 40], maxZoom: 16 }); else map.setView([52.2, 9], 6);
+    const sel = state.district && DIST[state.district];
+    setTimeout(() => {
+      map.invalidateSize();
+      if (sel) map.fitBounds(sel.polygon, { padding: [30, 30], maxZoom: 17 });
+      else if (pts.length) map.fitBounds(pts, { padding: [40, 40], maxZoom: 16 }); else map.setView([52.2, 9], 6);
+      map.getContainer().classList.toggle('hide-dlabels', map.getZoom() < 14);
+    }, 60);
+  }
+
+  let distLayer = null;
+  function drawDistricts() {
+    distLayer.clearLayers();
+    (DATA.districts || []).forEach((d) => {
+      if (state.city && d.city !== state.city) return;
+      const on = state.district === d.id, dim = state.district && !on;
+      const poly = L.polygon(d.polygon, { color: '#2C6544', weight: on ? 3 : 1.5, opacity: dim ? 0.35 : 0.9, fillColor: '#2C6544', fillOpacity: on ? 0.12 : dim ? 0.02 : 0.06, dashArray: on ? null : '5 4' });
+      poly.bindTooltip(`${esc(d.name)}（${d.count}張）`, { permanent: true, direction: 'center', className: 'district-label' + (dim ? ' dim' : '') });
+      poly.on('click', () => { state.district = state.district === d.id ? null : d.id; writeHash(); render(); });
+      poly.addTo(distLayer);
+    });
   }
 
   function openDetail(i) {
@@ -225,7 +268,7 @@
     $('d-caption').textContent = it.caption || ''; $('d-caption').hidden = !it.caption;
     const rows = [['設計重點', it.point], ['畫面所見', it.observe], ['設計手法', it.method], ['適用條件', it.condition], ['尺寸資訊', it.dimension], ['法規對照', it.regulation], ['臺灣套用', it.taiwan]];
     $('d-fields').innerHTML = rows.filter((r) => r[1]).map((r) => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('');
-    const meta = [it.city, it.location, it.date, `照片編號${it.key}`, it.road, (it.zones || []).join('、')].filter(Boolean).join('｜');
+    const meta = [it.city, it.district && DIST[it.district] ? DIST[it.district].name : '', it.location, it.date, `照片編號${it.key}`, it.road, (it.zones || []).join('、')].filter(Boolean).join('｜');
     $('d-source').textContent = `${meta}。115A-036考察團隊拍攝。`;
     $('d-dl').href = it.image; $('d-dl').setAttribute('download', `${it.key}.jpg`);
     $('d-prev').disabled = i <= 0; $('d-next').disabled = i >= shown.length - 1;
@@ -237,11 +280,11 @@
 
   function writeHash() {
     const p = new URLSearchParams();
-    ['icon', 'tier', 'sec', 'city', 'road', 'zone'].forEach((k) => state[k] && p.set(k, state[k]));
+    ['icon', 'tier', 'sec', 'city', 'district', 'road', 'zone'].forEach((k) => state[k] && p.set(k, state[k]));
     const h = p.toString(); history.replaceState(null, '', h ? '#' + h : location.pathname);
   }
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
-    ['icon', 'tier', 'sec', 'city', 'road', 'zone'].forEach((k) => { state[k] = p.get(k) || null; });
+    ['icon', 'tier', 'sec', 'city', 'district', 'road', 'zone'].forEach((k) => { state[k] = p.get(k) || null; });
   }
 })();

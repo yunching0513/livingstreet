@@ -88,3 +88,19 @@
   .trip li { grid-template-columns: 76px 1fr; gap: 10px; }
   .site-footer { padding: 20px 18px 32px; }
 }
+
+/* 考察街區 */
+.districts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 28px; }
+.district-group h3 { margin: 0 0 8px; font-family: var(--font-serif); font-size: 17px; font-weight: 700; }
+.district-group h3 span { margin-left: 8px; font-family: var(--font); font-size: 12px; font-weight: 500; color: var(--ink-muted); }
+.district-group ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--panel-edge); }
+.district-group li a {
+  display: grid; grid-template-columns: 1fr auto; column-gap: 10px; padding: 10px 2px;
+  border-bottom: 1px solid var(--panel-edge); color: inherit; text-decoration: none;
+}
+.district-group li a:hover b { color: var(--forest-deep); text-decoration: underline; }
+.district-group b { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+.district-group small { grid-column: 1; font-size: 12.5px; color: var(--ink-muted); }
+.district-group em { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-style: normal; font-size: 13px; font-weight: 700; color: var(--forest-deep); }
+@media (max-width: 960px) { .districts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .districts { grid-template-columns: 1fr; } }
